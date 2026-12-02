@@ -1,0 +1,55 @@
+{
+  "papers": [
+    {
+      "id": "zerotrust-grad",
+      "year": "2022",
+      "title": "Standardizing Zero Trust Implementation Using NIST SP 800-53 and NIST SP 800-207",
+      "authors": "Gupta, Aarush and Pasciuto, C. and Lai, K. and Sayre, L. and Xu, Y.",
+      "venue": "Capstone report, Heinz College of Information Systems and Public Policy, Carnegie Mellon University, in conjunction with the Software Engineering Institute",
+      "status": "Capstone report",
+      "pdf": "papers/zerotrust-grad/ZeroTrust.pdf",
+      "pdf_url": "https://aarushg.com/ZeroTrust.pdf",
+      "doi": "",
+      "code": "papers/zerotrust-grad/",
+      "url": "https://aarushg.com/ZeroTrust.pdf",
+      "abstract": "Through conducting research on existing security standards and Zero Trust frameworks, the Carnegie Mellon University Heinz College capstone team, in conjunction with the Software Engineering Institute, developed a mapping between security controls and Zero Trust maturity rankings to provide preliminary guidance on implementing Zero Trust within private and public enterprises. The team's mapping work was supplemented by a sensitivity analysis to determine term frequency in mapping outcomes, as well as qualitative feedback in the form of survey responses from security professionals and interviews with Zero Trust leaders.",
+      "bibtex": "@techreport{gupta2022zerotrust,\n  author = {Gupta, Aarush and Pasciuto, C. and Lai, K. and Sayre, L. and Xu, Y.},\n  title = {Standardizing Zero Trust Implementation Using {NIST} {SP} 800-53 and {NIST} {SP} 800-207},\n  institution = {Heinz College of Information Systems and Public Policy, Carnegie Mellon University},\n  year = {2022},\n  address = {Pittsburgh, USA},\n  note = {Capstone report produced in conjunction with the Software Engineering Institute. PDF dated May 2022.},\n  url = {https://aarushg.com/ZeroTrust.pdf}\n}",
+      "source": "static",
+      "date": "2022-05-10"
+    },
+    {
+      "id": "eqa-2026",
+      "year": "2026",
+      "title": "Evidence Quality Analyzer: Automated Assessment of Evidence Standards in Software Engineering Research",
+      "authors": "Gupta, Aarush",
+      "venue": "Independent research (March 2026)",
+      "status": "Independent research",
+      "pdf": "",
+      "pdf_url": "https://github.com/aarushg/Quality-Analyzer-Automated-Assessment-of-Evidence-Standards-in-Software-Engineering-Research/blob/main/research_paper.pdf",
+      "doi": "",
+      "code": "https://github.com/aarushg/Quality-Analyzer-Automated-Assessment-of-Evidence-Standards-in-Software-Engineering-Research",
+      "url": "https://github.com/aarushg/Quality-Analyzer-Automated-Assessment-of-Evidence-Standards-in-Software-Engineering-Research",
+      "abstract": "Evidence standards in Software Engineering (SE) define community expectations for research conduct, reporting, and evidence justification in scientific articles. This paper presents the Evidence Quality Analyzer (EQA), a web-based tool that automates the evaluation of research papers against established evidence standards. EQA employs natural language processing to detect claims, map them to supporting evidence, and assign strength scores based on evidence types. The tool flags weak evidence, missing citations, and overclaims, providing actionable feedback to researchers and reviewers. We evaluated EQA on a corpus of SE research papers, achieving 85% accuracy in claim detection and 78% precision in evidence linking.",
+      "bibtex": "@misc{gupta2026eqa,\n  author = {Gupta, Aarush},\n  title = {Evidence Quality Analyzer: Automated Assessment of Evidence Standards in Software Engineering Research},\n  year = {2026},\n  month = {March},\n  howpublished = {Independent research},\n  url = {https://github.com/aarushg/Quality-Analyzer-Automated-Assessment-of-Evidence-Standards-in-Software-Engineering-Research}\n}",
+      "source": "static",
+      "date": "2026-03"
+    },
+    {
+      "id": "nids-2026",
+      "year": "2026",
+      "title": "Towards Reproducible ML Benchmarking for Network Intrusion Detection: A Systematic Comparison of Random Forest, XGBoost, and MLP on CIC-IDS2017",
+      "authors": "Gupta, Aarush",
+      "venue": "Independent research (March 2026)",
+      "status": "Independent research",
+      "pdf": "",
+      "pdf_url": "https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017/blob/main/Machine%20Learning%20Models%20for%20Network%20Intrusion%20Detection%20on%20CIC-IDS2017.pdf",
+      "doi": "",
+      "code": "https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017",
+      "url": "https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017",
+      "abstract": "Most intrusion detection papers report inflated accuracy figures due to undocumented preprocessing, metadata leakage, and synthetic oversampling that contaminates test sets. This paper provides a fully reproducible benchmark comparing Random Forest, XGBoost, and MLP classifiers on the CIC-IDS2017 Wednesday dataset, with every preprocessing decision explicitly documented. Class-weight balancing is used instead of SMOTE to avoid test-set contamination. Reported results: XGBoost 98.50% accuracy (weighted F1 0.985), Random Forest 97.80% (0.978), MLP 95.20% (0.952).",
+      "bibtex": "@misc{gupta2026nids,\n  author = {Gupta, Aarush},\n  title = {Towards Reproducible ML Benchmarking for Network Intrusion Detection: A Systematic Comparison of Random Forest, {XGBoost}, and {MLP} on {CIC-IDS2017}},\n  year = {2026},\n  month = {March},\n  howpublished = {Independent research},\n  url = {https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017}\n}",
+      "source": "static",
+      "date": "2026-03"
+    }
+  ]
+}

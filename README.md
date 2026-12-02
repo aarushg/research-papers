@@ -1,3 +1,124 @@
-# research-papers
-Research papers by Aarush Gupta: PDF, LaTeX source, verified references, reproduction code and CITATION.cff.
-- [Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures](papers/rp001-evaluating-blast-radius-reduction-from-network-micro-segment/) (2026-12-02): [PDF](papers/rp001-evaluating-blast-radius-reduction-from-network-micro-segment/paper.pdf)
+# Research by Aarush Gupta
+
+**Aarush Gupta** is a cybersecurity engineer (about 6 years, CISSP) based in Ottawa, Canada. His research interests are **zero trust**, **cloud security**, **identity and access management (IAM)**, **DevSecOps**, **AI/LLM security**, and **applied cryptography**.
+
+He holds an M.S. in Information Security Management and Policy from Carnegie Mellon University (Heinz College) and a B.S. in Computer Science from Penn State University. This repository collects his research papers, with source, references and reproduction code where available.
+
+- Website: [aarushg.com](https://aarushg.com)
+- GitHub: [github.com/aarushg](https://github.com/aarushg)
+- This repo: [aarushg/research-papers](https://github.com/aarushg/research-papers)
+
+The **RP-series** papers in this repository are independent research. Each one includes a machine-verified bibliography, a sandboxed reproduction (run twice; identical output required), and the program that produced the reported numbers. Drafts are written with a locally hosted language model from paper *abstracts*, not full texts; please read the cited works before relying on a claim. The paper is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduction code is MIT.
+
+## Publications
+
+Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CMU alumni contact on the paper) are listed. Other publications under the same name were found in Crossref/OpenAlex and were **not** included, because they could not be tied to this author.
+
+| Year | Title | Venue / status | PDF | DOI | Code |
+| ---: | --- | --- | --- | --- | --- |
+| 2026 | Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures | Preprint (independent research) | [PDF](papers/rp001-evaluating-blast-radius-reduction-from-network-micro-segment/paper.pdf) | [10.5281/zenodo.24758111](https://doi.org/10.5281/zenodo.24758111) | [code](papers/rp001-evaluating-blast-radius-reduction-from-network-micro-segment/) |
+| 2026 | Towards Reproducible ML Benchmarking for Network Intrusion Detection: A Systematic Comparison of Random Forest, XGBoost, and MLP on CIC-IDS2017 | Independent research (March 2026) | [PDF](https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017/blob/main/Machine%20Learning%20Models%20for%20Network%20Intrusion%20Detection%20on%20CIC-IDS2017.pdf) | — | [repo](https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017) |
+| 2026 | Evidence Quality Analyzer: Automated Assessment of Evidence Standards in Software Engineering Research | Independent research (March 2026) | [PDF](https://github.com/aarushg/Quality-Analyzer-Automated-Assessment-of-Evidence-Standards-in-Software-Engineering-Research/blob/main/research_paper.pdf) | — | [repo](https://github.com/aarushg/Quality-Analyzer-Automated-Assessment-of-Evidence-Standards-in-Software-Engineering-Research) |
+| 2022 | Standardizing Zero Trust Implementation Using NIST SP 800-53 and NIST SP 800-207 | Capstone report, Heinz College of Information Systems and Public Policy, Carnegie Mellon University, in conjunction with the Software Engineering Institute | [PDF](papers/zerotrust-grad/ZeroTrust.pdf) | — | [code](papers/zerotrust-grad/) |
+
+
+### Abstracts and BibTeX
+<details>
+<summary><strong>2026 · Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures</strong></summary>
+
+**Preprint (independent research)** · DOI: [10.5281/zenodo.24758111](https://doi.org/10.5281/zenodo.24758111)
+
+Through conducting research on the impact of micro-segmentation within Zero-Trust architectures, this study quantitatively evaluates blast-radius reduction by combining a literature review with a sandboxed simulation of a synthetic network. A 100-node undirected graph with an edge probability of 0.05 was generated, and two policies---baseline (unrestricted traversal) and segmented (partitioned into ten equal micro-segments with cross-segment edges removed)---were applied. One thousand attack-simulation runs measured reachable node counts for each policy, yielding an average reachable node count of 97.53, a maximum of 99.0, and a standard deviation of 11.9121 for the baseline, versus an average of 2.032, a maximum of 5.0, and a standard deviation of 1.4577 for the segmented policy.
+
+```bibtex
+@misc{rp001evaluatingblastradiusreductionfromnetworkmicrosegment,
+  author = {Gupta, Aarush},
+  title = {Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  doi = {10.5281/zenodo.24758111},
+  url = {https://doi.org/10.5281/zenodo.24758111}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Towards Reproducible ML Benchmarking for Network Intrusion Detection: A Systematic Comparison of Random Forest, XGBoost, and MLP on CIC-IDS2017</strong></summary>
+
+**Independent research (March 2026)**
+
+Most intrusion detection papers report inflated accuracy figures due to undocumented preprocessing, metadata leakage, and synthetic oversampling that contaminates test sets. This paper provides a fully reproducible benchmark comparing Random Forest, XGBoost, and MLP classifiers on the CIC-IDS2017 Wednesday dataset, with every preprocessing decision explicitly documented. Class-weight balancing is used instead of SMOTE to avoid test-set contamination. Reported results: XGBoost 98.50% accuracy (weighted F1 0.985), Random Forest 97.80% (0.978), MLP 95.20% (0.952).
+
+```bibtex
+@misc{gupta2026nids,
+  author = {Gupta, Aarush},
+  title = {Towards Reproducible ML Benchmarking for Network Intrusion Detection: A Systematic Comparison of Random Forest, {XGBoost}, and {MLP} on {CIC-IDS2017}},
+  year = {2026},
+  month = {March},
+  howpublished = {Independent research},
+  url = {https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Evidence Quality Analyzer: Automated Assessment of Evidence Standards in Software Engineering Research</strong></summary>
+
+**Independent research (March 2026)**
+
+Evidence standards in Software Engineering (SE) define community expectations for research conduct, reporting, and evidence justification in scientific articles. This paper presents the Evidence Quality Analyzer (EQA), a web-based tool that automates the evaluation of research papers against established evidence standards. EQA employs natural language processing to detect claims, map them to supporting evidence, and assign strength scores based on evidence types. The tool flags weak evidence, missing citations, and overclaims, providing actionable feedback to researchers and reviewers. We evaluated EQA on a corpus of SE research papers, achieving 85% accuracy in claim detection and 78% precision in evidence linking.
+
+```bibtex
+@misc{gupta2026eqa,
+  author = {Gupta, Aarush},
+  title = {Evidence Quality Analyzer: Automated Assessment of Evidence Standards in Software Engineering Research},
+  year = {2026},
+  month = {March},
+  howpublished = {Independent research},
+  url = {https://github.com/aarushg/Quality-Analyzer-Automated-Assessment-of-Evidence-Standards-in-Software-Engineering-Research}
+}
+```
+
+</details>
+<details>
+<summary><strong>2022 · Standardizing Zero Trust Implementation Using NIST SP 800-53 and NIST SP 800-207</strong></summary>
+
+**Capstone report, Heinz College of Information Systems and Public Policy, Carnegie Mellon University, in conjunction with the Software Engineering Institute**
+
+Through conducting research on existing security standards and Zero Trust frameworks, the Carnegie Mellon University Heinz College capstone team, in conjunction with the Software Engineering Institute, developed a mapping between security controls and Zero Trust maturity rankings to provide preliminary guidance on implementing Zero Trust within private and public enterprises. The team's mapping work was supplemented by a sensitivity analysis to determine term frequency in mapping outcomes, as well as qualitative feedback in the form of survey responses from security professionals and interviews with Zero Trust leaders.
+
+```bibtex
+@techreport{gupta2022zerotrust,
+  author = {Gupta, Aarush and Pasciuto, C. and Lai, K. and Sayre, L. and Xu, Y.},
+  title = {Standardizing Zero Trust Implementation Using {NIST} {SP} 800-53 and {NIST} {SP} 800-207},
+  institution = {Heinz College of Information Systems and Public Policy, Carnegie Mellon University},
+  year = {2022},
+  address = {Pittsburgh, USA},
+  note = {Capstone report produced in conjunction with the Software Engineering Institute. PDF dated May 2022.},
+  url = {https://aarushg.com/ZeroTrust.pdf}
+}
+```
+
+</details>
+
+## How to cite
+
+GitHub shows a **Cite this repository** button on each paper folder that has a `CITATION.cff`. Prefer the paper's own file (and its DOI, when one exists) over citing the repository as a whole.
+
+For an RP-series paper with a Zenodo DOI:
+
+```bibtex
+@misc{KEY,
+  author = {Gupta, Aarush},
+  title = {TITLE},
+  year = {YEAR},
+  howpublished = {Preprint},
+  doi = {DOI},
+  url = {https://doi.org/DOI}
+}
+```
+
+Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
+
+---
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 02 Dec 2026 11:50 PM (Asia/Kolkata).

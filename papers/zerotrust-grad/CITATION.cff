@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Standardizing Zero Trust Implementation Using NIST SP 800-53 and NIST SP 800-207"
+type: report
+authors:
+  - family-names: Gupta
+    given-names: Aarush
+    website: https://aarushg.com
+  - family-names: Pasciuto
+    given-names: C.
+  - family-names: Lai
+    given-names: K.
+  - family-names: Sayre
+    given-names: L.
+  - family-names: Xu
+    given-names: Y.
+abstract: >-
+  Through conducting research on existing security standards and Zero Trust frameworks, the Carnegie Mellon University Heinz College capstone team, in conjunction with the Software Engineering Institute, developed a mapping between security controls and Zero Trust maturity rankings to provide preliminary guidance on implementing Zero Trust within private and public enterprises. The team's mapping work was supplemented by a sensitivity analysis to determine term frequency in mapping outcomes, as well as qualitative feedback in the form of survey responses from security professionals and interviews with Zero Trust leaders.
+keywords:
+  - zero trust
+  - NIST SP 800-53
+  - NIST SP 800-207
+date-released: 2022-05-10
+url: https://aarushg.com/ZeroTrust.pdf
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/zerotrust-grad
