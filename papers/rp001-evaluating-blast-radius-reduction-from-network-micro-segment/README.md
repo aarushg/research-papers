@@ -53,4 +53,6 @@ The data are synthetic or generated locally; the paper states this. Results are 
 See `CITATION.cff`. Licence: paper CC BY 4.0; code MIT (`LICENSE-CODE`).
 
 ## DOI
-[10.5281/zenodo.24758111](https://doi.org/10.5281/zenodo.24758111)
+Cite the work with the concept DOI, which always points at the latest version: [10.5281/zenodo.24758110](https://doi.org/10.5281/zenodo.24758110).
+
+This version: [10.5281/zenodo.24758562](https://doi.org/10.5281/zenodo.24758562) ([Zenodo record](https://zenodo.org/record/24758562)). The previous PDF (without this contact email) was [10.5281/zenodo.24758111](https://doi.org/10.5281/zenodo.24758111).
