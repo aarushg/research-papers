@@ -5,6 +5,7 @@ type: report
 authors:
   - family-names: Gupta
     given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
     website: https://aarushg.com
     # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
 abstract: >-

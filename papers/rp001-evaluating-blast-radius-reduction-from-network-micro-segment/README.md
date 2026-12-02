@@ -1,6 +1,6 @@
 # Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures
 
-**Aarush Gupta** (Independent Researcher) · 2026-12-02 · preprint draft, AI-assisted (see Acknowledgment in the paper)
+**Aarush Gupta** (Independent Researcher) · [aarushg2@alumni.cmu.edu](mailto:aarushg2@alumni.cmu.edu) · 2026-12-02 · preprint draft, AI-assisted (see Acknowledgment in the paper)
 
 ## Abstract
 Through conducting research on the impact of micro-segmentation within Zero-Trust architectures, this study quantitatively evaluates blast-radius reduction by combining a literature review with a sandboxed simulation of a synthetic network. A 100-node undirected graph with an edge probability of 0.05 was generated, and two policies---baseline (unrestricted traversal) and segmented (partitioned into ten equal micro-segments with cross-segment edges removed)---were applied. One thousand attack-simulation runs measured reachable node counts for each policy, yielding an average reachable node count of 97.53, a maximum of 99.0, and a standard deviation of 11.9121 for the baseline, versus an average of 2.032, a maximum of 5.0, and a standard deviation of 1.4577 for the segmented policy.
