@@ -1,0 +1,4 @@
+Policy      Avg Reachable  Max Reachable   Std Dev
+Baseline            97.53          99.00     11.91
+Segmented            2.03           5.00      1.46
+RESULT_JSON: {"baseline_avg":97.53,"baseline_max":99.0,"baseline_std":11.9121,"segmented_avg":2.032,"segmented_max":5.0,"segmented_std":1.4577}

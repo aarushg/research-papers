@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures"
+type: report
+authors:
+  - family-names: Gupta
+    given-names: Aarush
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  Through conducting research on the impact of micro-segmentation within Zero-Trust architectures, this study quantitatively evaluates blast-radius reduction by combining a literature review with a sandboxed simulation of a synthetic network. A 100-node undirected graph with an edge probability of 0.05 was generated, and two policies---baseline (unrestricted traversal) and segmented (partitioned into ten equal micro-segments with cross-segment edges removed)---were applied. One thousand attack-simulation runs measured reachable node counts for each policy, yielding an average reachable node count of 97.53, a maximum of 99.0, and a standard deviation of 11.9121 for the baseline, versus an average of 2.032, a maximum of 5.0, and a standard deviation of 1.4577 for the segmented policy.
+keywords:
+  - blast-radius
+  - reduction
+  - network micro-segmentation
+  - zero-trust architectures
+  - zero trust architecture
+  - micro-segmentation
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-02
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/rp001-evaluating-blast-radius-reduction-from-network-micro-segment
+url: https://github.com/aarushg/research-papers/tree/main/papers/rp001-evaluating-blast-radius-reduction-from-network-micro-segment

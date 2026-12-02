@@ -1,0 +1,227 @@
+[
+ {
+  "key": "syed2022zero",
+  "title": "Zero Trust Architecture (ZTA): A Comprehensive Survey",
+  "authors": [
+   "Naeem Firdous Syed",
+   "Syed W. Shah",
+   "Arash Shaghaghi",
+   "Adnan Anwar",
+   "Zubair Baig",
+   "Robin Doss"
+  ],
+  "year": 2022,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2022.3174679",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/access.2022.3174679",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "hakak2026enhancing",
+  "title": "Enhancing Cybersecurity in Cloud Computing Environments through Zero Trust Architecture: A Multi-Layer Adaptive Framework with Simulation-Based Evaluation of Attack-Surface Reduction",
+  "authors": [
+   "mohsin bashir hakak"
+  ],
+  "year": 2026,
+  "venue": "Research Square",
+  "doi": "10.21203/rs.3.rs-10104972/v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.21203/rs.3.rs-10104972/v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "basta2022zero",
+  "title": "Towards a Zero-Trust Micro-segmentation Network Security Strategy: An Evaluation Framework",
+  "authors": [
+   "Nardine Basta",
+   "Muhammad Ikram",
+   "Mohamed Ali Kaafar",
+   "Andy Walker"
+  ],
+  "year": 2022,
+  "venue": "IEEE/IFIP Network Operations and Management Symposium (NOMS)",
+  "doi": "10.1109/noms54207.2022.9789888",
+  "arxiv": "2111.10967",
+  "url": "https://doi.org/10.1109/noms54207.2022.9789888",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "filho2025role",
+  "title": "The Role of Zero Trust Architecture in Modern Cybersecurity: Integration with IAM and Emerging Technologies",
+  "authors": [
+   "Wilson Leite Rebou\u00e7as Filho"
+  ],
+  "year": 2025,
+  "venue": "Brazilian Journal of Development",
+  "doi": "10.34117/bjdv11n1-060",
+  "arxiv": null,
+  "url": "https://doi.org/10.34117/bjdv11n1-060",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "cambodia2025zero",
+  "title": "Zero Trust And Micro-Segmentation: Strengthening Network Security",
+  "authors": [
+   "Ph.D. student, City University, Cambodia",
+   "Ibu A Wonor",
+   "Dr Martha O Musa",
+   "University of Port Harcourt, Rivers State, Nigeria",
+   "Christopher M. Osazuwa",
+   "City University, Cambodia, African Campus"
+  ],
+  "year": 2025,
+  "venue": "The American Journal of Management and Economics Innovations",
+  "doi": "10.37547/tajmei/volume07issue10-05",
+  "arxiv": null,
+  "url": "https://doi.org/10.37547/tajmei/volume07issue10-05",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "dhiman2024review",
+  "title": "A Review and Comparative Analysis of Relevant Approaches of Zero Trust Network Model",
+  "authors": [
+   "Poonam Dhiman",
+   "Neha Saini",
+   "Yonis Gulzar",
+   "Sherzod Turaev",
+   "Amandeep Kaur",
+   "Khair Ul Nisa",
+   "Yasir Hamid"
+  ],
+  "year": 2024,
+  "venue": "Sensors",
+  "doi": "10.3390/s24041328",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/s24041328",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "srinivas2025evaluating",
+  "title": "Evaluating the Effectiveness of Zero-Trust Architectures in Modern Cyber Security",
+  "authors": [
+   "Kodi Srinivas",
+   "Rasveen",
+   "C Kavitha",
+   "Rupesh Kumar Mishra",
+   "T. Haripriya",
+   "B Ramana Reddy"
+  ],
+  "year": 2025,
+  "venue": "International Conference on Sustainability, Innovation & Technology (ICSIT)",
+  "doi": "10.1109/icsit65336.2025.11294850",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/icsit65336.2025.11294850",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "kuijf2019standardized",
+  "title": "Standardized Assessment of Automatic Segmentation of White Matter Hyperintensities and Results of the WMH Segmentation Challenge",
+  "authors": [
+   "Hugo J. Kuijf",
+   "Adria Casamitjana",
+   "D. Louis Collins",
+   "Mahsa Dadar",
+   "Achilleas Georgiou",
+   "Mohsen Ghafoorian",
+   "Dakai Jin",
+   "April Khademi",
+   "Jesse Knight",
+   "Hongwei Li",
+   "Xavier Llado",
+   "J. Matthijs Biesbroek"
+  ],
+  "year": 2019,
+  "venue": "IEEE Transactions on Medical Imaging",
+  "doi": "10.1109/tmi.2019.2905770",
+  "arxiv": "1904.00682",
+  "url": "https://doi.org/10.1109/tmi.2019.2905770",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "dey2025impact",
+  "title": "Impact of Zero Trust Architecture on Stock Exchange Network Security: A Quantitative Evaluation of Access Control and Incident Reduction",
+  "authors": [
+   "Binayan Dey"
+  ],
+  "year": 2025,
+  "venue": "ASRC Procedia: Global Perspectives in Science and Scholarship",
+  "doi": "10.63125/dcvska73",
+  "arxiv": null,
+  "url": "https://doi.org/10.63125/dcvska73",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sayfullaev2026quantitative",
+  "title": "Quantitative Graph-Based Security Domain Segmentation for Corporate Network Risk Reduction",
+  "authors": [
+   "Sherzod Sayfullaev",
+   "Abdukhalil Ganiev",
+   "Sergei Kesel",
+   "Nargiza Sayfullaeva"
+  ],
+  "year": 2026,
+  "venue": "Digitalen Hochschulbibliothek Sachsen-Anhalt (Universit\u00e4ts- und Landesbibliothek Sachsen-Anhalt)",
+  "doi": "10.25673/125486",
+  "arxiv": null,
+  "url": "https://doi.org/10.25673/125486",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "odule2026simulation",
+  "title": "Simulation-Based Validation of a Low-Cost Open-Source Micro-Segmentation Framework for Zero-Trust Lite Implementation in SMEs: Efficacy, Overhead, and Practical Considerations",
+  "authors": [
+   "Tola John Odule",
+   "Khadijat-Kubrat Adebisi Abdullah",
+   "Femi E. Ayo",
+   "Basit A. Adetona",
+   "Oluwakemi Rukayat Giwa"
+  ],
+  "year": 2026,
+  "venue": "Nigerian Journal of Physics",
+  "doi": "10.62292/njp.v35i3.2026.566",
+  "arxiv": null,
+  "url": "https://doi.org/10.62292/njp.v35i3.2026.566",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "adedoyin2026zero",
+  "title": "Zero-trust Architecture for Modern Cybersecurity",
+  "authors": [
+   "David Adedoyin"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.7535861",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7535861",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "niedielnitsev2026micro",
+  "title": "MICRO-SEGMENTATION OF IOT NETWORKS IN THE ZERO TRUST ARCHITECTURE",
+  "authors": [
+   "Ivan Niedielnitsev",
+   "Ivan Antipov"
+  ],
+  "year": 2026,
+  "venue": "Cybersecurity Education Science Technique",
+  "doi": "10.28925/2663-4023.2026.34.1336",
+  "arxiv": null,
+  "url": "https://doi.org/10.28925/2663-4023.2026.34.1336",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "bondhala2025modern",
+  "title": "Modern Defense Paradigms: Zero Trust Architecture, Network Segmentation, and Micro-Segmentation",
+  "authors": [
+   "Subhash Bondhala"
+  ],
+  "year": 2025,
+  "venue": "International Journal of Scientific Research in Computer Science Engineering and Information Technology",
+  "doi": "10.32628/cseit25112714",
+  "arxiv": null,
+  "url": "https://doi.org/10.32628/cseit25112714",
+  "verified_by": "crossref-doi"
+ }
+]
