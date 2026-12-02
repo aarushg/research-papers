@@ -51,3 +51,6 @@ The data are synthetic or generated locally; the paper states this. Results are 
 
 ## How to cite
 See `CITATION.cff`. Licence: paper CC BY 4.0; code MIT (`LICENSE-CODE`).
+
+## DOI
+[10.5281/zenodo.24758111](https://doi.org/10.5281/zenodo.24758111)
