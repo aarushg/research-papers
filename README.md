@@ -32,6 +32,25 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 Through conducting research on the persistence and detection of poisoned skills in self-improving large language model agents that rewrite their own skill libraries, this study investigates how modification depth thresholds influence malicious skill visibility. The objective is to quantify detection efficacy under varying depth limits, employing a literature verification phase followed by a sandboxed simulation that iteratively copies and modifies skills within a synthetic library. The simulation produced ten malicious skill instances, each subjected to up to six modification layers, and applied a detection rule that flags a skill only if its modification depth is less than or equal to a specified threshold. Detection rates were uniformly 1.0 across thresholds of 2, 4, and 6, with zero undetected malicious skills, confirming that the employed rule remains fully effective even as modification depth increases. The takeaway is that, within the tested framework, depth-based detection thresholds do not compromise the identification of poisoned skills, suggesting robustness of simple depth-aware filters in self-evolving agent ecosystems.
 
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** When an LLM agent can rewrite its own skill library, a malicious skill can persist through those rewrites. The paper asks whether a simple rule — flag a skill if its modification depth is at or below a threshold — still catches poisoned skills as that depth grows.
+
+**What was done, and what was found.** After a literature pass, the authors ran a sandboxed simulation of a synthetic skill library: 100 skills, ten of them seeded with a malicious payload, stored as structured markdown. Over ten self-improvement cycles, the agent picks a skill at random, clones it, increments a modification-depth counter, and adds the clone back. A fixed random seed was used; the paper reports that two independent executions with the same seed produced identical libraries. A detector then flags a skill only if its modification depth is less than or equal to a chosen threshold. At thresholds of 2, 4, and 6, the detection rate was 1.0 in each case, with zero undetected malicious skills.
+
+**Why it matters.** If you are building a self-improving agent, a cheap modification-depth counter can be an early warning — but only as a first line of defense. The paper argues that skill libraries still need provenance, and that complementary checks (for example semantic similarity or checks of skill behavior) still matter, because an attacker who rephrases or hides the payload may slip past a depth-only filter.
+
+**Limitations and open questions.** The library is small, synthetic, and deterministic. The paper only tested thresholds of 2, 4, and 6 and did not run a broader sensitivity analysis, so the perfect scores may be tied to those choices. The detection rule assumes the malicious payload is copied verbatim; the paper warns that obfuscation or “semantic drift” could defeat it, and that a shallow depth rule can also be overly conservative and may flag legitimate modifications. The literature came from free public APIs, and the drafting model saw abstracts only. A suggested follow-up is to try the same idea on a real agent stack.
+
+**Questions you may get, and short answers.**
+
+- *So the filter is perfect, and the problem is solved?* In this synthetic setup, every malicious skill was caught at those three thresholds. The paper does not claim that will hold on real, messy skill libraries, and it did not test other threshold values.
+- *What if the attacker rewrites the malicious content so it looks new?* The paper flags this directly: the filter assumes the payload is preserved when the skill is copied. If the agent repackages or obfuscates the content, depth alone may not be enough.
+- *Will this also flag normal improvements?* The conclusion says a simple depth rule can be overly conservative and may flag benign skills that were legitimately modified. The paper does not report a false-positive rate.
+- *Is this a real agent?* No. It is an offline simulation with a fixed seed. The paper says no field measurements were involved.
+
 ```bibtex
 @misc{evaluatingpersistenceofpoisonedskillsinselfimproving,
   author = {Gupta, Aarush},
@@ -50,6 +69,25 @@ Through conducting research on the persistence and detection of poisoned skills 
 **Preprint (independent research)** · DOI: [10.5281/zenodo.24758110](https://doi.org/10.5281/zenodo.24758110)
 
 Through conducting research on the impact of micro-segmentation within Zero-Trust architectures, this study quantitatively evaluates blast-radius reduction by combining a literature review with a sandboxed simulation of a synthetic network. A 100-node undirected graph with an edge probability of 0.05 was generated, and two policies---baseline (unrestricted traversal) and segmented (partitioned into ten equal micro-segments with cross-segment edges removed)---were applied. One thousand attack-simulation runs measured reachable node counts for each policy, yielding an average reachable node count of 97.53, a maximum of 99.0, and a standard deviation of 11.9121 for the baseline, versus an average of 2.032, a maximum of 5.0, and a standard deviation of 1.4577 for the segmented policy.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** In a Zero-Trust network, cutting the network into smaller segments can sharply limit how far an attacker can move after compromising one machine. The paper measures that “blast radius” as the number of other nodes reachable from a random starting point.
+
+**What was done, and what was found.** The work pairs a literature review with a sandboxed simulation. It built a synthetic 100-node undirected graph (an Erdős–Rényi graph with edge probability 0.05) and compared two policies: a baseline that allows travel along any existing edge, and a segmented policy that splits the nodes into ten equal micro-segments and removes edges that cross those boundaries. For each policy it ran one thousand attack simulations: pick a start node at random, then use breadth-first search to count reachable nodes. The procedure was run twice in an offline container with a fixed random seed so the outputs could be checked for a match. Under the baseline, the average reachable node count was 97.53 (maximum 99.0, standard deviation 11.9121). Under the segmented policy it was 2.032 (maximum 5.0, standard deviation 1.4577).
+
+**Why it matters.** Those figures give a concrete way to discuss whether segmentation is worth the operational cost. Even this modest split — ten segments in a 100-node graph — produced a large drop in reachable nodes. The paper links that result to Zero-Trust ideas in NIST SP 800-207: verify access and apply least privilege at the segment level, especially where flat “legacy” networks still exist.
+
+**Limitations and open questions.** The graph is synthetic and highly idealized: fixed size, fixed edge probability, equal-sized segments, no real traffic, no hierarchy, and no misconfigured policy. The paper itself says the average of about two reachable nodes may not carry over to messier enterprise or cloud networks, and it did not test how sensitive the result is to those parameters. The literature review used only free public APIs, and the drafting model saw abstracts rather than full texts. Suggested follow-ups in the paper include heterogeneous topologies (for example industrial control systems), more adaptive attackers, and automating segment boundaries.
+
+**Questions you may get, and short answers.**
+
+- *Does this prove micro-segmentation works in a real company network?* No. It is a controlled simulation on a synthetic graph. The paper is explicit that these are not field measurements.
+- *Why is almost the whole graph reachable without segmentation?* In this generated graph, a random starting point could reach 97.53 nodes on average, and at most 99 of the 100 nodes, so the unsegmented network is almost fully connected from an attacker’s point of view.
+- *Would more (or fewer) segments change the result?* The paper did not vary the number of segments, the edge probability, or the segment-size mix, and it lists that as a limitation.
+- *Can the numbers be reproduced?* Yes. The repository includes `reproduce/experiment.py`. Two independent offline runs produced identical `RESULT_JSON` output.
 
 ```bibtex
 @misc{evaluatingblastradiusreductionfromnetworkmicrosegment,
@@ -142,4 +180,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 03 Dec 2026 03:50 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 04 Dec 2026 04:28 AM (Asia/Kolkata).
