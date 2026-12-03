@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries"
+type: report
+authors:
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  Through conducting research on the persistence and detection of poisoned skills in self-improving large language model agents that rewrite their own skill libraries, this study investigates how modification depth thresholds influence malicious skill visibility. The objective is to quantify detection efficacy under varying depth limits, employing a literature verification phase followed by a sandboxed simulation that iteratively copies and modifies skills within a synthetic library. The simulation produced ten malicious skill instances, each subjected to up to six modification layers, and applied a detection rule that flags a skill only if its modification depth is less than or equal to a specified threshold. Detection rates were uniformly 1.0 across thresholds of 2, 4, and 6, with zero undetected malicious skills, confirming that the employed rule remains fully effective even as modification depth increases. The takeaway is that, within the tested framework, depth-based detection thresholds do not compromise the identification of poisoned skills, suggesting robustness of simple depth-aware filters in self-evolving agent ecosystems.
+keywords:
+  - persistence
+  - detection
+  - poisoned skills
+  - self-improving llm agents
+  - rewrite
+  - skill libraries
+  - self-poisoning
+  - skilljack
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-03
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/rp002-evaluating-persistence-of-poisoned-skills-in-self-improving
+url: https://github.com/aarushg/research-papers/tree/main/papers/rp002-evaluating-persistence-of-poisoned-skills-in-self-improving

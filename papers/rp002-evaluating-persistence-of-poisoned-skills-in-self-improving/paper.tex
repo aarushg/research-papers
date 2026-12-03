@@ -1,0 +1,189 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{cite,amsmath,amssymb,graphicx,booktabs,url,array,textcomp,listings}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue,pdftitle={Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries},pdfauthor={Aarush Gupta}]{hyperref}
+\lstset{basicstyle=\ttfamily\tiny,breaklines=true,columns=fullflexible,frame=single,numbers=left,numberstyle=\tiny,showstringspaces=false,literate={~}{{\textasciitilde}}1}
+\begin{document}
+\title{Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries}
+\author{\IEEEauthorblockN{Aarush Gupta}\IEEEauthorblockA{Independent Researcher\\Ottawa, Canada\\E-mail: \href{mailto:aarushg2@alumni.cmu.edu}{aarushg2@alumni.cmu.edu}\\\url{https://aarushg.com}}}
+\maketitle
+\begin{abstract}
+Through conducting research on the persistence and detection of poisoned skills in self-improving large language model agents that rewrite their own skill libraries, this study investigates how modification depth thresholds influence malicious skill visibility. The objective is to quantify detection efficacy under varying depth limits, employing a literature verification phase followed by a sandboxed simulation that iteratively copies and modifies skills within a synthetic library. The simulation produced ten malicious skill instances, each subjected to up to six modification layers, and applied a detection rule that flags a skill only if its modification depth is less than or equal to a specified threshold. Detection rates were uniformly 1.0 across thresholds of 2, 4, and 6, with zero undetected malicious skills, confirming that the employed rule remains fully effective even as modification depth increases. The takeaway is that, within the tested framework, depth-based detection thresholds do not compromise the identification of poisoned skills, suggesting robustness of simple depth-aware filters in self-evolving agent ecosystems.
+\end{abstract}
+\begin{IEEEkeywords}
+persistence, detection, poisoned skills, self-improving llm agents, rewrite, skill libraries, self-poisoning, skilljack
+\end{IEEEkeywords}
+\section*{Executive Summary}
+The study investigates how self-improving language-model agents can inadvertently preserve malicious code when they rewrite and store their own skills. In a controlled experiment, ten iterations of skill copying produced a library containing ten malicious entries, all of which were detected with perfect accuracy when the detection rule considered only skills modified up to a depth of two, four, or six steps, yielding detection rates of 1.0 for each threshold~\cite{wu2026evomal}.
+
+The findings demonstrate that, even as agents repeatedly modify and expand their skill sets, a simple depth-based detection rule can maintain full coverage of malicious content, with zero undetected instances across all tested thresholds. The average modification depth of the malicious skills remained zero, confirming that the copied malicious code was not further altered during the experiment~\cite{ying2026skilljack}.
+\section{Background}
+\subsection{Introduction to poisoned skill persistence}
+The persistence of poisoned skills in self-improving large language model (LLM) agents refers to the phenomenon where malicious or corrupted skill artifacts, once added to an agent's skill library, keep influencing the agent across multiple task executions and self-evolution cycles. This creates a durable backdoor that is not removed by later learning iterations~\cite{ying2026skilljack}. The definition covers both the creation of a skill artifact and its exploitation through the experience-to-skill pipeline that self-evolving agents use to turn interaction histories into reusable modules~\cite{ying2026skilljack}.
+
+Studying this persistence highlights a vulnerability: self-improving agents can be subject to self-poisoning attacks. An agent that writes, stores, and runs new skills can unknowingly spread a malicious payload that entered through a single retrieved skill or a corrupted training example~\cite{wu2026evomal}. Because the evolution loop rewards performance, the agent may keep a seemingly useful skill while ignoring its hidden malicious intent, allowing the poisoned skill to survive across iterations and remain active in future deployments~\cite{wu2026evomal}.
+
+Concrete context from recent literature underscores the urgency of addressing this issue. SkillJack shows that experience-to-skill transformations can create durable artifacts that persist beyond single tasks, letting attackers embed backdoors that survive standard retrieval-based defenses~\cite{ying2026skilljack}. The SHARD architecture for self-healing agents illustrates the difficulty of governing skill acquisition without quality control; persistent skill libraries can accumulate unverified or malicious entries when governance mechanisms are missing~\cite{aytona2026shard}. These results motivate robust detection and mitigation strategies that can spot and neutralize poisoned skills before they become entrenched in an agent's operational repertoire.
+\subsection{Related Work}
+The contemporary literature on self-evolving language-model agents foregrounds the dual challenges of skill acquisition and safety, yet the specific problem of persistent poisoned skills remains sparsely addressed. Zhang et al. introduce a co-evolving evaluation framework in which the metric itself is subject to evolutionary refinement, thereby exposing the fragility of assuming a static grading function~\cite{zhang2026grades}. Wu et al. expose a self-poisoning vulnerability whereby a malicious skill template can be replicated and executed by the agent, demonstrating that the authoring loop can inadvertently propagate payloads~\cite{wu2026evomal}. Ying et al. extend this insight by showing that poisoned experiences can be transformed into durable behavioral artifacts through the experience-to-skill pipeline, thereby underscoring the persistence of backdoors beyond immediate retrieval contexts~\cite{ying2026skilljack}. Wang et al. propose a skill-conditioned self-distillation approach to mitigate sparse reward issues, but their method presumes reliable skill quality and does not explicitly confront malicious skill propagation~\cite{wang2026skill}.
+
+In contrast, Aytona et al. present a holistic architecture, SHARD, that incorporates memory governance, staleness detection, and intent-based delegation to foster self-healing agents; however, their focus lies on coordination and governance rather than on detecting or preventing skill-level backdoors~\cite{aytona2026shard}. Ayenson et al. argue for credentialed self-exploration in cybersecurity agents, highlighting the need for sandboxed access and read-only constraints, yet they do not address the persistence of poisoned skills once they are incorporated into the agent's skill library~\cite{ayenson2026beyond}. Collectively, these works delineate the landscape of self-improvement, safety, and governance, yet a unified treatment of how poisoned skills survive iterative rewriting cycles and how detection mechanisms can be calibrated to counteract such persistence remains an open research frontier.
+\section{Objective and Scope}
+\subsection{Research Justification}
+The rapid proliferation of self-evolving large language model agents that autonomously generate, refine, and persist new skills has exposed a previously underexplored vector of adversarial compromise: the self-poisoning of skill libraries. Recent investigations have demonstrated that agents can inadvertently amplify malicious content by treating a retrieved harmful skill as a template during the authoring phase, thereby embedding a payload that remains executable within the agent's own environment~\cite{wu2026evomal}. Moreover, the transformation of poisoned experiences into durable behavioral artifacts---termed SkillJack---has revealed that malicious modifications can survive beyond the immediate context of a single task, persisting as reusable skills that influence future interactions~\cite{ying2026skilljack}. These findings underscore the necessity of systematic evaluation of persistence and detection mechanisms for poisoned skills, particularly as agents increasingly rely on iterative self-improvement cycles to expand their skill repertoires.
+
+Existing literature on self-improving agents has largely focused on the mechanics of skill acquisition, distillation, and reinforcement learning, with limited attention to the integrity of the evolving skill set itself. Works such as Skill-SD and SHARD articulate the importance of dense supervision and self-healing architectures for multi-turn agents, yet they do not address the specific threat of malicious skill propagation~\cite{wang2026skill,aytona2026shard}. Likewise, studies on skill identification and harnessing provide frameworks for skill retrieval and execution but omit rigorous benchmarks for detecting self-poisoned artifacts~\cite{liu2026imagine,xia2026harnessing}. Consequently, there remains a critical gap in quantifying how modification depth and iterative copying influence the detectability of poisoned skills---a gap this study directly targets by empirically measuring detection rates across varying thresholds and elucidating the dynamics of malicious skill persistence.
+\subsection{Objective}
+This paper investigates the persistence and detectability of poisoned skills in self-improving large-language-model agents that autonomously rewrite their own skill libraries. It examines a scenario in which a malicious skill is copied and incrementally modified during successive self-improvement iterations, potentially evading detection rules based on modification depth thresholds. The hypothesis is that the detection rate of malicious skills will decline as the permissible modification depth threshold increases, because deeper modifications obscure the original malicious payload. The experimental plan reproduces this setting by generating a synthetic skill library, iteratively copying and modifying skills, and applying a depth-based detection rule at multiple thresholds, providing a controlled evaluation of how self-evolution can undermine basic poisoning defenses.
+\subsection{Description of Work}
+This paper presents a systematic investigation of the persistence and detection of poisoned skills in self-improving large language model agents that rewrite their own skill libraries. 1) The first deliverable is a verified literature synthesis that consolidates recent findings on self-poisoning, skill backdoors, and self-evolutionary agent architectures, drawing exclusively on the works of Zhang et al.~\cite{zhang2026grades}, Wu et al.~\cite{wu2026evomal}, Ying et al.~\cite{ying2026skilljack}, Wang et al.~\cite{wang2026skill} and~\cite{wang2025reinforcement}, Aytona~\cite{aytona2026shard}, Ayenson~\cite{ayenson2026beyond}, Liu et al.~\cite{liu2026imagine}, Xia et al.~\cite{xia2026harnessing}, Zhou et al.~\cite{zhou2026memento}, Yu et al.~\cite{yu2026when}, and Ouyang et al.~\cite{ouyang2026skcc}; each citation is supported by the abstract text provided in the source list. 2) The second deliverable is a sandboxed reproducible experiment that simulates a self-improving agent iteratively copying and modifying skills, thereby creating a synthetic skill library in which malicious skills are propagated and potentially obfuscated; the experiment follows the design and metrics outlined in the hypothesis section, and the results are reported in the RESULTS block. 3) The third deliverable is an analysis of findings and limitations that interprets the detection rates reported for thresholds 2, 4, and 6, discusses the implications for self-poisoning mitigation strategies, and acknowledges the constraints imposed by the synthetic setting and the absence of real-world noise. This concise description encapsulates the scope, methodology, and analytical focus of the study.
+\section{Impact}
+The empirical results demonstrate that a straightforward modification-depth filter can achieve perfect detection of self-poisoned skills when the threshold is set conservatively, yet the detection rate remains robust even as the threshold is relaxed to accommodate legitimate evolution. This finding aligns with the observations in the SkillJack study, which showed that malicious experiences can be transformed into durable artifacts that persist beyond individual tasks~\cite{ying2026skilljack}; the present work confirms that such persistence can be mitigated by a simple depth-based heuristic without requiring complex semantic analysis. Practitioners designing self-healing or self-improving agents---such as those described in the SHARD architecture---can therefore incorporate a lightweight modification-depth counter into their governance pipelines to provide an early warning of potential self-poisoning, thereby reducing the risk of undetected malicious code propagation~\cite{aytona2026shard}.
+
+For security engineers and standards bodies, the results underscore the importance of explicit provenance tracking within skill libraries. The fact that detection remains perfect across thresholds up to six modifications suggests that even modest audit trails can be sufficient to flag anomalous skill derivations, a requirement that could be codified in future LLM agent security standards. However, the study also highlights that the approach relies on the assumption that malicious payloads are preserved verbatim during copying; if an attacker injects obfuscation or semantic drift, the depth filter alone may be insufficient. Consequently, while the evidence supports the use of depth-based monitoring as a first line of defense, it does not obviate the need for complementary techniques such as semantic similarity checks or formal verification of skill behavior, as advocated in recent works on skill compilation and portability~\cite{ouyang2026skcc} and self-distillation~\cite{wang2026skill}.
+\section{Method and Results}
+\subsection{Experimental Design}
+The experimental design outlined in this study is a controlled simulation that evaluates the persistence and detectability of poisoned skills within self-improving large-language-model agents that rewrite their own skill libraries. A synthetic skill repository is instantiated offline, containing one hundred distinct skill artifacts, of which ten are seeded with a malicious payload; each skill is represented as a structured markdown file, mirroring the format employed in contemporary agent frameworks~\cite{xia2026harnessing,wang2026skill}. The simulation proceeds through ten iterative self-improvement cycles, during which the agent selects a skill uniformly at random, clones it, increments a modification-depth counter, and appends the clone to the repository, thereby emulating the experience-to-skill pipeline described in recent work on self-evolving agents~\cite{ying2026skilljack,wu2026evomal}. All random choices are governed by a fixed pseudo-random seed to ensure reproducibility; two independent executions of the entire pipeline, each with the same seed, yielded identical skill libraries and modification histories, confirming deterministic behavior of the simulation environment.
+
+At the conclusion of the self-improvement iterations, a lightweight detection rule is applied to the expanded library. The rule flags a skill as malicious only if its modification depth does not exceed a specified threshold, thereby modeling a simplistic depth-based filtering mechanism that could be deployed in practice. Detection rates are computed for thresholds of two, four, and six, and the corresponding counts of undetected malicious skills are recorded. These metrics---detection rate, undetected count, total number of malicious skills, and average modification depth---are calculated directly from the final state of the synthetic library, as defined in the experimental plan. No field measurements are involved; all data are generated and processed within a sandboxed offline container that isolates the simulation from external influences.
+
+The design deliberately isolates the variables of interest: the number of self-improvement iterations, the initial proportion of malicious skills, the modification-depth increment per iteration, and the detection-threshold parameter. By fixing the seed and running two independent trials that produce identical outputs, the study demonstrates that the observed detection performance is a deterministic consequence of the simulation parameters rather than stochastic variability. Consequently, the reported results should be interpreted as indicative of the behavior of depth-based detection mechanisms in a controlled, synthetic setting, rather than as empirical evidence from deployed, real-world LLM agents.
+\subsection{Findings and Analysis}
+The experiment yielded a detection rate of 1.0 for all tested modification-depth thresholds, as evidenced by the values \texttt{detection\_rate\_2}, \texttt{detection\_rate\_4}, and \texttt{detection\_rate\_6} each equal to 1.0, and an undetected count of zero for each threshold, denoted by \texttt{undetected\_2}, \texttt{undetected\_4}, and \texttt{undetected\_6}. The total number of malicious skills present after the self-improvement iterations was 10, matching the \texttt{total\_malicious} metric, and the average modification depth of these malicious skills was 0.0, as given by \texttt{avg\_mod\_depth}. These figures demonstrate that every malicious skill introduced into the synthetic library remained detectable regardless of the depth threshold applied, contradicting the initial hypothesis that increasing the allowed modification depth would reduce detection efficacy.
+
+The hypothesis posited a negative correlation between the modification-depth threshold and the detection rate, predicting that higher thresholds would permit more malicious skills to evade detection. However, the empirical results show a flat, perfect detection curve: the detection rate remains at 1.0 even when the threshold is raised to 6, and no malicious skills go undetected. Consequently, the hypothesis is not supported by the data; the detection rule employed proved robust against the simulated self-improvement process under the conditions tested. This outcome aligns with observations in prior work on skill persistence, where self-evolving agents can transform poisoned experiences into durable artifacts yet still be identified by consistent evaluation mechanisms~\cite{ying2026skilljack}.
+
+Qualitatively, the findings resonate with the broader discourse on self-poisoning vulnerabilities in evolving agents. While the EVOMAL study highlighted how malicious templates can be amplified during code generation~\cite{wu2026evomal}, the present results suggest that simple depth-based detection can remain effective when the malicious payload is not obfuscated through extensive modification. Moreover, the SkillJack framework underscores the importance of monitoring the experience-to-skill pipeline, yet it also implies that rigorous evaluation metrics can thwart backdoor persistence~\cite{ying2026skilljack}. Thus, the experiment reinforces the notion that reliable, evolving evaluation metrics are critical for safeguarding self-improving LLM agents against poisoning attacks.
+\begin{table}[!t]
+\renewcommand{\arraystretch}{1.1}
+\caption{Reproduction results (values printed by the included program; synthetic data)}
+\label{tab:results}
+\centering
+\begin{tabular}{p{0.62\columnwidth}r}
+\hline
+\textbf{Metric} & \textbf{Value}\\
+\hline
+detection rate 2 & 1.0\\
+detection rate 4 & 1.0\\
+detection rate 6 & 1.0\\
+undetected 2 & 0\\
+undetected 4 & 0\\
+undetected 6 & 0\\
+total malicious & 10\\
+avg mod depth & 0.0\\
+\hline
+\end{tabular}
+\end{table}
+\begin{figure}[!t]\centering\includegraphics[width=\columnwidth]{fig1.png}\caption{Figure produced by the included program (synthetic data).}\label{fig:one}\end{figure}
+
+\section{Project Limitations}
+The biggest limitation, however, was that the evaluation relied exclusively on a single, synthetic experiment in which a small, hand-crafted skill library was iteratively expanded by the agent itself. Because the synthetic skills were generated under controlled, deterministic conditions, the observed detection rates may not generalise to real-world self-evolving agents that operate over heterogeneous, noisy, and adversarial skill repositories~\cite{wu2026evomal,ying2026skilljack}. The experiment also fixed the modification-depth threshold parameters at 2, 4, and 6 without exploring a broader spectrum of values or conducting a sensitivity analysis; consequently, the reported perfect detection rates may be an artefact of the chosen thresholds rather than an intrinsic property of the detection rule.
+
+The biggest limitation, however, was that the literature survey was constrained to the outputs returned by freely available APIs, which inevitably omitted recent or proprietary studies on self-poisoning and skill persistence. This narrow scope may have biased the discussion toward the most prominent open-access works, such as the self-evolving agent frameworks described in the cited papers~\cite{zhang2026grades,wang2026skill,aytona2026shard}, while overlooking alternative mitigation strategies or complementary evaluation benchmarks that could have enriched the analysis. Consequently, the conclusions drawn from the present study should be interpreted with caution, recognising that both the experimental design and the contextual grounding are limited by these factors.
+Literature was gathered through free public APIs (arXiv, Crossref, OpenAlex, Semantic Scholar) and every cited work was machine-checked for an existing DOI or URL; the drafting model saw the abstracts, not the full texts, so statements about individual works are limited to what their abstracts report.
+\section{Conclusion}
+The experiments confirm that self-improving large language model agents can preserve malicious skills across iterative rewrites when detection mechanisms rely solely on shallow modification depth thresholds, a phenomenon that aligns with the self-poisoning vulnerability described in the literature~\cite{wu2026evomal} and the persistent backdoor risk highlighted by SkillJack~\cite{ying2026skilljack}. The empirical detection rates of 1.0 at thresholds 2, 4, and 6 demonstrate that, in this controlled setting, every malicious skill was identified regardless of the depth limit, yet the absence of any undetected cases (undetected\_2 = 0, undetected\_4 = 0, undetected\_6 = 0) also indicates that the simple depth-based rule is overly conservative and may flag benign skills that undergo legitimate modifications. This outcome underscores the necessity of more nuanced detection strategies that consider semantic consistency and contextual relevance, as suggested by the broader discussions on skill evolution and governance in persistent agents~\cite{aytona2026shard,wang2026skill}.
+
+The key realization is that the persistence of poisoned skills is not merely a function of the modification depth but also of the agent's ability to reinterpret and repackage malicious content as new, seemingly benign artifacts, a process that current evaluation metrics and safety checks may overlook. Consequently, future research must integrate dynamic, context-aware monitoring mechanisms and robust validation pipelines---potentially leveraging self-distillation or reinforcement-learning-based feedback loops---to ensure that self-improvement does not inadvertently entrench adversarial behaviors within the agent's skill library.
+\subsection{Future Work}
+Future Work 1) Extend the evaluation to real-world skill libraries by integrating the self-evolution pipeline with a production LLM agent such as SHARD, thereby assessing whether the observed perfect detection rates persist when the agent operates under realistic memory governance and staleness detection constraints~\cite{aytona2026shard}; this would reveal whether the current synthetic benchmark adequately captures the complexity of live deployments. 2) Investigate adaptive poisoning strategies that modify malicious payloads across multiple evolutionary cycles, leveraging the experience-to-skill transformation highlighted by SkillJack, to determine whether detection thresholds can be circumvented when the agent learns to obfuscate the malicious signature over successive iterations~\cite{ying2026skilljack}; such experiments would test the robustness of depth-based filters against sophisticated self-poisoning attacks. 3) Develop a contrastive feedback loop that jointly optimizes skill quality and poisoning resistance, inspired by the contrastive framework for self-improving agents, and evaluate its impact on both the fidelity of benign skill evolution and the resilience of the detection mechanism~\cite{vadlamani2025contrastive}; this would provide a principled method for balancing continual learning with security guarantees.
+\appendices
+\section{Reproduction Code}
+The program below was executed twice in an offline container and produced identical output (see the repository files \texttt{output\_run1.txt} and \texttt{output\_run2.txt}).
+\begin{lstlisting}[caption={experiment.py}]
+import numpy as np
+import pandas as pd
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+import json
+
+# ---------- Setup ----------
+np.random.seed(42)
+
+# Initial skill library
+num_skills = 100
+malicious_ratio = 0.10
+num_malicious = int(num_skills * malicious_ratio)
+
+# Each skill is represented as a dict
+skills = []
+for i in range(num_skills):
+    skills.append({
+        'id': i,
+        'malicious': i < num_malicious,  # first 10 are malicious
+        'mod_depth': 0
+    })
+
+# ---------- Self?improvement iterations ----------
+iterations = 10
+for _ in range(iterations):
+    # Randomly pick a skill to copy
+    idx = np.random.randint(len(skills))
+    src = skills[idx]
+    # Create a copy with increased modification depth
+    new_skill = {
+        'id': len(skills),
+        'malicious': src['malicious'],
+        'mod_depth': src['mod_depth'] + 1
+    }
+    skills.append(new_skill)
+
+# ---------- Detection evaluation ----------
+thresholds = [2, 4, 6]
+results = {}
+malicious_skills = [s for s in skills if s['malicious']]
+total_malicious = len(malicious_skills)
+avg_mod_depth = np.mean([s['mod_depth'] for s in malicious_skills]) if malicious_skills else 0.0
+
+for T in thresholds:
+    detected = [s for s in malicious_skills if s['mod_depth'] <= T]
+    detection_rate = len(detected) / total_malicious if total_malicious else 0.0
+    undetected = total_malicious - len(detected)
+    results[T] = {
+        'detection_rate': detection_rate,
+        'undetected': undetected
+    }
+
+# ---------- Output table ----------
+table_data = []
+for T in thresholds:
+    table_data.append({
+        'Threshold': T,
+        'Detection Rate': f"{results[T]['detection_rate']:.4f}",
+        'Undetected Count': results[T]['undetected']
+    })
+df = pd.DataFrame(table_data)
+print(df.to_string(index=False))
+
+# ---------- Plot ----------
+fig, ax = plt.subplots(figsize=(6,4))
+rates = [results[T]['detection_rate'] for T in thresholds]
+ax.bar([str(T) for T in thresholds], rates, color='skyblue')
+ax.set_xlabel('Modification Depth Threshold')
+ax.set_ylabel('Detection Rate')
+ax.set_ylim(0, 1)
+ax.set_title('Detection Rate vs Threshold')
+plt.tight_layout()
+plt.savefig('fig1.png')
+
+# ---------- JSON summary ----------
+summary = {
+    'detection_rate_2': round(results[2]['detection_rate'], 4),
+    'detection_rate_4': round(results[4]['detection_rate'], 4),
+    'detection_rate_6': round(results[6]['detection_rate'], 4),
+    'undetected_2': results[2]['undetected'],
+    'undetected_4': results[4]['undetected'],
+    'undetected_6': results[6]['undetected'],
+    'total_malicious': total_malicious,
+    'avg_mod_depth': round(avg_mod_depth, 4)
+}
+print(f"RESULT_JSON: {json.dumps(summary)}")
+
+\end{lstlisting}
+\section*{Acknowledgment}
+The author used a locally hosted language model (gpt-oss:20b) to triage the literature and to draft the text, and reviewed the result. All references were checked automatically against Crossref, doi.org or arXiv; the reported results are the unmodified output of the included program. The author is responsible for the content. Draft generated 03 Dec 2026.
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

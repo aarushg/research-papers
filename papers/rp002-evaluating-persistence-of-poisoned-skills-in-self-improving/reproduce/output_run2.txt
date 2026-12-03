@@ -1,0 +1,5 @@
+ Threshold Detection Rate  Undetected Count
+         2         1.0000                 0
+         4         1.0000                 0
+         6         1.0000                 0
+RESULT_JSON: {"detection_rate_2": 1.0, "detection_rate_4": 1.0, "detection_rate_6": 1.0, "undetected_2": 0, "undetected_4": 0, "undetected_6": 0, "total_malicious": 10, "avg_mod_depth": 0.0}

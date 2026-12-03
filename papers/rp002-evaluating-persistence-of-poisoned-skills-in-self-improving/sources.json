@@ -1,0 +1,267 @@
+[
+ {
+  "key": "zhang2026grades",
+  "title": "Who Grades the Grader? Co-Evolving Evaluation Metrics and Skills for Self-Improving LLM Agents",
+  "authors": [
+   "Xing Zhang",
+   "Guanghui Wang",
+   "Yanwei Cui",
+   "Ziyuan Li",
+   "Wei Qiu",
+   "Bing Zhu",
+   "Peiyang He"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2607.12790",
+  "url": "https://arxiv.org/abs/2607.12790",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "wu2026evomal",
+  "title": "EVOMAL: Self-Poisoning in Self-Evolving Coding Agents",
+  "authors": [
+   "Xiaodong Wu",
+   "Yu Shi",
+   "Qi Li",
+   "Zhimin Zhao",
+   "Xiangman Li",
+   "Bram Adams",
+   "Ahmed E. Hassan",
+   "Jianbing Ni"
+  ],
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2608.25776",
+  "arxiv": "2608.25776",
+  "url": "https://doi.org/10.48550/arxiv.2608.25776",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "ying2026skilljack",
+  "title": "SkillJack: Persistent Skill Backdoors in Self-Evolving Agents",
+  "authors": [
+   "Zonghao Ying",
+   "XiangFan Wu",
+   "Huiyu Wu",
+   "Xing Zheng",
+   "Huangsheng Cheng",
+   "Xiaorong Shi",
+   "Jing Guo"
+  ],
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2608.03509",
+  "arxiv": "2608.03509",
+  "url": "https://doi.org/10.48550/arxiv.2608.03509",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "wang2026skill",
+  "title": "Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents",
+  "authors": [
+   "Hao Wang",
+   "Guozhi Wang",
+   "Han Xiao",
+   "Yufeng Zhou",
+   "Yue Pan",
+   "Jichao Wang",
+   "Ke Xu",
+   "Yafei Wen",
+   "Xiaohu Ruan",
+   "Xiaoxin Chen",
+   "Honggang Qi"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2604.10674",
+  "url": "https://arxiv.org/abs/2604.10674",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "wang2025reinforcement",
+  "title": "Reinforcement Learning for Self-Improving Agent with Skill Library",
+  "authors": [
+   "Jiongxiao Wang",
+   "Qiaojing Yan",
+   "Yawei Wang",
+   "Yijun Tian",
+   "Soumya Smruti Mishra",
+   "Zhichao Xu",
+   "Megha Gandhi",
+   "Panpan Xu",
+   "Lin Lee Cheong"
+  ],
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2512.17102",
+  "url": "https://arxiv.org/abs/2512.17102",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "aytona2026shard",
+  "title": "SHARD: Composable Infrastructure for Self-healing, Persistent LLM Agents",
+  "authors": [
+   "Christopher Aytona"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.6898739",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6898739",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ayenson2026beyond",
+  "title": "Beyond Prescribed Intelligence: Toward Self-Directed Skill Acquisition in LLM-Based Cybersecurity Agents",
+  "authors": [
+   "Mika D Ayenson"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.6438922",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6438922",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "liu2026imagine",
+  "title": "Imagine Before Acting: Prospective Skill Identification for LLM Agents",
+  "authors": [
+   "Shuo Liu",
+   "Yutong Yang",
+   "Haohao Xiao",
+   "Mouxing Yang",
+   "Xi Peng"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2609.01642",
+  "url": "https://arxiv.org/abs/2609.01642",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "xia2026harnessing",
+  "title": "Harnessing Agent Skills: Architectural Patterns and a Reference Architecture for Skill-Mediated LLM Agents",
+  "authors": [
+   "Boming Xia",
+   "Liming Zhu",
+   "Zhenchang Xing",
+   "Qinghua Lu",
+   "Dino Sejdinovic",
+   "Xiwei Xu"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.6871959",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6871959",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "shuo2025scientific",
+  "title": "Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents",
+  "authors": [
+   "Ren, Shuo",
+   "Can Xie",
+   "Jian Yu Pu",
+   "Ren, Zhenjiang",
+   "ChunLin Leng",
+   "Jiajun Zhang"
+  ],
+  "year": 2025,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2503.24047",
+  "arxiv": "2503.24047",
+  "url": "https://doi.org/10.48550/arxiv.2503.24047",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "zhou2026memento",
+  "title": "Memento-Skills: Let Agents Design Agents",
+  "authors": [
+   "Huichi Zhou",
+   "Siyuan Guo",
+   "Anjie Liu",
+   "Zhongwei Yu",
+   "Ziqin Gong",
+   "Bowen Zhao",
+   "Zhixun Chen",
+   "Menglong Zhang",
+   "Yihang Chen",
+   "Jinsong Li",
+   "Runyu Yang",
+   "Qiangbin Liu",
+   "Xinlei Yu",
+   "Jianmin Zhou",
+   "Na Wang",
+   "Chunyang Sun",
+   "Jun Wang"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2603.18743",
+  "url": "https://arxiv.org/abs/2603.18743",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "yu2026when",
+  "title": "When Non-Adversarial Noise Hurts Learning: Benchmarking Skill Self-Evolution in Agents",
+  "authors": [
+   "Tao Yu",
+   "Zhongtian Luo",
+   "Yuchen Long",
+   "Yiheng Lu",
+   "Yuxuan Zhou",
+   "Yanpei Gong",
+   "Siyi Cao",
+   "Yuqing Wu",
+   "Haopeng Jin",
+   "Zhenghao Zhang",
+   "Yujia Yang",
+   "Jingmin Zhu"
+  ],
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2610.19910",
+  "arxiv": "2610.19910",
+  "url": "https://doi.org/10.48550/arxiv.2610.19910",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "ouyang2026skcc",
+  "title": "SkCC: Portable and Secure Skill Compilation for Cross-Framework LLM Agents",
+  "authors": [
+   "Yipeng Ouyang",
+   "Yi Xiao",
+   "Yuhao Gu",
+   "Xianwei Zhang"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2605.03353",
+  "url": "https://arxiv.org/abs/2605.03353",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "vadlamani2025contrastive",
+  "title": "A Contrastive Feedback Loops-Based Unified Framework For Generating Self-Improving LLM Agents Using PL-RL",
+  "authors": [
+   "Ravi Kiran Vadlamani",
+   "DPU",
+   "Mahesh Reddy Konatham"
+  ],
+  "year": 2025,
+  "venue": "",
+  "doi": "10.36227/techrxiv.176583871.16158474/v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.36227/techrxiv.176583871.16158474/v1",
+  "verified_by": "crossref-doi"
+ }
+]
