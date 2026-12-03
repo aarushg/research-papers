@@ -24,3 +24,6 @@ version: 1.0.0
 date-released: 2026-12-03
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/rp002-evaluating-persistence-of-poisoned-skills-in-self-improving
 url: https://github.com/aarushg/research-papers/tree/main/papers/rp002-evaluating-persistence-of-poisoned-skills-in-self-improving
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24778381"
