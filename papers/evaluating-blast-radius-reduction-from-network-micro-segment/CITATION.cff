@@ -20,8 +20,8 @@ keywords:
 license: CC-BY-4.0
 version: 1.0.0
 date-released: 2026-12-02
-repository-code: https://github.com/aarushg/research-papers/tree/main/papers/rp001-evaluating-blast-radius-reduction-from-network-micro-segment
-url: https://github.com/aarushg/research-papers/tree/main/papers/rp001-evaluating-blast-radius-reduction-from-network-micro-segment
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/evaluating-blast-radius-reduction-from-network-micro-segment
+url: https://github.com/aarushg/research-papers/tree/main/papers/evaluating-blast-radius-reduction-from-network-micro-segment
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24758110"

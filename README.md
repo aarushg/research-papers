@@ -9,7 +9,7 @@ He holds an M.S. in Information Security Management and Policy from Carnegie Mel
 - GitHub: [github.com/aarushg](https://github.com/aarushg)
 - This repo: [aarushg/research-papers](https://github.com/aarushg/research-papers)
 
-The **RP-series** papers in this repository are independent research. Each one includes a machine-verified bibliography, a sandboxed reproduction (run twice; identical output required), and the program that produced the reported numbers. Drafts are written with a locally hosted language model from paper *abstracts*, not full texts; please read the cited works before relying on a claim. The paper is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduction code is MIT.
+The papers in this repository are independent research. Each one includes a machine-verified bibliography, a sandboxed reproduction (run twice; identical output required), and the program that produced the reported numbers. Drafts are written with a locally hosted language model from paper *abstracts*, not full texts; please read the cited works before relying on a claim. The paper is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reproduction code is MIT.
 
 ## Publications
 
@@ -17,8 +17,8 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
-| 2026 | Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries | Preprint (independent research) | [PDF](papers/rp002-evaluating-persistence-of-poisoned-skills-in-self-improving/paper.pdf) | [10.5281/zenodo.24778381](https://doi.org/10.5281/zenodo.24778381) | [code](papers/rp002-evaluating-persistence-of-poisoned-skills-in-self-improving/) |
-| 2026 | Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures | Preprint (independent research) | [PDF](papers/rp001-evaluating-blast-radius-reduction-from-network-micro-segment/paper.pdf) | [10.5281/zenodo.24758110](https://doi.org/10.5281/zenodo.24758110) | [code](papers/rp001-evaluating-blast-radius-reduction-from-network-micro-segment/) |
+| 2026 | Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries | Preprint (independent research) | [PDF](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/paper.pdf) | [10.5281/zenodo.24778381](https://doi.org/10.5281/zenodo.24778381) | [code](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/) |
+| 2026 | Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures | Preprint (independent research) | [PDF](papers/evaluating-blast-radius-reduction-from-network-micro-segment/paper.pdf) | [10.5281/zenodo.24758110](https://doi.org/10.5281/zenodo.24758110) | [code](papers/evaluating-blast-radius-reduction-from-network-micro-segment/) |
 | 2026 | Towards Reproducible ML Benchmarking for Network Intrusion Detection: A Systematic Comparison of Random Forest, XGBoost, and MLP on CIC-IDS2017 | Independent research (March 2026) | [PDF](https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017/blob/main/Machine%20Learning%20Models%20for%20Network%20Intrusion%20Detection%20on%20CIC-IDS2017.pdf) | — | [repo](https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017) |
 | 2026 | Evidence Quality Analyzer: Automated Assessment of Evidence Standards in Software Engineering Research | Independent research (March 2026) | [PDF](https://github.com/aarushg/Quality-Analyzer-Automated-Assessment-of-Evidence-Standards-in-Software-Engineering-Research/blob/main/research_paper.pdf) | — | [repo](https://github.com/aarushg/Quality-Analyzer-Automated-Assessment-of-Evidence-Standards-in-Software-Engineering-Research) |
 | 2022 | Standardizing Zero Trust Implementation Using NIST SP 800-53 and NIST SP 800-207 | Capstone report, Heinz College of Information Systems and Public Policy, Carnegie Mellon University, in conjunction with the Software Engineering Institute | [PDF](papers/zerotrust-grad/ZeroTrust.pdf) | — | [code](papers/zerotrust-grad/) |
@@ -33,7 +33,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 Through conducting research on the persistence and detection of poisoned skills in self-improving large language model agents that rewrite their own skill libraries, this study investigates how modification depth thresholds influence malicious skill visibility. The objective is to quantify detection efficacy under varying depth limits, employing a literature verification phase followed by a sandboxed simulation that iteratively copies and modifies skills within a synthetic library. The simulation produced ten malicious skill instances, each subjected to up to six modification layers, and applied a detection rule that flags a skill only if its modification depth is less than or equal to a specified threshold. Detection rates were uniformly 1.0 across thresholds of 2, 4, and 6, with zero undetected malicious skills, confirming that the employed rule remains fully effective even as modification depth increases. The takeaway is that, within the tested framework, depth-based detection thresholds do not compromise the identification of poisoned skills, suggesting robustness of simple depth-aware filters in self-evolving agent ecosystems.
 
 ```bibtex
-@misc{rp002evaluatingpersistenceofpoisonedskillsinselfimproving,
+@misc{evaluatingpersistenceofpoisonedskillsinselfimproving,
   author = {Gupta, Aarush},
   title = {Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries},
   year = {2026},
@@ -52,7 +52,7 @@ Through conducting research on the persistence and detection of poisoned skills 
 Through conducting research on the impact of micro-segmentation within Zero-Trust architectures, this study quantitatively evaluates blast-radius reduction by combining a literature review with a sandboxed simulation of a synthetic network. A 100-node undirected graph with an edge probability of 0.05 was generated, and two policies---baseline (unrestricted traversal) and segmented (partitioned into ten equal micro-segments with cross-segment edges removed)---were applied. One thousand attack-simulation runs measured reachable node counts for each policy, yielding an average reachable node count of 97.53, a maximum of 99.0, and a standard deviation of 11.9121 for the baseline, versus an average of 2.032, a maximum of 5.0, and a standard deviation of 1.4577 for the segmented policy.
 
 ```bibtex
-@misc{rp001evaluatingblastradiusreductionfromnetworkmicrosegment,
+@misc{evaluatingblastradiusreductionfromnetworkmicrosegment,
   author = {Gupta, Aarush},
   title = {Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures},
   year = {2026},
@@ -126,7 +126,7 @@ Through conducting research on existing security standards and Zero Trust framew
 
 GitHub shows a **Cite this repository** button on each paper folder that has a `CITATION.cff`. Prefer the paper's own file (and its DOI, when one exists) over citing the repository as a whole.
 
-For an RP-series paper with a Zenodo DOI:
+For a paper with a Zenodo DOI:
 
 ```bibtex
 @misc{KEY,
