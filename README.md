@@ -17,6 +17,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
+| 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | — | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
 | 2026 | Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries | Preprint (independent research) | [PDF](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/paper.pdf) | [10.5281/zenodo.24778381](https://doi.org/10.5281/zenodo.24778381) | [code](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/) |
 | 2026 | Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures | Preprint (independent research) | [PDF](papers/evaluating-blast-radius-reduction-from-network-micro-segment/paper.pdf) | [10.5281/zenodo.24758110](https://doi.org/10.5281/zenodo.24758110) | [code](papers/evaluating-blast-radius-reduction-from-network-micro-segment/) |
@@ -26,6 +27,42 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 
 ### Abstracts and BibTeX
+<details>
+<summary><strong>2026 · Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies</strong></summary>
+
+**Preprint (independent research)**
+
+Side-channel attacks on shared cloud infrastructure pose a critical threat to the confidentiality and integrity of multi-tenant services, exploiting shared caches, memory, and hardware accelerators to infer sensitive data from co-resident virtual machines. This paper presents a rapid literature review of sixteen peer-reviewed works identified through targeted search queries across major scholarly indexes, followed by verification and relevance filtering to isolate the most pertinent studies. The review categorizes attacks into cache-based, memory-deduplication, and FPGA-based side channels, and surveys corresponding mitigation strategies such as cache partitioning, randomization, and hardware isolation. Despite advances, key open challenges remain: quantifying the effectiveness of countermeasures under realistic workloads, addressing non-inclusive cache hierarchies, and extending defenses to emerging reconfigurable cloud resources. The takeaway is that while numerous mitigation techniques exist, a unified, empirically validated framework for assessing and deploying side-channel defenses in heterogeneous cloud environments is still lacking, underscoring the need for coordinated research and industry collaboration.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** The systematic review presented herein demonstrates that side-channel attacks on shared cloud infrastructure remain a pervasive threat across all tiers of cloud service models, with cache-based, memory-deduplication, and FPGA-based attack vectors exhibiting the highest practical impact.
+
+**What was done, and what was found.** Side-channel attacks on shared cloud infrastructure pose a critical threat to the confidentiality and integrity of multi-tenant services, exploiting shared caches, memory, and hardware accelerators to infer sensitive data from co-resident virtual machines. This paper presents a rapid literature review of sixteen peer-reviewed works identified through targeted search queries across major scholarly indexes, followed by verification and relevance filtering to isolate the most pertinent studies. The review categorizes attacks into cache-based, memory-deduplication, and FPGA-based side channels, and surveys corresponding mitigation strategies such as cache partitioning, randomization, and hardware isolation. Despite advances, key open challenges remain: quantifying the effectiveness of countermeasures under realistic workloads, addressing non-inclusive cache hierarchies, and extending defenses to emerging reconfigurable cloud resources.
+
+**Why it matters.** The reviewed literature collectively demonstrates that side-channel attacks remain a tangible threat to multi-tenant cloud deployments, particularly when shared resources such as last-level caches, memory deduplication mechanisms, and FPGA fabric interconnects are exploited. Empirical studies show that cache-based techniques like Prime+Probe and FLUSH-RELOAD can achieve high-bandwidth covert channels even across cores and virtual machines, as documented in and ; similar vulnerabilities persist in modern non-inclusive cache hierarchies, as revealed by the reverse-engineering work in.
+
+**Limitations and open questions.** Limitations of This Review The present literature survey was conducted through a non-systematic search confined to freely available application programming interfaces, which restricted the accessible corpus to works indexed in open repositories such as arXiv, Crossref, OpenAlex, and Semantic Scholar; consequently, proprietary or subscription-based publications were excluded, potentially omitting recent or niche contributions that could influence the assessment of side-channel attack prevalence and mitigation efficacy.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{sidechannelattacksonsharedcloudinfrastructureasystematizationofknowledgeand,
+  author = {Gupta, Aarush},
+  title = {Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf}
+}
+```
+
+</details>
 <details>
 <summary><strong>2026 · Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges</strong></summary>
 
@@ -218,4 +255,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 04 Dec 2026 08:30 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 05 Dec 2026 03:15 AM (Asia/Kolkata).

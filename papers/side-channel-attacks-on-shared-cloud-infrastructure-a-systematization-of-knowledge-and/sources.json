@@ -1,0 +1,254 @@
+[
+ {
+  "key": "pandit2025side",
+  "title": "Side-Channel Attacks in Multi-Tenant Cloud Environments: Prevention & Mitigation",
+  "authors": [
+   "Atharv Pandit",
+   "Rakesh Pandit"
+  ],
+  "year": 2025,
+  "venue": "International Journal of Innovations in Science Engineering and Management.",
+  "doi": "10.69968/ijisem.2025v4i293-105",
+  "arxiv": null,
+  "url": "https://doi.org/10.69968/ijisem.2025v4i293-105",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "yan2019attack",
+  "title": "Attack Directories, Not Caches: Side Channel Attacks in a Non-Inclusive World",
+  "authors": [
+   "Mengjia Yan",
+   "Read Sprabery",
+   "Bhargava Gopireddy",
+   "Christopher Fletcher",
+   "Roy Campbell",
+   "Josep Torrellas"
+  ],
+  "year": 2019,
+  "venue": "IEEE Symposium on Security and Privacy (S&P)",
+  "doi": "10.1109/sp.2019.00004",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/sp.2019.00004",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "liu2016catalyst",
+  "title": "CATalyst: Defeating last-level cache side channel attacks in cloud computing",
+  "authors": [
+   "Fangfei Liu",
+   "Qian Ge",
+   "Yuval Yarom",
+   "Frank Mckeen",
+   "Carlos Rozas",
+   "Gernot Heiser",
+   "Ruby B. Lee"
+  ],
+  "year": 2016,
+  "venue": "IEEE International Symposium on High-Performance Computer Architecture (HPCA)",
+  "doi": "10.1109/hpca.2016.7446082",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/hpca.2016.7446082",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "lou2021survey",
+  "title": "A Survey of Microarchitectural Side-channel Vulnerabilities, Attacks, and Defenses in Cryptography",
+  "authors": [
+   "Xiaoxuan Lou",
+   "Tianwei Zhang",
+   "Jun Jiang",
+   "Yinqian Zhang"
+  ],
+  "year": 2021,
+  "venue": "ACM Computing Surveys",
+  "doi": "10.1145/3456629",
+  "arxiv": "2103.14244",
+  "url": "https://doi.org/10.1145/3456629",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "giechaskiel2022cross",
+  "title": "Cross-VM Covert- and Side-Channel Attacks in Cloud FPGAs",
+  "authors": [
+   "Ilias Giechaskiel",
+   "Shanquan Tian",
+   "Jakub Szefer"
+  ],
+  "year": 2022,
+  "venue": "ACM Transactions on Reconfigurable Technology and Systems",
+  "doi": "10.1145/3534972",
+  "arxiv": null,
+  "url": "https://doi.org/10.1145/3534972",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "kim2020poster",
+  "title": "POSTER: Mitigating Memory Sharing-based Side-channel Attack by Embedding Random Values in Binary for Cloud Environment",
+  "authors": [
+   "Taehun Kim",
+   "Youngjoo Shin"
+  ],
+  "year": 2020,
+  "venue": "ACM Asia Conference on Computer and Communications Security (ASIA CCS)",
+  "doi": "10.1145/3320269.3405444",
+  "arxiv": null,
+  "url": "https://doi.org/10.1145/3320269.3405444",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "tao2021scams",
+  "title": "SCAMS: A Novel Side-Channel Attack Mitigation System in IaaS Cloud",
+  "authors": [
+   "Xiaojie Tao",
+   "Liming Wang",
+   "Zhen Xu",
+   "Ru Xie"
+  ],
+  "year": 2021,
+  "venue": "IEEE Military Communications Conference (MILCOM)",
+  "doi": "10.1109/milcom52596.2021.9652991",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/milcom52596.2021.9652991",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "srivastava2026secure",
+  "title": "Secure Virtualization in Cloud Environments: A Comprehensive Review of Side-Channel Attack Mitigation Techniques",
+  "authors": [
+   "Shikhar Srivastava",
+   "Gursharan Singh",
+   "Geetika Bhardwaj"
+  ],
+  "year": 2026,
+  "venue": "International Conference on Computational Intelligence Systems and Devices (ICCISD)",
+  "doi": "10.1109/iccisd69924.2026.11731914",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/iccisd69924.2026.11731914",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "gravellier2019high",
+  "title": "High-Speed Ring Oscillator based Sensors for Remote Side-Channel Attacks on FPGAs",
+  "authors": [
+   "Joseph Gravellier",
+   "Jean-Max Dutertre",
+   "Yannick Teglia",
+   "Philippe Loubet-Moundi"
+  ],
+  "year": 2019,
+  "venue": "International Conference on ReConFigurable Computing and FPGAs (ReConFig)",
+  "doi": "10.1109/reconfig48160.2019.8994789",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/reconfig48160.2019.8994789",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "albalawi2022side",
+  "title": "Side-channel Attacks and Countermeasures in Cloud Services and Infrastructures",
+  "authors": [
+   "Abdullah Albalawi",
+   "Vassilios Vassilakis",
+   "Radu Calinescu"
+  ],
+  "year": 2022,
+  "venue": "IEEE/IFIP Network Operations and Management Symposium (NOMS)",
+  "doi": "10.1109/noms54207.2022.9789783",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/noms54207.2022.9789783",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "chadalavada2025mitigating",
+  "title": "Mitigating DDR4 Timing Side-Channels in FPGA Cloud Platforms",
+  "authors": [
+   "Vineet Chadalavada",
+   "Nahush D Tambe",
+   "Dhruva Aklekar",
+   "Fareena Saqib"
+  ],
+  "year": 2025,
+  "venue": "IEEE International Conference on Smart Communities: Improving Quality of Life using AI, Robotics and IoT (HONET)",
+  "doi": "10.1109/honet67928.2025.11318511",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/honet67928.2025.11318511",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "liu2015last",
+  "title": "Last-Level Cache Side-Channel Attacks are Practical",
+  "authors": [
+   "Fangfei Liu",
+   "Yuval Yarom",
+   "Qian Ge",
+   "Gernot Heiser",
+   "Ruby B. Lee"
+  ],
+  "year": 2015,
+  "venue": "IEEE Symposium on Security and Privacy (S&P)",
+  "doi": "10.1109/sp.2015.43",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/sp.2015.43",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "pulkit2023survey",
+  "title": "A Survey of Side-Channel Attacks in Context of Cache -- Taxonomies, Analysis and Mitigation",
+  "authors": [
+   "Ankit Pulkit",
+   "Smita Naval",
+   "Vijay Laxmi"
+  ],
+  "year": 2023,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2312.11094",
+  "url": "https://arxiv.org/abs/2312.11094",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "velliangiri2021defending",
+  "title": "Defending Against Side Channel Attacks In Cloud Resource Management",
+  "authors": [
+   "S. Velliangiri"
+  ],
+  "year": 2021,
+  "venue": "i-manager's Journal on Cloud Computing",
+  "doi": "10.26634/jcc.8.1.18454",
+  "arxiv": null,
+  "url": "https://doi.org/10.26634/jcc.8.1.18454",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "zhang2014cross",
+  "title": "Cross-Tenant Side-Channel Attacks in PaaS Clouds",
+  "authors": [
+   "Yinqian Zhang",
+   "Ari Juels",
+   "Michael K. Reiter",
+   "Thomas Ristenpart"
+  ],
+  "year": 2014,
+  "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+  "doi": "10.1145/2660267.2660356",
+  "arxiv": null,
+  "url": "https://doi.org/10.1145/2660267.2660356",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "wang2016shared",
+  "title": "A shared memory based cross-VM side channel attacks in IaaS cloud",
+  "authors": [
+   "Ziqi Wang",
+   "Rui Yang",
+   "Xiao Fu",
+   "Xiaojiang Du",
+   "Bin Luo"
+  ],
+  "year": 2016,
+  "venue": "2016 IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)",
+  "doi": "10.1109/infcomw.2016.7562068",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/infcomw.2016.7562068",
+  "verified_by": "crossref-doi"
+ }
+]

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  Side-channel attacks on shared cloud infrastructure pose a critical threat to the confidentiality and integrity of multi-tenant services, exploiting shared caches, memory, and hardware accelerators to infer sensitive data from co-resident virtual machines. This paper presents a rapid literature review of sixteen peer-reviewed works identified through targeted search queries across major scholarly indexes, followed by verification and relevance filtering to isolate the most pertinent studies. The review categorizes attacks into cache-based, memory-deduplication, and FPGA-based side channels, and surveys corresponding mitigation strategies such as cache partitioning, randomization, and hardware isolation. Despite advances, key open challenges remain: quantifying the effectiveness of countermeasures under realistic workloads, addressing non-inclusive cache hierarchies, and extending defenses to emerging reconfigurable cloud resources. The takeaway is that while numerous mitigation techniques exist, a unified, empirically validated framework for assessing and deploying side-channel defenses in heterogeneous cloud environments is still lacking, underscoring the need for coordinated research and industry collaboration.
+keywords:
+  - side-channel attacks
+  - shared cloud infrastructure
+  - multi-tenant
+  - cache attacks
+  - last-level cache
+  - mitigation
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-05
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and
+url: https://github.com/aarushg/research-papers/tree/main/papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and
