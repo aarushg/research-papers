@@ -23,3 +23,6 @@ version: 1.0.0
 date-released: 2026-12-05
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and
 url: https://github.com/aarushg/research-papers/tree/main/papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24846968"

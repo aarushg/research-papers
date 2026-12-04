@@ -17,7 +17,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
-| 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | — | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
+| 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
 | 2026 | Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries | Preprint (independent research) | [PDF](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/paper.pdf) | [10.5281/zenodo.24778381](https://doi.org/10.5281/zenodo.24778381) | [code](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/) |
 | 2026 | Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures | Preprint (independent research) | [PDF](papers/evaluating-blast-radius-reduction-from-network-micro-segment/paper.pdf) | [10.5281/zenodo.24758110](https://doi.org/10.5281/zenodo.24758110) | [code](papers/evaluating-blast-radius-reduction-from-network-micro-segment/) |
@@ -30,7 +30,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 <details>
 <summary><strong>2026 · Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies</strong></summary>
 
-**Preprint (independent research)**
+**Preprint (independent research)** · DOI: [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968)
 
 Side-channel attacks on shared cloud infrastructure pose a critical threat to the confidentiality and integrity of multi-tenant services, exploiting shared caches, memory, and hardware accelerators to infer sensitive data from co-resident virtual machines. This paper presents a rapid literature review of sixteen peer-reviewed works identified through targeted search queries across major scholarly indexes, followed by verification and relevance filtering to isolate the most pertinent studies. The review categorizes attacks into cache-based, memory-deduplication, and FPGA-based side channels, and surveys corresponding mitigation strategies such as cache partitioning, randomization, and hardware isolation. Despite advances, key open challenges remain: quantifying the effectiveness of countermeasures under realistic workloads, addressing non-inclusive cache hierarchies, and extending defenses to emerging reconfigurable cloud resources. The takeaway is that while numerous mitigation techniques exist, a unified, empirically validated framework for assessing and deploying side-channel defenses in heterogeneous cloud environments is still lacking, underscoring the need for coordinated research and industry collaboration.
 
@@ -58,7 +58,8 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   title = {Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies},
   year = {2026},
   howpublished = {Preprint (independent research)},
-  url = {papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf}
+  doi = {10.5281/zenodo.24846968},
+  url = {https://doi.org/10.5281/zenodo.24846968}
 }
 ```
 
