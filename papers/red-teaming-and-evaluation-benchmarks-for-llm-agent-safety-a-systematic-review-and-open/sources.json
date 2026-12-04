@@ -1,0 +1,321 @@
+[
+ {
+  "key": "chen2024agentpoison",
+  "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+  "authors": [
+   "Zhaorun Chen",
+   "Zhen Xiang",
+   "Chaowei Xiao",
+   "Dawn Song",
+   "Bo Li"
+  ],
+  "year": 2024,
+  "venue": "neural information processing systems",
+  "doi": "10.52202/079017-4136",
+  "arxiv": "2407.12784",
+  "url": "https://doi.org/10.52202/079017-4136",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "zhang2024agent",
+  "title": "Agent-SafetyBench: Evaluating the Safety of LLM Agents",
+  "authors": [
+   "Zhexin Zhang",
+   "Shiyao Cui",
+   "Yida Lu",
+   "Jingzhuo Zhou",
+   "Junxiao Yang",
+   "Hongning Wang",
+   "Minlie Huang"
+  ],
+  "year": 2024,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2412.14470",
+  "arxiv": "2412.14470",
+  "url": "https://doi.org/10.48550/arxiv.2412.14470",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "mohammadi2025evaluation",
+  "title": "Evaluation and Benchmarking of LLM Agents: A Survey",
+  "authors": [
+   "Mahmoud Mohammadi",
+   "Yipeng Li",
+   "Jane Lo",
+   "Wendy Yip"
+  ],
+  "year": 2025,
+  "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+  "doi": "10.1145/3711896.3736570",
+  "arxiv": "2507.21504",
+  "url": "https://doi.org/10.1145/3711896.3736570",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "chen2026redagentbench",
+  "title": "REDAgentBench: Executable Red Teaming and Faithful Measurement of LLM Agent Systems",
+  "authors": [
+   "Zixing Chen",
+   "Xingyuan Liu",
+   "Jie Zhu",
+   "Huaixia Dou",
+   "Shuo Jiang",
+   "Junhui Li",
+   "Lifan Guo",
+   "Feng Chen",
+   "Chi Zhang"
+  ],
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2608.10669",
+  "arxiv": "2608.10669",
+  "url": "https://doi.org/10.48550/arxiv.2608.10669",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "ekram2026teaming",
+  "title": "Red-Teaming Medical AI: Systematic Adversarial Evaluation of LLM Safety Guardrails in Clinical Contexts",
+  "authors": [
+   "Tashfeen Ekram"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.64898/2026.02.26.26347212",
+  "arxiv": null,
+  "url": "https://doi.org/10.64898/2026.02.26.26347212",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ferrag2025securing",
+  "title": "Securing LLM agents: From prompt sanitization to autonomous red teaming and beyond",
+  "authors": [
+   "Mohamed Amine Ferrag",
+   "Abderrahmane Lakas",
+   "Norbert Tihanyi",
+   "Merouane Debbah"
+  ],
+  "year": 2025,
+  "venue": "Internet of Things and Cyber-Physical Systems",
+  "doi": "10.1016/j.iotcps.2026.03.001",
+  "arxiv": null,
+  "url": "https://doi.org/10.1016/j.iotcps.2026.03.001",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "zhou2025siraj",
+  "title": "SIRAJ: Diverse and Efficient Red-Teaming for LLM Agents via Distilled Structured Reasoning",
+  "authors": [
+   "Kai Zhou",
+   "Ahmed Elgohary",
+   "A. Iftekhar",
+   "A. Saied"
+  ],
+  "year": 2025,
+  "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+  "doi": "10.48550/arxiv.2510.26037",
+  "arxiv": "2510.26037",
+  "url": "https://doi.org/10.48550/arxiv.2510.26037",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "zhou2026siraj",
+  "title": "SIRAJ: Diverse and Efficient Red-Teaming for LLM Agents via Distilled Structured Reasoning",
+  "authors": [
+   "Kaiwen Zhou",
+   "Ahmed Elgohary",
+   "A S M Iftekhar",
+   "Amin Saied"
+  ],
+  "year": 2026,
+  "venue": "Findings of the Association for Computational Linguistics: EACL",
+  "doi": "10.18653/v1/2026.findings-eacl.171",
+  "arxiv": null,
+  "url": "https://doi.org/10.18653/v1/2026.findings-eacl.171",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "luo2025agentauditor",
+  "title": "AgentAuditor: Human-level Safety and Security Evaluation for LLM Agents",
+  "authors": [
+   "Hanjun Luo",
+   "Shenyu Dai",
+   "Chiming Ni",
+   "Xinfeng Li",
+   "Guibin Zhang",
+   "Kun Wang",
+   "Tongliang Liu",
+   "Hanan Salam"
+  ],
+  "year": 2025,
+  "venue": "neural information processing systems",
+  "doi": "10.52202/085713-1440",
+  "arxiv": "2506.00641",
+  "url": "https://doi.org/10.52202/085713-1440",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "lee2026bench",
+  "title": "NRT-Bench: Benchmarking Multi-Turn Red-Teaming of LLM Operator Agents in Safety-Critical Control Rooms",
+  "authors": [
+   "Hanwool Lee",
+   "Dasol Choi",
+   "Bokyeong Kim",
+   "Haon Park",
+   "Seung Geun Kim"
+  ],
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2606.20408",
+  "arxiv": "2606.20408",
+  "url": "https://doi.org/10.48550/arxiv.2606.20408",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "shao2026datura",
+  "title": "Datura: Progressive Red Teaming Testing for Tool Invocation Chain in LLM Agents",
+  "authors": [
+   "Yuchen Shao",
+   "Ziqun Bao",
+   "Yuheng Huang",
+   "Yuling Shi",
+   "Mingyu Weng",
+   "Yiwen Sun",
+   "Long Yang",
+   "Lei Ma",
+   "Ting Su",
+   "Chengcheng Wan"
+  ],
+  "year": 2026,
+  "venue": "Proceedings of the ACM on software engineering.",
+  "doi": "10.1145/3832101",
+  "arxiv": null,
+  "url": "https://doi.org/10.1145/3832101",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "radwan2026harness",
+  "title": "Harness-Aware Evaluation of LLM Agents: Systems, Benchmarks, and Protocols",
+  "authors": [
+   "Ahmed Y. Radwan",
+   "Athanasios V. Vasilakos",
+   "Shaina Raza"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.20944/preprints202609.2140.v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.20944/preprints202609.2140.v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "yoo2025code",
+  "title": "Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding",
+  "authors": [
+   "Haneul Yoo",
+   "Yongjin Yang",
+   "Hwaran Lee"
+  ],
+  "year": 2025,
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "doi": "10.18653/v1/2025.acl-long.657",
+  "arxiv": "2406.15481",
+  "url": "https://doi.org/10.18653/v1/2025.acl-long.657",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "andriushchenko2025agentharm",
+  "title": "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents",
+  "authors": [
+   "Maksym Andriushchenko",
+   "Alexandra Souly",
+   "Mateusz Dziemian",
+   "Derek Duenas",
+   "Maxwell Lin",
+   "Justin Wang",
+   "Dan Hendrycks",
+   "Andy Zou",
+   "Zico Kolter",
+   "Matt Fredrikson",
+   "Yarin Gal",
+   "Xander Davies"
+  ],
+  "year": 2025,
+  "venue": "International Conference on Learning Representations",
+  "doi": null,
+  "arxiv": null,
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c493d23af93118975cdbc32cbe7323f5-Abstract-Conference.html",
+  "verified_by": "url-200+title"
+ },
+ {
+  "key": "yuan2024judge",
+  "title": "R-Judge: Benchmarking Safety Risk Awareness for LLM Agents",
+  "authors": [
+   "Tongxin Yuan",
+   "Zhiwei He",
+   "Lingzhong Dong",
+   "Yiming Wang",
+   "Ruijie Zhao",
+   "Tian Xia",
+   "Lizhen Xu",
+   "Binglin Zhou",
+   "Fangqi Li",
+   "Zhuosheng Zhang",
+   "Rui Wang",
+   "Gongshen Liu"
+  ],
+  "year": 2024,
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+  "doi": "10.18653/v1/2024.findings-emnlp.79",
+  "arxiv": null,
+  "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.79",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sun2026trustworthy",
+  "title": "Trustworthy LLM Harnesses: A Measurement Framework for Correctness, Quality, Efficiency, Reliability, Robustness, Safety, and Fairness",
+  "authors": [
+   "Shudong Sun"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.20944/preprints202610.1366.v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.20944/preprints202610.1366.v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "perikala2026modular",
+  "title": "A MODULAR BENCHMARKING FRAMEWORK FOR EVALUATING LLM-BASED AGENT APPLICATIONS",
+  "authors": [
+   "Karthik Perikala"
+  ],
+  "year": 2026,
+  "venue": "INTERNATIONAL JOURNAL OF RESEARCH IN COMPUTER APPLICATIONS AND INFORMATION TECHNOLOGY",
+  "doi": "10.34218/ijrcait_09_01_001",
+  "arxiv": null,
+  "url": "https://doi.org/10.34218/ijrcait_09_01_001",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "zhou2025autoredteamer",
+  "title": "AutoRedTeamer: Autonomous Red Teaming with Lifelong Attack Integration",
+  "authors": [
+   "Andy Zhou",
+   "Kevin Wu",
+   "Francesco Pinto",
+   "Zhao-Run Chen",
+   "Yi Zeng",
+   "Yu Yang",
+   "Shuang Yang",
+   "O. Koyejo",
+   "James Zou",
+   "Bo Li"
+  ],
+  "year": 2025,
+  "venue": "Neural Information Processing Systems",
+  "doi": "10.48550/arxiv.2503.15754",
+  "arxiv": "2503.15754",
+  "url": "https://doi.org/10.48550/arxiv.2503.15754",
+  "verified_by": "doi.org-handle"
+ }
+]

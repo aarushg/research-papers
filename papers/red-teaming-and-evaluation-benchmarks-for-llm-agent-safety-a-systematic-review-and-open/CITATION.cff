@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper surveys the emerging field of red-teaming and evaluation benchmarks for large language model (LLM) agents, where safety concerns are heightened by tool use, memory augmentation, and autonomous execution. A quick literature search across arXiv, Crossref, OpenAlex, and Semantic Scholar found 18 relevant works, which were then verified and filtered for relevance. The review groups the work into three main categories: (1) adversarial attack generation and execution frameworks that expose agent vulnerabilities; (2) benchmark suites that quantify safety across diverse operational contexts; and (3) evaluation methodologies that separate model behavior from harness effects. Across these categories, key open challenges include the need for standardized harness reporting, comprehensive multi-turn attack coverage, and metrics that capture subtle safety violations beyond binary success rates. In summary, while progress has been made in building red-team tools and safety benchmarks, a unified, transparent, and harness-aware evaluation ecosystem is still required to ensure reliable deployment of LLM agents in safety-critical settings.
+keywords:
+  - red teaming
+  - evaluation benchmarks
+  - agent safety
+  - llm agents
+  - memory poisoning
+  - agentsafetybench
+  - redagentbench
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-04
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open
+url: https://github.com/aarushg/research-papers/tree/main/papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open
