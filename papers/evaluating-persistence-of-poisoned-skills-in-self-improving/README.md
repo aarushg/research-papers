@@ -9,6 +9,7 @@ Through conducting research on the persistence and detection of poisoned skills 
 - `paper.pdf` · `paper.tex` · `references.bib` (every entry has a checked DOI or URL; verification method per entry in `sources.json`)
 - `reproduce/experiment.py` + `reproduce/output_run1.txt`, `output_run2.txt`: the simulation behind the reported numbers
 - `CITATION.cff`: GitHub shows "Cite this repository"
+- `slides/evaluating-persistence-of-poisoned-skills-in-self-improving.pptx`: presentation slides with speaker notes
 
 ## Reproduce
 ```bash
