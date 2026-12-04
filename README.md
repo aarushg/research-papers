@@ -17,7 +17,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
-| 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | — | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
+| 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
 | 2026 | Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries | Preprint (independent research) | [PDF](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/paper.pdf) | [10.5281/zenodo.24778381](https://doi.org/10.5281/zenodo.24778381) | [code](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/) |
 | 2026 | Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures | Preprint (independent research) | [PDF](papers/evaluating-blast-radius-reduction-from-network-micro-segment/paper.pdf) | [10.5281/zenodo.24758110](https://doi.org/10.5281/zenodo.24758110) | [code](papers/evaluating-blast-radius-reduction-from-network-micro-segment/) |
 | 2026 | Towards Reproducible ML Benchmarking for Network Intrusion Detection: A Systematic Comparison of Random Forest, XGBoost, and MLP on CIC-IDS2017 | Independent research (March 2026) | [PDF](https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017/blob/main/Machine%20Learning%20Models%20for%20Network%20Intrusion%20Detection%20on%20CIC-IDS2017.pdf) | — | [repo](https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017) |
@@ -29,7 +29,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 <details>
 <summary><strong>2026 · Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges</strong></summary>
 
-**Preprint (independent research)**
+**Preprint (independent research)** · DOI: [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237)
 
 This paper surveys the emerging field of red-teaming and evaluation benchmarks for large language model (LLM) agents, where safety concerns are heightened by tool use, memory augmentation, and autonomous execution. A quick literature search across arXiv, Crossref, OpenAlex, and Semantic Scholar found 18 relevant works, which were then verified and filtered for relevance. The review groups the work into three main categories: (1) adversarial attack generation and execution frameworks that expose agent vulnerabilities; (2) benchmark suites that quantify safety across diverse operational contexts; and (3) evaluation methodologies that separate model behavior from harness effects. Across these categories, key open challenges include the need for standardized harness reporting, comprehensive multi-turn attack coverage, and metrics that capture subtle safety violations beyond binary success rates. In summary, while progress has been made in building red-team tools and safety benchmarks, a unified, transparent, and harness-aware evaluation ecosystem is still required to ensure reliable deployment of LLM agents in safety-critical settings.
 
@@ -57,7 +57,8 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   title = {Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges},
   year = {2026},
   howpublished = {Preprint (independent research)},
-  url = {papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf}
+  doi = {10.5281/zenodo.24836237},
+  url = {https://doi.org/10.5281/zenodo.24836237}
 }
 ```
 
