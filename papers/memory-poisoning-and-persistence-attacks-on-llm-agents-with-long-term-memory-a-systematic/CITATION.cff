@@ -24,3 +24,6 @@ version: 1.0.0
 date-released: 2026-12-03
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic
 url: https://github.com/aarushg/research-papers/tree/main/papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24860865"
