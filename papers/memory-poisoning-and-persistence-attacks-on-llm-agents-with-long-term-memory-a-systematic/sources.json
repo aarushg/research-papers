@@ -1,0 +1,199 @@
+[
+ {
+  "key": "zhang2025agent",
+  "title": "Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents",
+  "authors": [
+   "Hanrong Zhang",
+   "Huang, Jingyuan",
+   "Kai Mei",
+   "Yifei Yao",
+   "Zhenting Wang",
+   "Chenlu Zhan",
+   "Wang, Hongwei",
+   "Zhang, Yongfeng"
+  ],
+  "year": 2025,
+  "venue": "International Conference on Learning Representations",
+  "doi": "10.48550/arxiv.2410.02644",
+  "arxiv": "2410.02644",
+  "url": "https://doi.org/10.48550/arxiv.2410.02644",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "chen2024agentpoison",
+  "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+  "authors": [
+   "Zhaorun Chen",
+   "Zhen Xiang",
+   "Chaowei Xiao",
+   "Dawn Song",
+   "Bo Li"
+  ],
+  "year": 2024,
+  "venue": "neural information processing systems",
+  "doi": "10.52202/079017-4136",
+  "arxiv": "2407.12784",
+  "url": "https://doi.org/10.52202/079017-4136",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "yazdinejad2026temporal",
+  "title": "Temporal Dynamics of Memory Poisoning in Web3-Style LLM Agents",
+  "authors": [
+   "Abbas Yazdinejad",
+   "Hadis Karimipour"
+  ],
+  "year": 2026,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2026.3693560",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/access.2026.3693560",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "lin2026survey",
+  "title": "A Survey on Long-Term Memory Security in LLM Agents: Attacks, Defenses, and Governance Across the Memory Lifecycle",
+  "authors": [
+   "Zehao Lin",
+   "Xixuan Hao",
+   "Renyu Fu",
+   "Shaobo Cui",
+   "Kai Chen",
+   "Chunyu Li",
+   "Zhiyu li",
+   "Feiyu Xiong"
+  ],
+  "year": 2026,
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "10.18653/2026.emnlp-main.2296",
+  "arxiv": "2604.16548",
+  "url": "https://doi.org/10.18653/2026.emnlp-main.2296",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "lin2026surveyb",
+  "title": "A Survey on Long-Term Memory Security in LLM Agents: Attacks, Defenses, and Governance Across the Memory Lifecycle",
+  "authors": [
+   "Zehao Lin",
+   "Xixuan Hao",
+   "Renyu Fu",
+   "Shaobo Cui",
+   "Kai Chen",
+   "Chunyu Li",
+   "Zhiyu Li",
+   "Feiyu Xiong"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2604.16548",
+  "url": "https://arxiv.org/abs/2604.16548",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "bhatnagar2026prompt",
+  "title": "PROMPT PERSISTENCE ATTACKS: LONG-TERM MEMORY POISONING IN LLM-BASED SYSTEMS",
+  "authors": [
+   "Pranav Bhatnagar"
+  ],
+  "year": 2026,
+  "venue": "SSRN Electronic Journal",
+  "doi": "10.2139/ssrn.6183548",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6183548",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "team2026attacker",
+  "title": "Attacker-Controlled Inference: How Context Poisoning, Speculative Disclosure, Memory Persistence, and Privilege Hierarchy Failures Converge on a Candidate Framework for LLM Agent Runtime Exploitation",
+  "authors": [
+   "Saluca Agentic AI Research Team"
+  ],
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.20641803",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.20641803",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "dash2026untrusted",
+  "title": "From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents",
+  "authors": [
+   "Pritam Dash",
+   "Tongyu Ge",
+   "Aditi Jain",
+   "Tanmay Shah",
+   "Zhiwei Shang"
+  ],
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2606.04329",
+  "arxiv": "2606.04329",
+  "url": "https://doi.org/10.48550/arxiv.2606.04329",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "dash2026untrustedb",
+  "title": "From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents",
+  "authors": [
+   "Pritam Dash",
+   "Tongyu Ge",
+   "Aditi Jain",
+   "Tanmay Shah",
+   "Zhiwei Shang"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2606.04329",
+  "url": "https://arxiv.org/abs/2606.04329",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "louck2026securing",
+  "title": "Securing LLM-Agent Long-Term Memory Against Poisoning: Non-Malleable, Origin-Bound Authority with Machine-Checked Guarantees",
+  "authors": [
+   "Yedidel Louck"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2606.24322",
+  "url": "https://arxiv.org/abs/2606.24322",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "zang2026transferable",
+  "title": "Transferable End-to-End Optimization for Indirect Long-Term Memory Poisoning in LLM Agents",
+  "authors": [
+   "Chuanchao Zang",
+   "Jianing Wang",
+   "Wenyu Chen",
+   "Xiangtao Meng",
+   "Li Wang",
+   "Xinyu Gao",
+   "Zheng Li",
+   "Shanqing Guo"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2609.00523",
+  "url": "https://arxiv.org/abs/2609.00523",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "team2026trust",
+  "title": "Trust Boundaries Under Autonomous Action: How Memory Poisoning, Graph Selection Integrity, Prompt Injection, Agentic Delegation Gaps, and Cryptographic Agility Jointly Define a Candidate Attack Surface Framework for LLM Agent Deployments",
+  "authors": [
+   "Saluca Agentic AI Research Team"
+  ],
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.20700880",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.20700880",
+  "verified_by": "doi.org-handle"
+ }
+]

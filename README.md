@@ -19,6 +19,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | ---: | --- | --- | --- | --- | --- |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
+| 2026 | Memory Poisoning and Persistence Attacks on LLM Agents with Long-Term Memory: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/paper.pdf) | — | [code](papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/) |
 | 2026 | Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries | Preprint (independent research) | [PDF](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/paper.pdf) | [10.5281/zenodo.24778381](https://doi.org/10.5281/zenodo.24778381) | [code](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/) |
 | 2026 | Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures | Preprint (independent research) | [PDF](papers/evaluating-blast-radius-reduction-from-network-micro-segment/paper.pdf) | [10.5281/zenodo.24758110](https://doi.org/10.5281/zenodo.24758110) | [code](papers/evaluating-blast-radius-reduction-from-network-micro-segment/) |
 | 2026 | Towards Reproducible ML Benchmarking for Network Intrusion Detection: A Systematic Comparison of Random Forest, XGBoost, and MLP on CIC-IDS2017 | Independent research (March 2026) | [PDF](https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017/blob/main/Machine%20Learning%20Models%20for%20Network%20Intrusion%20Detection%20on%20CIC-IDS2017.pdf) | — | [repo](https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017) |
@@ -97,6 +98,43 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.24836237},
   url = {https://doi.org/10.5281/zenodo.24836237}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Memory Poisoning and Persistence Attacks on LLM Agents with Long-Term Memory: A Systematic Review and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+Memory poisoning and persistence attacks on large-language-model agents with long-term memory constitute a rapidly expanding threat domain that undermines the reliability, safety, and trustworthiness of autonomous AI systems. This paper surveys twelve peer-reviewed and preprint works identified through a focused, rapid literature search across arXiv, Crossref, OpenAlex, and Semantic Scholar, yielding a curated set of studies that collectively illuminate the attack surface, defensive strategies, and governance considerations for writable, cross-session memory. The review categorizes attacks into direct memory writes, prompt-persistence, and indirect retrieval-based poisoning, and maps corresponding defenses---such as non-malleable memory, lineage verification, and structural safeguards---within a memory-lifecycle framework. Open challenges emerge around quantifying long-term influence, designing robust provenance mechanisms, and establishing industry-wide security standards. The takeaway is that, as LLM agents increasingly rely on persistent memory to achieve autonomy, a coordinated research agenda focused on lifecycle-aware defenses and governance is essential to mitigate memory-based vulnerabilities.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** Once an LLM agent can keep writable memory across sessions, attackers can plant content that shapes later decisions. The paper surveys that attack surface and the defenses proposed so far, and argues that the field still needs a lifecycle-wide way to keep persistent memory from being silently altered.
+
+**What was done, and what was found.** This is a rapid literature review, not a new experiment. Twelve works were found through a focused search of arXiv, Crossref, OpenAlex, and Semantic Scholar, kept only if they had a DOI, arXiv id, or URL, and screened at the abstract level. The review groups attacks into direct memory writes, prompt-persistence, and indirect retrieval-based poisoning, and maps defenses such as non-malleable memory, lineage verification, and structural safeguards onto a memory-lifecycle picture. It reports that a single adversarial memory write can, in the studies surveyed, propagate through later decisions, and that today’s defenses (mostly content checks or lineage checks) have limits in scale and robustness across different agent designs.
+
+**Why it matters.** Persistent memory is what makes agents feel autonomous, but it also creates a new place to hide a lasting compromise — including follow-on actions such as unauthorized payments or data exfiltration, which the surveyed work discusses. The paper’s practical takeaway is that integrity needs to be thought about across the whole memory lifecycle, not only at the moment of a write.
+
+**Limitations and open questions.** The search used only free APIs, so paywalled work is missing. Only abstracts were read, not full texts. It is a rapid review, not a PRISMA systematic review, and it may lean toward what is easy to find in open indexes. Open problems named in the paper include measuring long-term influence, building stronger provenance, agreeing industry standards, and designing a framework that keeps memory both useful and hard to subvert.
+
+**Questions you may get, and short answers.**
+
+- *Did you run an attack or collect new data?* No. This is a literature review. The paper states that no experiments were run and no new data are reported.
+- *Is this a complete systematic review?* No. The authors call it a rapid, non-exhaustive review and screened abstracts only, not full papers.
+- *What kinds of attacks does it cover?* Three groups: writing directly into memory, making a prompt persist, and poisoning what the agent retrieves later.
+- *What should a builder do with this?* Treat writable cross-session memory as part of the attack surface, and look at lineage and non-malleable-memory ideas in the surveyed work — then read those papers in full, because this review is based on abstracts.
+
+```bibtex
+@misc{memorypoisoningandpersistenceattacksonllmagentswithlongtermmemoryasystematic,
+  author = {Gupta, Aarush},
+  title = {Memory Poisoning and Persistence Attacks on LLM Agents with Long-Term Memory: A Systematic Review and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/paper.pdf}
 }
 ```
 
@@ -256,4 +294,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 05 Dec 2026 03:15 AM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 05 Dec 2026 05:00 PM (Asia/Kolkata).

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Memory Poisoning and Persistence Attacks on LLM Agents with Long-Term Memory: A Systematic Review and Open Challenges"
+type: report
+authors:
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  Memory poisoning and persistence attacks on large-language-model agents with long-term memory constitute a rapidly expanding threat domain that undermines the reliability, safety, and trustworthiness of autonomous AI systems. This paper surveys twelve peer-reviewed and preprint works identified through a focused, rapid literature search across arXiv, Crossref, OpenAlex, and Semantic Scholar, yielding a curated set of studies that collectively illuminate the attack surface, defensive strategies, and governance considerations for writable, cross-session memory. The review categorizes attacks into direct memory writes, prompt-persistence, and indirect retrieval-based poisoning, and maps corresponding defenses---such as non-malleable memory, lineage verification, and structural safeguards---within a memory-lifecycle framework. Open challenges emerge around quantifying long-term influence, designing robust provenance mechanisms, and establishing industry-wide security standards. The takeaway is that, as LLM agents increasingly rely on persistent memory to achieve autonomy, a coordinated research agenda focused on lifecycle-aware defenses and governance is essential to mitigate memory-based vulnerabilities.
+keywords:
+  - memory poisoning
+  - persistence attacks
+  - llm agents
+  - long-term memory
+  - agent security
+  - retrieval-augmented generation
+  - temporal dynamics
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-03
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic
+url: https://github.com/aarushg/research-papers/tree/main/papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic
