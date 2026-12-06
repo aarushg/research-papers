@@ -1,0 +1,276 @@
+[
+ {
+  "key": "zhang2025agent",
+  "title": "Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents",
+  "authors": [
+   "Hanrong Zhang",
+   "Huang, Jingyuan",
+   "Kai Mei",
+   "Yifei Yao",
+   "Zhenting Wang",
+   "Chenlu Zhan",
+   "Wang, Hongwei",
+   "Zhang, Yongfeng"
+  ],
+  "year": 2025,
+  "venue": "International Conference on Learning Representations",
+  "doi": "10.48550/arxiv.2410.02644",
+  "arxiv": "2410.02644",
+  "url": "https://doi.org/10.48550/arxiv.2410.02644",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "huang2026model",
+  "title": "Model Context Protocol Threat Modeling and Analysis of Vulnerabilities to Prompt Injection with Tool Poisoning",
+  "authors": [
+   "Charoes Huang",
+   "Xin Huang",
+   "Ngoc Phu Tran",
+   "Amin Milani Fard"
+  ],
+  "year": 2026,
+  "venue": "Journal of Cybersecurity and Privacy",
+  "doi": "10.3390/jcp6030084",
+  "arxiv": "2603.22489",
+  "url": "https://doi.org/10.3390/jcp6030084",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "gaire2025systematization",
+  "title": "Systematization of Knowledge: Security and Safety in the Model Context Protocol Ecosystem",
+  "authors": [
+   "Shiva Gaire",
+   "S. Gyawali",
+   "Saroj Mishra",
+   "Suman Niroula",
+   "Dilip Thakur",
+   "Umesh Yadav"
+  ],
+  "year": 2025,
+  "venue": "arXiv.org",
+  "doi": "10.48550/arxiv.2512.08290",
+  "arxiv": "2512.08290",
+  "url": "https://doi.org/10.48550/arxiv.2512.08290",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "maloyan2026breaking",
+  "title": "Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents",
+  "authors": [
+   "Narek Maloyan",
+   "Dmitry Namiot"
+  ],
+  "year": 2026,
+  "venue": "SuperIntelligence - Robotics - Safety & Alignment",
+  "doi": "10.70777/si.v3i4.18910",
+  "arxiv": "2601.17549",
+  "url": "https://doi.org/10.70777/si.v3i4.18910",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "gaire2025systematizationb",
+  "title": "Systematization of Knowledge: Security and Safety in the Model Context Protocol Ecosystem",
+  "authors": [
+   "Shiva Gaire",
+   "Srijan Gyawali",
+   "Saroj Mishra",
+   "Suman Niroula",
+   "Dilip Thakur",
+   "Umesh Yadav"
+  ],
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2512.08290",
+  "url": "https://arxiv.org/abs/2512.08290",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "sindhu2026tool",
+  "title": "Tool Poisoning and Trust Boundaries in Model Context Protocol (MCP) Ecosystems: A Systematic Review of 2025-2026 Vulnerabilities and a Defensive Reference Architecture",
+  "authors": [
+   "Karnelius Sindhu"
+  ],
+  "year": 2026,
+  "venue": "SSRN Electronic Journal",
+  "doi": "10.2139/ssrn.7668659",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7668659",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "guo2026mcpxkit",
+  "title": "MCPXkit: The Unified Toolkit for Analyzing Model Context Protocol Security",
+  "authors": [
+   "Yongjian Guo",
+   "Puzhuo Liu",
+   "Wanlun Ma",
+   "Zehang Deng",
+   "Xiaogang Zhu",
+   "Peng Di",
+   "Xi Xiao",
+   "Sheng Wen"
+  ],
+  "year": 2026,
+  "venue": "IEEE Transactions on Dependable and Secure Computing",
+  "doi": "10.1109/tdsc.2026.3695553",
+  "arxiv": "2508.12538",
+  "url": "https://doi.org/10.1109/tdsc.2026.3695553",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ferrag2026prompt",
+  "title": "From prompt injections to protocol exploits: Threats in LLM-powered AI agents workflows",
+  "authors": [
+   "Mohamed Amine Ferrag",
+   "Norbert Tihanyi",
+   "Djallel Hamouda",
+   "Leandros Maglaras",
+   "Abderrahmane Lakas",
+   "Merouane Debbah"
+  ],
+  "year": 2026,
+  "venue": "ICT Express",
+  "doi": "10.1016/j.icte.2025.12.001",
+  "arxiv": "2506.23260",
+  "url": "https://doi.org/10.1016/j.icte.2025.12.001",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "alam2026formal",
+  "title": "A Formal Security Framework for Model Context Protocol-Based Tool Access inAgentic AI Systems",
+  "authors": [
+   "Mohammad Zahangir Alam"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.6891368",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6891368",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "wang2025mpma",
+  "title": "MPMA: Preference Manipulation Attack Against Model Context Protocol",
+  "authors": [
+   "Zi-Han Wang",
+   "Rui Zhang",
+   "Yu Liu",
+   "Wen-Shu Fan",
+   "Wen-Bo Jiang",
+   "Qing-Chuan Zhao",
+   "Hong-Wei Li",
+   "Guo-Wen Xu"
+  ],
+  "year": 2025,
+  "venue": "AAAI Conference on Artificial Intelligence",
+  "doi": "10.48550/arxiv.2505.11154",
+  "arxiv": "2505.11154",
+  "url": "https://doi.org/10.48550/arxiv.2505.11154",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "song2026beyond",
+  "title": "Beyond the Protocol: Unveiling Attack Vectors in the Model Context Protocol (MCP) Ecosystem",
+  "authors": [
+   "Hao Song",
+   "Yiming Shen",
+   "Wenxuan Luo",
+   "Leixin Guo",
+   "Ting Chen",
+   "Jiashui Wang",
+   "Beibei Li",
+   "Xiaosong Zhang",
+   "Jiachi Chen"
+  ],
+  "year": 2026,
+  "venue": "IEEE Transactions on Software Engineering",
+  "doi": "10.1109/tse.2026.3694876",
+  "arxiv": "2506.02040",
+  "url": "https://doi.org/10.1109/tse.2026.3694876",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "maligireddy2025zero",
+  "title": "Zero-Trust Proof-Gated Agent Architecture (ZPAA): A Comprehensive Security Model for the Model Context Protocol (MCP)",
+  "authors": [
+   "Jalendar Reddy Maligireddy"
+  ],
+  "year": 2025,
+  "venue": "",
+  "doi": "10.22541/au.175761889.90929465/v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.22541/au.175761889.90929465/v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "he2026automatic",
+  "title": "Automatic Red Teaming LLM-Based Agents With Model Context Protocol Tools",
+  "authors": [
+   "Ping He",
+   "Changjiang Li",
+   "Binbin Zhao",
+   "Tianyu Du",
+   "Shouling Ji"
+  ],
+  "year": 2026,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "doi": "10.1109/tifs.2026.3691201",
+  "arxiv": "2509.21011",
+  "url": "https://doi.org/10.1109/tifs.2026.3691201",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "xing2026guard",
+  "title": "MCP-Guard: A Multi-Stage Defense-in-Depth Framework for Securing Model Context Protocol in Agentic AI",
+  "authors": [
+   "Wenpeng Xing",
+   "Zhonghao Qi",
+   "Yupeng Qin",
+   "Yilin Li",
+   "Caini Chang",
+   "Jiahui Yu",
+   "Changting Lin",
+   "Zhenzhen Xie",
+   "Meng Han"
+  ],
+  "year": 2026,
+  "venue": "Annual Meeting of the Association for Computational Linguistics",
+  "doi": "10.18653/v1/2026.findings-acl.240",
+  "arxiv": "2508.10991",
+  "url": "https://doi.org/10.18653/v1/2026.findings-acl.240",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sun2026viper",
+  "title": "VIPER-MCP: Detecting and Exploiting Taint-Style Vulnerabilities in Model Context Protocol Servers",
+  "authors": [
+   "Pengyu Sun",
+   "Zifeng Kang",
+   "Qishu Jin",
+   "Enhao Huang",
+   "Xin Liu",
+   "Dakun Shen",
+   "Song Li"
+  ],
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2605.21392",
+  "arxiv": "2605.21392",
+  "url": "https://doi.org/10.48550/arxiv.2605.21392",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "zhu2026supply",
+  "title": "Supply-Chain Security in Open-Source AI Agent Ecosystems:&nbsp;Empirical Evidence and a Five-Dimension Audit Framework Across 105,000+ Indexed Agent Skills and Model Context Protocol (MCP) Servers",
+  "authors": [
+   "Jason Zhu (Yansen Zhu)"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.7737258",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7737258",
+  "verified_by": "crossref-doi"
+ }
+]

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  Security of the Model Context Protocol and LLM agent tool ecosystems is increasingly critical as autonomous agents become ubiquitous across industries. The rapid proliferation of the Model Context Protocol (MCP) has outpaced the development of robust security practices. This paper surveys sixteen peer-reviewed and preprint works found through a rapid literature search of arXiv, Crossref, OpenAlex, and Semantic Scholar. Relevance filtering isolated studies that explicitly address MCP vulnerabilities, tool poisoning, and agent-centric threat models. The review identifies three principal categories of risk: protocol-level weaknesses that enable privilege escalation, tool-level attacks that subvert agent behavior, and supply-chain exposures arising from community-authored skills. Open challenges include formal verification of MCP specifications, dynamic trust-boundary enforcement, and scalable defense-in-depth frameworks. The takeaway is that, without a coordinated zero-trust architecture and rigorous validation of tool ecosystems, the promise of LLM agents remains vulnerable to increasingly sophisticated adversaries.
+keywords:
+  - model context protocol
+  - mcp
+  - llm
+  - agent security
+  - prompt injection
+  - tool poisoning
+  - threat modeling
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-03
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and
+url: https://github.com/aarushg/research-papers/tree/main/papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and
