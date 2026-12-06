@@ -69,3 +69,6 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
 
 ## How to cite
 See `CITATION.cff`. Licence: paper CC BY 4.0; code MIT (`LICENSE-CODE`).
+
+## DOI
+[10.5281/zenodo.24885780](https://doi.org/10.5281/zenodo.24885780)

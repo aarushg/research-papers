@@ -24,3 +24,6 @@ version: 1.0.0
 date-released: 2026-12-03
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and
 url: https://github.com/aarushg/research-papers/tree/main/papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24885780"

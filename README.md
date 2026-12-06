@@ -19,7 +19,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | ---: | --- | --- | --- | --- | --- |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
-| 2026 | Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/paper.pdf) | — | [code](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/) |
+| 2026 | Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/paper.pdf) | [10.5281/zenodo.24885780](https://doi.org/10.5281/zenodo.24885780) | [code](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/) |
 | 2026 | Memory Poisoning and Persistence Attacks on LLM Agents with Long-Term Memory: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/paper.pdf) | [10.5281/zenodo.24860865](https://doi.org/10.5281/zenodo.24860865) | [code](papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/) |
 | 2026 | Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries | Preprint (independent research) | [PDF](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/paper.pdf) | [10.5281/zenodo.24778381](https://doi.org/10.5281/zenodo.24778381) | [code](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/) |
 | 2026 | Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures | Preprint (independent research) | [PDF](papers/evaluating-blast-radius-reduction-from-network-micro-segment/paper.pdf) | [10.5281/zenodo.24758110](https://doi.org/10.5281/zenodo.24758110) | [code](papers/evaluating-blast-radius-reduction-from-network-micro-segment/) |
@@ -106,7 +106,7 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
 <details>
 <summary><strong>2026 · Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges</strong></summary>
 
-**Preprint (independent research)**
+**Preprint (independent research)** · DOI: [10.5281/zenodo.24885780](https://doi.org/10.5281/zenodo.24885780)
 
 Security of the Model Context Protocol and LLM agent tool ecosystems is increasingly critical as autonomous agents become ubiquitous across industries. The rapid proliferation of the Model Context Protocol (MCP) has outpaced the development of robust security practices. This paper surveys sixteen peer-reviewed and preprint works found through a rapid literature search of arXiv, Crossref, OpenAlex, and Semantic Scholar. Relevance filtering isolated studies that explicitly address MCP vulnerabilities, tool poisoning, and agent-centric threat models. The review identifies three principal categories of risk: protocol-level weaknesses that enable privilege escalation, tool-level attacks that subvert agent behavior, and supply-chain exposures arising from community-authored skills. Open challenges include formal verification of MCP specifications, dynamic trust-boundary enforcement, and scalable defense-in-depth frameworks. The takeaway is that, without a coordinated zero-trust architecture and rigorous validation of tool ecosystems, the promise of LLM agents remains vulnerable to increasingly sophisticated adversaries.
 
@@ -135,7 +135,8 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   title = {Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges},
   year = {2026},
   howpublished = {Preprint (independent research)},
-  url = {papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/paper.pdf}
+  doi = {10.5281/zenodo.24885780},
+  url = {https://doi.org/10.5281/zenodo.24885780}
 }
 ```
 
