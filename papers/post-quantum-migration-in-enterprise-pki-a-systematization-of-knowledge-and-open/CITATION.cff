@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper surveys the rapidly evolving domain of post-quantum cryptography (PQC) migration within enterprise public key infrastructure (PKI), a transition that is critical for safeguarding long-lived digital assets against the imminent threat posed by quantum-enabled adversaries. A rapid literature review was conducted using targeted search queries across major scholarly indexes, yielding twelve peer-reviewed works that were retained after rigorous relevance filtering. The review organizes the literature into three principal categories: (1) hybrid PKI frameworks that enable phased, backward-compatible migration; (2) operational lifecycle management of certificates, trust anchors, and validation software; and (3) system-level resilience architectures for distributed cloud and zero-trust environments. Across these categories, several open challenges emerge, including the complexity of dependency mapping, the need for automated readiness assessment, and the integration of PQC with existing identity and policy engines. The key takeaway is that successful enterprise migration demands a holistic, crypto-agile strategy that extends beyond algorithm substitution to encompass infrastructure, policy, and operational workflows.
+keywords:
+  - post-quantum cryptography
+  - enterprise PKI
+  - migration
+  - hybrid PKI
+  - certificate lifecycle
+  - trust anchor
+  - crypto-agile
+  - cloud-native
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-04
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open
+url: https://github.com/aarushg/research-papers/tree/main/papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open

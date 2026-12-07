@@ -1,0 +1,162 @@
+[
+ {
+  "key": "navandar2024quantum",
+  "title": "Quantum Safe Public Key Infrastructure: Hybrid Classical PQC Certificate Chains and Migration Framework for Enterprise TLS",
+  "authors": [
+   "Pavan Navandar"
+  ],
+  "year": 2024,
+  "venue": "International Journal of Engineering & Extended Technologies Research",
+  "doi": "10.15662/ijeetr.2024.0604014",
+  "arxiv": null,
+  "url": "https://doi.org/10.15662/ijeetr.2024.0604014",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sarkar2026post",
+  "title": "Post-Quantum Certificate Lifecycle Management at Scale: Discovery, Rotation, Revocation, and Trust-Anchor Migration",
+  "authors": [
+   "Pinky Sarkar"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.7362218",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7362218",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "nwakamma2026crypto",
+  "title": "Crypto-Agile migration to Hybrid Post-Quantum Cryptography in Enterprise TLS PKI VPN and Cloud-Native Systems and services",
+  "authors": [
+   "Stanley Nwakamma",
+   "John Ojukwu",
+   "Serif Oyindamola Oyesiji"
+  ],
+  "year": 2026,
+  "venue": "Gulf Journal of Computer Sciences",
+  "doi": "10.51594/gjcs.v2i2.216",
+  "arxiv": null,
+  "url": "https://doi.org/10.51594/gjcs.v2i2.216",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ganokratanaa2026post",
+  "title": "Post-Quantum Cryptographic Architectures for Resilient Data Protection Across Distributed Enterprise Cloud Platforms",
+  "authors": [
+   "Thittaporn Ganokratanaa"
+  ],
+  "year": 2026,
+  "venue": "Journal of Integrated Science Technology and Management",
+  "doi": null,
+  "arxiv": null,
+  "url": "https://jistm.info/index.php/jistm/article/view/73",
+  "verified_by": "url-200+title"
+ },
+ {
+  "key": "sarkar2026assessing",
+  "title": "Assessing and Managing Post-Quantum Migration Readiness Across TLS and PKI Infrastructure",
+  "authors": [
+   "Pinky Sarkar"
+  ],
+  "year": 2026,
+  "venue": "SSRN Electronic Journal",
+  "doi": "10.2139/ssrn.7362119",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7362119",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "alim2026quantum",
+  "title": "Quantum Computing Threats to Modern Cryptography: Readiness Assessment and Post-Quantum Security Framework",
+  "authors": [
+   "Sakir Alim",
+   "Nitin Bodade"
+  ],
+  "year": 2026,
+  "venue": "Research Square",
+  "doi": "10.21203/rs.3.rs-10120845/v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.21203/rs.3.rs-10120845/v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "pasupuleti2026quantum",
+  "title": "Quantum Cryptography, Cryptographic Agility and Post-Quantum Migration for Global Digital Trust",
+  "authors": [
+   "Murali Krishna Pasupuleti"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.62311/nesx/rb-99sep-978-81-68314-01-6",
+  "arxiv": null,
+  "url": "https://doi.org/10.62311/nesx/rb-99sep-978-81-68314-01-6",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "malektaji2024standards",
+  "title": "From Standards to Systems: A Crypto-Agility Framework for Post-Quantum Cryptography Migration in Enterprise and Internet Infrastructure",
+  "authors": [
+   "Sepideh Malektaji",
+   "Carla Mouradian"
+  ],
+  "year": 2024,
+  "venue": "Cybersecurity Advances",
+  "doi": "10.68556/4zeb5n32",
+  "arxiv": null,
+  "url": "https://doi.org/10.68556/4zeb5n32",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "roy2026automated",
+  "title": "Automated Post-Quantum Readiness Assessment for Internet-Facing TLS and PKI Infrastructure",
+  "authors": [
+   "Hridoy Roy"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.7324778",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7324778",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "manne2026post",
+  "title": "Post-Quantum Cryptography Migration Framework for Real-Time Payment Gateways",
+  "authors": [
+   "Vimal Teja Manne"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.36227/techrxiv.177004925.56741305/v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.36227/techrxiv.177004925.56741305/v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "vegineni2026quantum",
+  "title": "Quantum-Safe Enterprise Security Framework for Practical Migration from Classical to Post-Quantum Cryptography",
+  "authors": [
+   "Gopichand Vegineni"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.7724498",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7724498",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sarkar2026postb",
+  "title": "Post-Quantum Cryptography Migration in Zero-Trust Networks: Implications for Identity, mTLS, PKI, and Service Authentication",
+  "authors": [
+   "Pinky Sarkar"
+  ],
+  "year": 2026,
+  "venue": "SSRN Electronic Journal",
+  "doi": "10.2139/ssrn.7362179",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7362179",
+  "verified_by": "crossref-doi"
+ }
+]

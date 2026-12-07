@@ -19,6 +19,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | ---: | --- | --- | --- | --- | --- |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
+| 2026 | Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/paper.pdf) | — | [code](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/) |
 | 2026 | Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/paper.pdf) | [10.5281/zenodo.24885780](https://doi.org/10.5281/zenodo.24885780) | [code](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/) |
 | 2026 | Memory Poisoning and Persistence Attacks on LLM Agents with Long-Term Memory: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/paper.pdf) | [10.5281/zenodo.24860865](https://doi.org/10.5281/zenodo.24860865) | [code](papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/) |
 | 2026 | Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries | Preprint (independent research) | [PDF](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/paper.pdf) | [10.5281/zenodo.24778381](https://doi.org/10.5281/zenodo.24778381) | [code](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/) |
@@ -99,6 +100,42 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.24836237},
   url = {https://doi.org/10.5281/zenodo.24836237}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This paper surveys the rapidly evolving domain of post-quantum cryptography (PQC) migration within enterprise public key infrastructure (PKI), a transition that is critical for safeguarding long-lived digital assets against the imminent threat posed by quantum-enabled adversaries. A rapid literature review was conducted using targeted search queries across major scholarly indexes, yielding twelve peer-reviewed works that were retained after rigorous relevance filtering. The review organizes the literature into three principal categories: (1) hybrid PKI frameworks that enable phased, backward-compatible migration; (2) operational lifecycle management of certificates, trust anchors, and validation software; and (3) system-level resilience architectures for distributed cloud and zero-trust environments. Across these categories, several open challenges emerge, including the complexity of dependency mapping, the need for automated readiness assessment, and the integration of PQC with existing identity and policy engines. The key takeaway is that successful enterprise migration demands a holistic, crypto-agile strategy that extends beyond algorithm substitution to encompass infrastructure, policy, and operational workflows.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This paper has systematically reviewed the current literature on the migration of enterprise public key infrastructure to post-quantum cryptographic algorithms, synthesizing the prevailing frameworks, operational challenges, and regulatory drivers that shape this transition.
+
+**What was done, and what was found.** This paper surveys the rapidly evolving domain of post-quantum cryptography (PQC) migration within enterprise public key infrastructure (PKI), a transition that is critical for safeguarding long-lived digital assets against the imminent threat posed by quantum-enabled adversaries. A rapid literature review was conducted using targeted search queries across major scholarly indexes, yielding twelve peer-reviewed works that were retained after rigorous relevance filtering. The review organizes the literature into three principal categories: (1) hybrid PKI frameworks that enable phased, backward-compatible migration; (2) operational lifecycle management of certificates, trust anchors, and validation software; and (3) system-level resilience architectures for distributed cloud and zero-trust environments. Across these categories, several open challenges emerge, including the complexity of dependency mapping, the need for automated readiness assessment, and the integration of PQC with existing identity and policy engines.
+
+**Why it matters.** The reviewed literature collectively indicates that a migration from classical to post-quantum cryptographic algorithms within an enterprise public key infrastructure is not merely a matter of algorithm substitution but a comprehensive systems-engineering effort that must encompass certificate lifecycle management, trust-anchor migration, and operational continuity for services such as TLS, mTLS, and payment gateways. Evidence from hybrid PKI frameworks demonstrates that dual-signature chains (e.g.
+
+**Limitations and open questions.** The search strategy used in this review relied on the free public APIs of arXiv, Crossref, OpenAlex, and Semantic Scholar. This approach excluded proprietary databases and subscription-based repositories that might hold relevant peer-reviewed literature. Consequently, the 12 retained works may not fully capture the range of research on post-quantum migration in enterprise PKI, especially studies published in venues not indexed by the chosen APIs or in languages other than English.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{postquantummigrationinenterprisepkiasystematizationofknowledgeandopen,
+  author = {Gupta, Aarush},
+  title = {Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/paper.pdf}
 }
 ```
 
@@ -334,4 +371,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 06 Dec 2026 10:25 AM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 07 Dec 2026 08:17 PM (Asia/Kolkata).
