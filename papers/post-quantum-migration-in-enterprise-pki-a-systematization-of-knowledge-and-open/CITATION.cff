@@ -24,3 +24,6 @@ version: 1.0.0
 date-released: 2026-12-04
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open
 url: https://github.com/aarushg/research-papers/tree/main/papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24941445"
