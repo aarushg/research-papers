@@ -18,7 +18,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
-| 2026 | Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf) | — | [code](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/) |
+| 2026 | Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf) | [10.5281/zenodo.24977051](https://doi.org/10.5281/zenodo.24977051) | [code](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
 | 2026 | Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/paper.pdf) | [10.5281/zenodo.24941445](https://doi.org/10.5281/zenodo.24941445) | [code](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/) |
 | 2026 | Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/paper.pdf) | [10.5281/zenodo.24885780](https://doi.org/10.5281/zenodo.24885780) | [code](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/) |
@@ -71,7 +71,7 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
 <details>
 <summary><strong>2026 · Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges</strong></summary>
 
-**Preprint (independent research)**
+**Preprint (independent research)** · DOI: [10.5281/zenodo.24977051](https://doi.org/10.5281/zenodo.24977051)
 
 This paper examines workload identity and secretless authentication in cloud-native ecosystems, especially as microservices, containers, and platforms like Kubernetes grow. A quick search of arXiv, Crossref, OpenAlex, and Semantic Scholar produced twelve relevant papers after filtering for relevance. The findings fall into three main groups: (1) identity-centric models that replace static secrets with dynamic, cryptographically verified tokens; (2) policy-driven federation that allows cross-cloud authentication without persistent credentials; and (3) adaptive Zero Trust frameworks that keep validating workload identities as containers change. Across these groups, key challenges remain: managing token lifecycles at scale, aligning different identity standards, and embedding automated policy enforcement into CI/CD pipelines. Secretless authentication looks promising for resilient, scalable security, but more work is needed to standardize practices, measure performance trade-offs, and integrate these mechanisms into existing cloud-native workflows.
 
@@ -99,7 +99,8 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   title = {Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges},
   year = {2026},
   howpublished = {Preprint (independent research)},
-  url = {papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf}
+  doi = {10.5281/zenodo.24977051},
+  url = {https://doi.org/10.5281/zenodo.24977051}
 }
 ```
 
