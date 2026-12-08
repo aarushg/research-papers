@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper examines workload identity and secretless authentication in cloud-native ecosystems, especially as microservices, containers, and platforms like Kubernetes grow. A quick search of arXiv, Crossref, OpenAlex, and Semantic Scholar produced twelve relevant papers after filtering for relevance. The findings fall into three main groups: (1) identity-centric models that replace static secrets with dynamic, cryptographically verified tokens; (2) policy-driven federation that allows cross-cloud authentication without persistent credentials; and (3) adaptive Zero Trust frameworks that keep validating workload identities as containers change. Across these groups, key challenges remain: managing token lifecycles at scale, aligning different identity standards, and embedding automated policy enforcement into CI/CD pipelines. Secretless authentication looks promising for resilient, scalable security, but more work is needed to standardize practices, measure performance trade-offs, and integrate these mechanisms into existing cloud-native workflows.
+keywords:
+  - workload identity
+  - secretless authentication
+  - cloud-native
+  - multi-cloud
+  - zero trust
+  - federation
+  - oidc
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-04
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic
+url: https://github.com/aarushg/research-papers/tree/main/papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic

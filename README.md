@@ -18,6 +18,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
+| 2026 | Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf) | — | [code](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
 | 2026 | Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/paper.pdf) | [10.5281/zenodo.24941445](https://doi.org/10.5281/zenodo.24941445) | [code](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/) |
 | 2026 | Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/paper.pdf) | [10.5281/zenodo.24885780](https://doi.org/10.5281/zenodo.24885780) | [code](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/) |
@@ -63,6 +64,42 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.24846968},
   url = {https://doi.org/10.5281/zenodo.24846968}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This paper examines workload identity and secretless authentication in cloud-native ecosystems, especially as microservices, containers, and platforms like Kubernetes grow. A quick search of arXiv, Crossref, OpenAlex, and Semantic Scholar produced twelve relevant papers after filtering for relevance. The findings fall into three main groups: (1) identity-centric models that replace static secrets with dynamic, cryptographically verified tokens; (2) policy-driven federation that allows cross-cloud authentication without persistent credentials; and (3) adaptive Zero Trust frameworks that keep validating workload identities as containers change. Across these groups, key challenges remain: managing token lifecycles at scale, aligning different identity standards, and embedding automated policy enforcement into CI/CD pipelines. Secretless authentication looks promising for resilient, scalable security, but more work is needed to standardize practices, measure performance trade-offs, and integrate these mechanisms into existing cloud-native workflows.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This systematic review demonstrates that workload identity and secretless authentication are increasingly adopted as foundational elements of Zero Trust architectures in cloud-native environments, yet they remain contingent upon the maturity of federation standards, token-management frameworks, and policy-driven automation.
+
+**What was done, and what was found.** This paper examines workload identity and secretless authentication in cloud-native ecosystems, especially as microservices, containers, and platforms like Kubernetes grow. A quick search of arXiv, Crossref, OpenAlex, and Semantic Scholar produced twelve relevant papers after filtering for relevance. The findings fall into three main groups: (1) identity-centric models that replace static secrets with dynamic, cryptographically verified tokens; (2) policy-driven federation that allows cross-cloud authentication without persistent credentials; and (3) adaptive Zero Trust frameworks that keep validating workload identities as containers change. Across these groups, key challenges remain: managing token lifecycles at scale, aligning different identity standards, and embedding automated policy enforcement into CI/CD pipelines. Secretless authentication looks promising for resilient, scalable security, but more work is needed to standardize practices, measure performance trade-offs, and integrate these mechanisms into existing cloud-native workflows.
+
+**Why it matters.** The reviewed evidence indicates that workload identity federation combined with OpenID Connect provides a viable secretless authentication pathway that aligns with Zero Trust principles, as demonstrated by the multi-cloud framework proposed by Deochake et al. The framework's reliance on cryptographically-verified, short-lived tokens eliminates the need for persistent private keys, thereby reducing the attack surface associated with static credentials. However, the studies do not quantify performance overhead or scalability limits in large-scale deployments, leaving practitioners uncertain about the impact on latency or throughput in high-traffic microservice environments.
+
+**Limitations and open questions.** The limitations of this systematic review are multifaceted and arise primarily from the methodological choices made during the literature search and selection process. First, the search was confined to freely accessible APIs (arXiv, Crossref, OpenAlex, Semantic Scholar), which inevitably excludes proprietary or subscription-based repositories that may contain relevant studies; consequently, the review may underrepresent recent or high-impact works that are not indexed in these open platforms.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{workloadidentityandsecretlessauthenticationincloudnativesystemsasystematic,
+  author = {Gupta, Aarush},
+  title = {Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf}
 }
 ```
 
@@ -372,4 +409,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 07 Dec 2026 08:17 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 08 Dec 2026 07:41 PM (Asia/Kolkata).

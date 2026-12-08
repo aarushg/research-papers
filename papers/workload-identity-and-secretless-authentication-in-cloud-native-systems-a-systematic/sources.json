@@ -1,0 +1,170 @@
+[
+ {
+  "key": "balaji2026identity",
+  "title": "Identity-Centric Security in Cloud-Native Systems: Advanced IAM, Workload Identity, and Vaultless Secrets Management",
+  "authors": [
+   "Rajesh Balaji",
+   "Maheshbabu Dhanekula"
+  ],
+  "year": 2026,
+  "venue": "JOURNAL OF EMERGING TRENDS AND NOVEL RESEARCH",
+  "doi": "10.56975/jetnr.v4i4.233697",
+  "arxiv": null,
+  "url": "https://doi.org/10.56975/jetnr.v4i4.233697",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "velavarthipati2026policy",
+  "title": "Policy-Driven Secretless Multi-Cloud Authentication via Workload Identity Federation",
+  "authors": [
+   "Venkata Velavarthipati"
+  ],
+  "year": 2026,
+  "venue": "International Journal of Artificial Intelligence and Machine Learning",
+  "doi": "10.51483/ijaiml.3233",
+  "arxiv": null,
+  "url": "https://doi.org/10.51483/ijaiml.3233",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "deochake2025multi",
+  "title": "A Multi-Cloud Framework for Zero Trust Workload Authentication",
+  "authors": [
+   "Saurabh Deochake",
+   "Ryan Murphy",
+   "Jeremiah Gearheart"
+  ],
+  "year": 2025,
+  "venue": "Annual Computer Security Applications Conference Workshops (ACSAC Workshops)",
+  "doi": "10.1109/acsacw69556.2025.00061",
+  "arxiv": "2510.16067",
+  "url": "https://doi.org/10.1109/acsacw69556.2025.00061",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "deochake2025multib",
+  "title": "A Multi-Cloud Framework for Zero-Trust Workload Authentication",
+  "authors": [
+   "Saurabh Deochake",
+   "Ryan Murphy",
+   "Jeremiah Gearheart"
+  ],
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2510.16067",
+  "url": "https://arxiv.org/abs/2510.16067",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "habib2026developing",
+  "title": "Developing an Adaptive Zero Trust Framework for Continuous Identity and Workload Security in Containerized Environments",
+  "authors": [
+   "Afaq Habib"
+  ],
+  "year": 2026,
+  "venue": "Open Science Framework",
+  "doi": "10.17605/osf.io/bjsg8",
+  "arxiv": null,
+  "url": "https://doi.org/10.17605/osf.io/bjsg8",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "sanepalli2024gitops",
+  "title": "GitOps Security Architecture with Zero Trust: Identity-Driven Control Planes for Cloud-Native Deployments",
+  "authors": [
+   "Uttama Reddy Sanepalli"
+  ],
+  "year": 2024,
+  "venue": "International Journal of Scientific Research in Computer Science Engineering and Information Technology",
+  "doi": "10.32628/cseit24102255",
+  "arxiv": null,
+  "url": "https://doi.org/10.32628/cseit24102255",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "joyce2026platform",
+  "title": "Platform Engineering Approaches to Automated and Secretless Secrets Management",
+  "authors": [
+   "Josephine Eskaline Joyce",
+   "Ninad Kanchan",
+   "Rakshith Padmanabha",
+   "Subhajit Bhuiya"
+  ],
+  "year": 2026,
+  "venue": "International Conference on Knowledge Engineering and Communication Systems (ICKECS)",
+  "doi": "10.1109/ickecs70176.2026.11528076",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/ickecs70176.2026.11528076",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "asher2026simpler",
+  "title": "A simpler approach to inter-application authentication utilising cloud-native identities",
+  "authors": [
+   "Adrian Asher",
+   "Raj Rajarajan"
+  ],
+  "year": 2026,
+  "venue": "Journal of Cloud Computing",
+  "doi": "10.1186/s13677-026-00903-8",
+  "arxiv": null,
+  "url": "https://doi.org/10.1186/s13677-026-00903-8",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "pratama2026policy",
+  "title": "Policy-Based Automation for Secure Governance of Machine and Workload Identities in Cloud IAM",
+  "authors": [
+   "Raka Pratama",
+   "Siti Maharani"
+  ],
+  "year": 2026,
+  "venue": "International Journal of Next-Generation Engineering and Technology",
+  "doi": null,
+  "arxiv": null,
+  "url": "https://aimjournals.com/article-analytics/go/pdf.php?u=https%3A%2F%2Faimjournals.com%2Findex.php%2Fijnget%2Farticle%2Fview%2F972%2F870&j=ijnget&a=972&g=870",
+  "verified_by": "url-200+title"
+ },
+ {
+  "key": "avirneni2025establishing",
+  "title": "Establishing Workload Identity for Zero Trust CI/CD: From Secrets to SPIFFE-Based Authentication",
+  "authors": [
+   "Surya Teja Avirneni"
+  ],
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2504.14760",
+  "url": "https://arxiv.org/abs/2504.14760",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "anantula2025architecting",
+  "title": "Architecting cloud-native IAM: A microservices-based approach to modern identity management",
+  "authors": [
+   "Sai Vaishnavi Anantula"
+  ],
+  "year": 2025,
+  "venue": "World Journal of Advanced Engineering Technology and Sciences",
+  "doi": "10.30574/wjaets.2025.15.3.0915",
+  "arxiv": null,
+  "url": "https://doi.org/10.30574/wjaets.2025.15.3.0915",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "viswanatha2025identity",
+  "title": "Identity and Access Management (IAM) Federation, Tools, and Techniques: An Overview",
+  "authors": [
+   "Raja Viswanatha",
+   "Banumathi A",
+   "Manivel Kandasamy"
+  ],
+  "year": 2025,
+  "venue": "International Journal of Engineering Trends and Technology",
+  "doi": "10.14445/22315381/ijett-v73i11p114",
+  "arxiv": null,
+  "url": "https://doi.org/10.14445/22315381/ijett-v73i11p114",
+  "verified_by": "crossref-doi"
+ }
+]
