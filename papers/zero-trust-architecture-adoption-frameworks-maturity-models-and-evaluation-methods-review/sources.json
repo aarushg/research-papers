@@ -1,0 +1,221 @@
+[
+ {
+  "key": "daah2024enhancing",
+  "title": "Enhancing Zero Trust Models in the Financial Industry through Blockchain Integration: A Proposed Framework",
+  "authors": [
+   "Clement Daah",
+   "Amna Qureshi",
+   "Irfan Awan",
+   "Savas Konur"
+  ],
+  "year": 2024,
+  "venue": "Electronics",
+  "doi": "10.3390/electronics13050865",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/electronics13050865",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "phiayura2023comprehensive",
+  "title": "A Comprehensive Framework for Migrating to Zero Trust Architecture",
+  "authors": [
+   "Pacharee Phiayura",
+   "Songpon Teerakanok"
+  ],
+  "year": 2023,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2023.3248622",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/access.2023.3248622",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "joshi2025emerging",
+  "title": "Emerging Technologies Driving Zero Trust Maturity Across Industries",
+  "authors": [
+   "Hrishikesh Joshi"
+  ],
+  "year": 2025,
+  "venue": "IEEE Open Journal of the Computer Society",
+  "doi": "10.1109/ojcs.2024.3505056",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/ojcs.2024.3505056",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "syed2022zero",
+  "title": "Zero Trust Architecture (ZTA): A Comprehensive Survey",
+  "authors": [
+   "Naeem Firdous Syed",
+   "Syed W. Shah",
+   "Arash Shaghaghi",
+   "Adnan Anwar",
+   "Zubair Baig",
+   "Robin Doss"
+  ],
+  "year": 2022,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2022.3174679",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/access.2022.3174679",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "manzano2026challenges",
+  "title": "Challenges in Using Maturity and Readiness Models for Zero Trust Adoption: A Rapid Review",
+  "authors": [
+   "Carlos Manzano"
+  ],
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.23373673",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.23373673",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "mok2026action",
+  "title": "An Action-Centric Zero Trust Maturity Model for Agentic AI Environments",
+  "authors": [
+   "Jung-Hyun Mok",
+   "Hyun Jo",
+   "Sokjoon Lee"
+  ],
+  "year": 2026,
+  "venue": "Sensors",
+  "doi": "10.3390/s26165205",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/s26165205",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "akinyemi2022zero",
+  "title": "Zero Trust Security Architecture: Principles and Early Adoption",
+  "authors": [
+   "Adeyemi Mobolaji Akinyemi"
+  ],
+  "year": 2022,
+  "venue": "International Journal of Technology Management and Humanities",
+  "doi": null,
+  "arxiv": null,
+  "url": "https://ijtmh.com/index.php/ijtmh/article/view/234",
+  "verified_by": "url-200+title"
+ },
+ {
+  "key": "alnoaimi2025zero",
+  "title": "Zero Trust Security: A Comprehensive Comparative Analysis of Zero Trust Maturity Models",
+  "authors": [
+   "Shaikha Alnoaimi",
+   "Alauddin Alomary"
+  ],
+  "year": 2025,
+  "venue": "2024 International Conference on IT Innovation and Knowledge Discovery (ITIKD)",
+  "doi": "10.1109/itikd63574.2025.11005097",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/itikd63574.2025.11005097",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ilyas2024maturity",
+  "title": "Maturity Model for Corporate Sector Based on Zero Trust Adoption",
+  "authors": [
+   "Muhammad Ilyas",
+   "Mustafa Akal",
+   "Qutaibah Althebyan"
+  ],
+  "year": 2024,
+  "venue": "2024 International Conference on Engineering and Emerging Technologies (ICEET)",
+  "doi": "10.1109/iceet65156.2024.10913750",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/iceet65156.2024.10913750",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "biswas2024measuring",
+  "title": "Measuring Zero Trust Maturity: An Evidence-Based Assessment Instrument Aligned with NIST SP 800-207, CISA's Maturity Model, and the 2024 Federal Milestone",
+  "authors": [
+   "Sujit Biswas",
+   "Md Monjurul Karim",
+   "Anindya Nag"
+  ],
+  "year": 2024,
+  "venue": "Cybersecurity Advances",
+  "doi": "10.68556/33e27m53",
+  "arxiv": null,
+  "url": "https://doi.org/10.68556/33e27m53",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "austingabriel2021advancing",
+  "title": "Advancing zero trust architecture with AI and data science for enterprise cybersecurity frameworks",
+  "authors": [
+   "Blessing Austin-Gabriel",
+   "Nurudeen Yemi Hussain",
+   "Adebimpe Bolatito Ige",
+   "Peter Adeyemo Adepoju",
+   "Olukunle Oladipupo Amoo",
+   "Adeoye Idowu Afolabi"
+  ],
+  "year": 2021,
+  "venue": "Open Access Research Journal of Engineering and Technology",
+  "doi": "10.53022/oarjet.2021.1.1.0107",
+  "arxiv": null,
+  "url": "https://doi.org/10.53022/oarjet.2021.1.1.0107",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ahmadi2024zero",
+  "title": "Zero Trust Architecture in Cloud Networks: Application, Challenges and Future Opportunities",
+  "authors": [
+   "Sina Ahmadi"
+  ],
+  "year": 2024,
+  "venue": "Journal of Engineering Research and Reports",
+  "doi": "10.9734/jerr/2024/v26i21083",
+  "arxiv": null,
+  "url": "https://doi.org/10.9734/jerr/2024/v26i21083",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "yeoh2023zero",
+  "title": "Zero trust cybersecurity: Critical success factors and A maturity assessment framework",
+  "authors": [
+   "William Yeoh",
+   "Marina Liu",
+   "Malcolm Shore",
+   "Frank Jiang"
+  ],
+  "year": 2023,
+  "venue": "Computers & Security",
+  "doi": "10.1016/j.cose.2023.103412",
+  "arxiv": null,
+  "url": "https://doi.org/10.1016/j.cose.2023.103412",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "joshi2024emerging",
+  "title": "Emerging Technologies Driving Zero Trust Maturity Across Industries",
+  "authors": [
+   "Hrishikesh Joshi"
+  ],
+  "year": 2024,
+  "venue": "",
+  "doi": "10.36227/techrxiv.172599552.25015466/v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.36227/techrxiv.172599552.25015466/v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "carragher2026governance",
+  "title": "Governance, Not Technology: Zero Trust Architecture Implementation within ISO/IEC 27001:2022 ISMS Frameworks for Multi-Tenant Managed Service Provider Operations",
+  "authors": [
+   "Richard Carragher"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.6921738",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6921738",
+  "verified_by": "crossref-doi"
+ }
+]

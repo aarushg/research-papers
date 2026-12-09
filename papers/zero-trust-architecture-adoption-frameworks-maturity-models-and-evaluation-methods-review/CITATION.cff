@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Zero Trust Architecture Adoption: Frameworks, Maturity Models, and Evaluation Methods Review"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  Zero Trust Architecture (ZTA) has emerged as a foundational security paradigm, yet its practical adoption remains fragmented across industries, prompting a need for a consolidated understanding of the available frameworks, maturity models, and evaluation methods. This paper presents a rapid review of fifteen peer-reviewed works identified through targeted search queries across arXiv, Crossref, OpenAlex, and Semantic Scholar, with rigorous relevance filtering to ensure methodological soundness. The literature was organized into three principal categories: migration frameworks that guide the transition from legacy security postures to ZTA; maturity models that assess organizational readiness and progress; and evaluation methods that quantify the effectiveness of ZTA implementations. Across these categories, recurring challenges include aligning technical controls with evolving threat landscapes, integrating emerging technologies such as artificial intelligence and blockchain, and establishing standardized metrics for continuous improvement. The review underscores that while a rich ecosystem of tools exists, a unified, evidence-based framework for end-to-end ZTA adoption remains elusive, highlighting a critical research gap for future work.
+keywords:
+  - zero trust architecture
+  - frameworks
+  - maturity models
+  - evaluation methods
+  - survey
+  - blockchain
+  - artificial intelligence
+  - migration
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-03
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review
+url: https://github.com/aarushg/research-papers/tree/main/papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review

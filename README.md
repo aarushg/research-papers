@@ -21,6 +21,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | 2026 | Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf) | [10.5281/zenodo.24977051](https://doi.org/10.5281/zenodo.24977051) | [code](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
 | 2026 | Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/paper.pdf) | [10.5281/zenodo.24941445](https://doi.org/10.5281/zenodo.24941445) | [code](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/) |
+| 2026 | Zero Trust Architecture Adoption: Frameworks, Maturity Models, and Evaluation Methods Review | Preprint (independent research) | [PDF](papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/paper.pdf) | — | [code](papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/) |
 | 2026 | Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/paper.pdf) | [10.5281/zenodo.24885780](https://doi.org/10.5281/zenodo.24885780) | [code](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/) |
 | 2026 | Memory Poisoning and Persistence Attacks on LLM Agents with Long-Term Memory: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/paper.pdf) | [10.5281/zenodo.24860865](https://doi.org/10.5281/zenodo.24860865) | [code](papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/) |
 | 2026 | Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries | Preprint (independent research) | [PDF](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/paper.pdf) | [10.5281/zenodo.24778381](https://doi.org/10.5281/zenodo.24778381) | [code](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/) |
@@ -175,6 +176,43 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.24941445},
   url = {https://doi.org/10.5281/zenodo.24941445}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Zero Trust Architecture Adoption: Frameworks, Maturity Models, and Evaluation Methods Review</strong></summary>
+
+**Preprint (independent research)**
+
+Zero Trust Architecture (ZTA) has emerged as a foundational security paradigm, yet its practical adoption remains fragmented across industries, prompting a need for a consolidated understanding of the available frameworks, maturity models, and evaluation methods. This paper presents a rapid review of fifteen peer-reviewed works identified through targeted search queries across arXiv, Crossref, OpenAlex, and Semantic Scholar, with rigorous relevance filtering to ensure methodological soundness. The literature was organized into three principal categories: migration frameworks that guide the transition from legacy security postures to ZTA; maturity models that assess organizational readiness and progress; and evaluation methods that quantify the effectiveness of ZTA implementations. Across these categories, recurring challenges include aligning technical controls with evolving threat landscapes, integrating emerging technologies such as artificial intelligence and blockchain, and establishing standardized metrics for continuous improvement. The review underscores that while a rich ecosystem of tools exists, a unified, evidence-based framework for end-to-end ZTA adoption remains elusive, highlighting a critical research gap for future work.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** Zero Trust Architecture is widely discussed, but adoption in practice is uneven. The paper reviews the frameworks, maturity models, and evaluation methods that organizations are told to use, and concludes that a single, evidence-based path from legacy security to end-to-end Zero Trust is still missing.
+
+**What was done, and what was found.** This is a rapid review of fifteen peer-reviewed works found through targeted searches of arXiv, Crossref, OpenAlex, and Semantic Scholar, kept only if they had a DOI, arXiv id, or URL, and screened at the abstract level. The literature is grouped into three categories: migration frameworks that describe the move from legacy postures; maturity models that try to score readiness and progress (including the CISA Zero Trust Maturity Model and an AI-oriented extension); and evaluation methods that try to measure whether a deployment is working, sometimes involving AI, machine learning, blockchain, or quantum computing. Recurring gaps include weak coverage of post-access action assessment, difficulty lining maturity models up with real organizational readiness, and limited empirical evidence for how those newer evaluation methods fit governance standards such as ISO/IEC 27001:2022.
+
+**Why it matters.** Teams being asked to “adopt Zero Trust” need a way to talk about migration steps, how mature they are, and how they will know it is working. The paper is useful as a map of those three conversations — and as a warning that they are not yet joined into one actionable framework covering pre-access, access, and post-access controls.
+
+**Limitations and open questions.** The search was not a PRISMA systematic review: only free APIs, only abstracts, no grey literature. Full-text methodological detail was not assessed, so there is a risk of over-generalizing. The paper calls for interdisciplinary follow-up that mixes technical work with governance, risk, and organizational change.
+
+**Questions you may get, and short answers.**
+
+- *Does this recommend one framework to adopt?* No. It reviews existing ones and argues that a unified, evidence-based, end-to-end framework is still elusive.
+- *What is the main gap?* The paper highlights missing post-access assessment in many migration frameworks, friction when applying maturity models in real organizations, and thin empirical evidence for some evaluation methods.
+- *Did you evaluate a company’s Zero Trust program?* No. No experiments were run and no new data are reported. This is a literature review.
+- *Can I treat the summaries of cited papers as definitive?* No. The drafting model saw abstracts, not full texts. Read the original papers before relying on a specific claim.
+
+```bibtex
+@misc{zerotrustarchitectureadoptionframeworksmaturitymodelsandevaluationmethodsreview,
+  author = {Gupta, Aarush},
+  title = {Zero Trust Architecture Adoption: Frameworks, Maturity Models, and Evaluation Methods Review},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/paper.pdf}
 }
 ```
 
@@ -410,4 +448,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 08 Dec 2026 07:41 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 09 Dec 2026 10:23 AM (Asia/Kolkata).
