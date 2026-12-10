@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Local vs Cloud Deployment of Large Language Models: A Review of Privacy Controls"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper examines the privacy implications of deploying large language models (LLMs) locally or in the cloud, a subject that has become increasingly important as LLMs enter regulated fields such as healthcare, finance, and cybersecurity. We performed a rapid literature review, searching major scholarly indexes for terms related to local deployment, cloud-based privacy controls, and hybrid architectures. After filtering for relevance and verifiability, we retained seventeen works. The findings are grouped into three main categories: (1) privacy risks associated with cloud-hosted inference, such as data exfiltration and regulatory non-compliance; (2) mitigation strategies for local deployment, including on-premise inference, differential privacy, and federated learning; and (3) hybrid and zero-trust architectures that combine edge and cloud resources while maintaining confidentiality. Key open challenges are quantifying privacy leakage, standardizing compliance metrics, and balancing performance with security. The main conclusion is that local deployment provides stronger privacy guarantees, but practical constraints mean that effective solutions will need to blend robust privacy-preserving techniques into cloud-based LLM workflows.
+keywords:
+  - local deployment
+  - cloud deployment
+  - large language models
+  - privacy controls
+  - privacy-preserving
+  - HIPAA
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-04
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls
+url: https://github.com/aarushg/research-papers/tree/main/papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls

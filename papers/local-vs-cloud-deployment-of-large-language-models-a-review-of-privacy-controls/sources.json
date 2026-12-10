@@ -1,0 +1,275 @@
+[
+ {
+  "key": "parulekar2026restraint",
+  "title": "Restraint versus Depth: Evaluating Open and Proprietary Large Language Models as Socratic Programming Tutors, with a Privacy-Preserving Local Deployment",
+  "authors": [
+   "Muralidhar Parulekar",
+   "Mamta Kalas"
+  ],
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.24468353",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.24468353",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "kao2026local",
+  "title": "A Local Hierarchical LLM Framework for Privacy-Preserving Memory Forensics of Cryptocurrency Wallets",
+  "authors": [
+   "Hsin-Hsiung Kao",
+   "Joe-Mei Feng",
+   "Chen-Yu Li",
+   "Cheng-Hung Lin"
+  ],
+  "year": 2026,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2026.3682641",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/access.2026.3682641",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "nahm2026local",
+  "title": "Local Deployment of Open-Weight Language Models in Dermatology: Viewpoint on Privacy, Equity, and Practical Implementation",
+  "authors": [
+   "William J Nahm",
+   "Emily S Yin",
+   "Emily C Milam",
+   "Jason G Weed"
+  ],
+  "year": 2026,
+  "venue": "JMIR Dermatology",
+  "doi": "10.2196/94764",
+  "arxiv": null,
+  "url": "https://doi.org/10.2196/94764",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "das2025security",
+  "title": "Security and Privacy Challenges of Large Language Models: A Survey",
+  "authors": [
+   "Badhan Chandra Das",
+   "M. Hadi Amini",
+   "Yanzhao Wu"
+  ],
+  "year": 2025,
+  "venue": "ACM Computing Surveys",
+  "doi": "10.1145/3712001",
+  "arxiv": "2402.00888",
+  "url": "https://doi.org/10.1145/3712001",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "yao2024survey",
+  "title": "A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly",
+  "authors": [
+   "Yifan Yao",
+   "Jinhao Duan",
+   "Kaidi Xu",
+   "Yuanfang Cai",
+   "Zhibo Sun",
+   "Yue Zhang"
+  ],
+  "year": 2024,
+  "venue": "High-Confidence Computing",
+  "doi": "10.1016/j.hcc.2024.100211",
+  "arxiv": "2312.02003",
+  "url": "https://doi.org/10.1016/j.hcc.2024.100211",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "wiest2024privacy",
+  "title": "Privacy-preserving large language models for structured medical information retrieval",
+  "authors": [
+   "Isabella Catharina Wiest",
+   "Dyke Ferber",
+   "Jiefu Zhu",
+   "Marko van Treeck",
+   "Sonja K. Meyer",
+   "Radhika Juglan",
+   "Zunamys I. Carrero",
+   "Daniel Paech",
+   "Jens Kleesiek",
+   "Matthias P. Ebert",
+   "Daniel Truhn",
+   "Jakob Nikolas Kather"
+  ],
+  "year": 2024,
+  "venue": "npj Digital Medicine",
+  "doi": "10.1038/s41746-024-01233-2",
+  "arxiv": null,
+  "url": "https://doi.org/10.1038/s41746-024-01233-2",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "devarajulu2025deployment",
+  "title": "LLM Deployment in Regulated Enterprise AI Systems: A Privacy-Preserving and Compliant Architectural Approach",
+  "authors": [
+   "Vishnupriya S Devarajulu"
+  ],
+  "year": 2025,
+  "venue": "International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings)",
+  "doi": "10.1109/aibthings66987.2025.11296166",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/aibthings66987.2025.11296166",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "yu2026plantwin",
+  "title": "PlanTwin: Privacy-Preserving Planning Abstractions for Cloud-Assisted LLM Agents",
+  "authors": [
+   "Guangsheng Yu",
+   "Qin Wang",
+   "Rui Lang",
+   "Shuai Su",
+   "Xu Wang"
+  ],
+  "year": 2026,
+  "venue": "IEEE Transactions on Services Computing",
+  "doi": "10.1109/tsc.2026.3695494",
+  "arxiv": "2603.18377",
+  "url": "https://doi.org/10.1109/tsc.2026.3695494",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "raposo2026large",
+  "title": "Large Language Models in Healthcare: Privacy Risks and Safe Deployment Patterns",
+  "authors": [
+   "Hugo Raposo"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.6185559",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6185559",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "tyagi2026privacy",
+  "title": "Privacy-Preserving Federated Learning for Secure Deployment of Large Language Models in Healthcare and Financial Sectors",
+  "authors": [
+   "Shivangi Tyagi",
+   "Raj Pandey"
+  ],
+  "year": 2026,
+  "venue": "Generative AI in Modern Healthcare",
+  "doi": "10.2174/9798898814984126010013",
+  "arxiv": null,
+  "url": "https://doi.org/10.2174/9798898814984126010013",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "schweinberger2026privacy",
+  "title": "Privacy-Preserving Language Research with Local Large Language Models: DGUCR \u2013 A Synthetic Data Proxy Workflow",
+  "authors": [
+   "Martin Schweinberger"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.7533258",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7533258",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sarkar2026provenance",
+  "title": "Provenance-Aware Evaluation of Cloud and Local Large Language Models for Cybersecurity Workloads",
+  "authors": [
+   "Nurul I. Sarkar",
+   "Rashid"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.21203/rs.3.rs-11254181/v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.21203/rs.3.rs-11254181/v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "mai2024split",
+  "title": "Split-and-Denoise: Protect large language model inference with local differential privacy",
+  "authors": [
+   "Peihua Mai",
+   "Ran Yan",
+   "Zhe Huang",
+   "Youjia Yang",
+   "Pang, Yan"
+  ],
+  "year": 2024,
+  "venue": "International Conference on Machine Learning",
+  "doi": "10.48550/arxiv.2310.09130",
+  "arxiv": "2310.09130",
+  "url": "https://doi.org/10.48550/arxiv.2310.09130",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "yan2024protecting",
+  "title": "On Protecting the Data Privacy of Large Language Models (LLMs): A Survey",
+  "authors": [
+   "Biwei Yan",
+   "Kun Li",
+   "Minghui Xu",
+   "Yueyan Dong",
+   "Yue Zhang",
+   "Zhaochun Ren",
+   "Xiuzhen Cheng"
+  ],
+  "year": 2024,
+  "venue": "International Conference on Meta Computing (ICMC)",
+  "doi": "10.1109/icmc60390.2024.00008",
+  "arxiv": "2403.05156",
+  "url": "https://doi.org/10.1109/icmc60390.2024.00008",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "li2024assessing",
+  "title": "LLM-PBE: Assessing Data Privacy in Large Language Models",
+  "authors": [
+   "Qinbin Li",
+   "Junyuan Hong",
+   "Chulin Xie",
+   "Jeffrey Tan",
+   "Rachel Xin",
+   "Junyi Hou",
+   "Xavier Yin",
+   "Zhun Wang",
+   "Dan Hendrycks",
+   "Zhangyang Wang",
+   "Bo Li",
+   "Bingsheng He"
+  ],
+  "year": 2024,
+  "venue": "Proceedings of the VLDB Endowment",
+  "doi": "10.14778/3681954.3681994",
+  "arxiv": "2408.12787",
+  "url": "https://doi.org/10.14778/3681954.3681994",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "shahin2026confidential",
+  "title": "Confidential AI in Multi-cloud Environments: A Zero-trust Architecture for Privacy-preserving LLM Deployment and Runtime Security",
+  "authors": [
+   "Mohammed Shahin"
+  ],
+  "year": 2026,
+  "venue": "SSRN Electronic Journal",
+  "doi": "10.2139/ssrn.7434903",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7434903",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "xin2025hybrid",
+  "title": "Hybrid Cloud Architecture for Efficient and Cost-Effective Large Language Model Deployment",
+  "authors": [
+   "Qi Xin"
+  ],
+  "year": 2025,
+  "venue": "Journal of Information Systems and Informatics",
+  "doi": "10.51519/journalisi.v7i3.1170",
+  "arxiv": null,
+  "url": "https://doi.org/10.51519/journalisi.v7i3.1170",
+  "verified_by": "crossref-doi"
+ }
+]
