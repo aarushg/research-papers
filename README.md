@@ -21,7 +21,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | 2026 | Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf) | [10.5281/zenodo.24977051](https://doi.org/10.5281/zenodo.24977051) | [code](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
 | 2026 | Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/paper.pdf) | [10.5281/zenodo.24941445](https://doi.org/10.5281/zenodo.24941445) | [code](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/) |
-| 2026 | Local vs Cloud Deployment of Large Language Models: A Review of Privacy Controls | Preprint (independent research) | [PDF](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/paper.pdf) | — | [code](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/) |
+| 2026 | Local vs Cloud Deployment of Large Language Models: A Review of Privacy Controls | Preprint (independent research) | [PDF](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/paper.pdf) | [10.5281/zenodo.25061429](https://doi.org/10.5281/zenodo.25061429) | [code](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/) |
 | 2026 | Zero Trust Architecture Adoption: Frameworks, Maturity Models, and Evaluation Methods Review | Preprint (independent research) | [PDF](papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/paper.pdf) | [10.5281/zenodo.24993395](https://doi.org/10.5281/zenodo.24993395) | [code](papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/) |
 | 2026 | Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/paper.pdf) | [10.5281/zenodo.24885780](https://doi.org/10.5281/zenodo.24885780) | [code](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/) |
 | 2026 | Memory Poisoning and Persistence Attacks on LLM Agents with Long-Term Memory: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/paper.pdf) | [10.5281/zenodo.24860865](https://doi.org/10.5281/zenodo.24860865) | [code](papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/) |
@@ -184,7 +184,7 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
 <details>
 <summary><strong>2026 · Local vs Cloud Deployment of Large Language Models: A Review of Privacy Controls</strong></summary>
 
-**Preprint (independent research)**
+**Preprint (independent research)** · DOI: [10.5281/zenodo.25061429](https://doi.org/10.5281/zenodo.25061429)
 
 This paper examines the privacy implications of deploying large language models (LLMs) locally or in the cloud, a subject that has become increasingly important as LLMs enter regulated fields such as healthcare, finance, and cybersecurity. We performed a rapid literature review, searching major scholarly indexes for terms related to local deployment, cloud-based privacy controls, and hybrid architectures. After filtering for relevance and verifiability, we retained seventeen works. The findings are grouped into three main categories: (1) privacy risks associated with cloud-hosted inference, such as data exfiltration and regulatory non-compliance; (2) mitigation strategies for local deployment, including on-premise inference, differential privacy, and federated learning; and (3) hybrid and zero-trust architectures that combine edge and cloud resources while maintaining confidentiality. Key open challenges are quantifying privacy leakage, standardizing compliance metrics, and balancing performance with security. The main conclusion is that local deployment provides stronger privacy guarantees, but practical constraints mean that effective solutions will need to blend robust privacy-preserving techniques into cloud-based LLM workflows.
 
@@ -212,7 +212,8 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   title = {Local vs Cloud Deployment of Large Language Models: A Review of Privacy Controls},
   year = {2026},
   howpublished = {Preprint (independent research)},
-  url = {papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/paper.pdf}
+  doi = {10.5281/zenodo.25061429},
+  url = {https://doi.org/10.5281/zenodo.25061429}
 }
 ```
 
