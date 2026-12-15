@@ -23,10 +23,11 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | 2026 | Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/paper.pdf) | [10.5281/zenodo.24941445](https://doi.org/10.5281/zenodo.24941445) | [code](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/) |
 | 2026 | Local vs Cloud Deployment of Large Language Models: A Review of Privacy Controls | Preprint (independent research) | [PDF](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/paper.pdf) | [10.5281/zenodo.25061429](https://doi.org/10.5281/zenodo.25061429) | [code](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/) |
 | 2026 | Zero Trust Architecture Adoption: Frameworks, Maturity Models, and Evaluation Methods Review | Preprint (independent research) | [PDF](papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/paper.pdf) | [10.5281/zenodo.24993395](https://doi.org/10.5281/zenodo.24993395) | [code](papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/) |
+| 2026 | When Hybrid Is Not Negotiated: Downgrade and Crypto-Agility Failure Modes of ML-KEM Hybrid Key Exchange in TLS 1.3 | Preprint (independent research) | [PDF](https://github.com/aarushg/hybrid-tls-downgrade-ml-kem/blob/main/paper.pdf) | [10.5281/zenodo.24763444](https://doi.org/10.5281/zenodo.24763444) | [repo](https://github.com/aarushg/hybrid-tls-downgrade-ml-kem) |
 | 2026 | Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/paper.pdf) | [10.5281/zenodo.24885780](https://doi.org/10.5281/zenodo.24885780) | [code](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/) |
 | 2026 | Memory Poisoning and Persistence Attacks on LLM Agents with Long-Term Memory: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/paper.pdf) | [10.5281/zenodo.24860865](https://doi.org/10.5281/zenodo.24860865) | [code](papers/memory-poisoning-and-persistence-attacks-on-llm-agents-with-long-term-memory-a-systematic/) |
-| 2026 | Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries | Preprint (independent research) | [PDF](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/paper.pdf) | [10.5281/zenodo.24778381](https://doi.org/10.5281/zenodo.24778381) | [code](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/) |
-| 2026 | Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures | Preprint (independent research) | [PDF](papers/evaluating-blast-radius-reduction-from-network-micro-segment/paper.pdf) | [10.5281/zenodo.24758110](https://doi.org/10.5281/zenodo.24758110) | [code](papers/evaluating-blast-radius-reduction-from-network-micro-segment/) |
+| 2026 | Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries | Preprint (independent research) | [PDF](papers/evaluating-persistence-of-poisoned-skills-in-self-improving/paper.pdf) | [10.5281/zenodo.24778381](https://doi.org/10.5281/zenodo.24778381) | [repo](https://github.com/aarushg/poisoned-skills-persistence-simulation) |
+| 2026 | Evaluating Blast-Radius Reduction from Network Micro-Segmentation in Zero-Trust Architectures | Preprint (independent research) | [PDF](papers/evaluating-blast-radius-reduction-from-network-micro-segment/paper.pdf) | [10.5281/zenodo.24758110](https://doi.org/10.5281/zenodo.24758110) | [repo](https://github.com/aarushg/microsegmentation-blast-radius-simulation) |
 | 2026 | Towards Reproducible ML Benchmarking for Network Intrusion Detection: A Systematic Comparison of Random Forest, XGBoost, and MLP on CIC-IDS2017 | Independent research (March 2026) | [PDF](https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017/blob/main/Machine%20Learning%20Models%20for%20Network%20Intrusion%20Detection%20on%20CIC-IDS2017.pdf) | — | [repo](https://github.com/aarushg/Machine-Learning-Models-for-Network-Intrusion-Detection-on-CIC-IDS2017) |
 | 2026 | Evidence Quality Analyzer: Automated Assessment of Evidence Standards in Software Engineering Research | Independent research (March 2026) | [PDF](https://github.com/aarushg/Quality-Analyzer-Automated-Assessment-of-Evidence-Standards-in-Software-Engineering-Research/blob/main/research_paper.pdf) | — | [repo](https://github.com/aarushg/Quality-Analyzer-Automated-Assessment-of-Evidence-Standards-in-Software-Engineering-Research) |
 | 2022 | Standardizing Zero Trust Implementation Using NIST SP 800-53 and NIST SP 800-207 | Capstone report, Heinz College of Information Systems and Public Policy, Carnegie Mellon University, in conjunction with the Software Engineering Institute | [PDF](papers/zerotrust-grad/ZeroTrust.pdf) | — | [code](papers/zerotrust-grad/) |
@@ -252,6 +253,25 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.24993395},
   url = {https://doi.org/10.5281/zenodo.24993395}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · When Hybrid Is Not Negotiated: Downgrade and Crypto-Agility Failure Modes of ML-KEM Hybrid Key Exchange in TLS 1.3</strong></summary>
+
+**Preprint (independent research)** · DOI: [10.5281/zenodo.24763444](https://doi.org/10.5281/zenodo.24763444)
+
+Hybrid key exchange that combines X25519 or P-256 ECDHE with ML-KEM (FIPS 203) is now standardised for TLS 1.3 and enabled by default in OpenSSL 3.5, but the protection only applies to connections that actually negotiate the hybrid group. This paper studies when two hybrid-capable peers end up with a classical-only session and whether a network attacker can force it, using a ProVerif model of TLS 1.3 named-group negotiation (ten scenarios) and an OpenSSL 3.5.9 measurement harness over 84 client/server group configurations. Transcript signatures prevent every active downgrade while server signatures cannot be forged, but policy downgrade and application-level fallback still lead to classical-only sessions: 6 of 30 hybrid-capable OpenSSL configuration pairs negotiate X25519. X25519MLKEM768 adds about 1.2 kB per direction and about 0.15 ms of CPU per in-memory handshake.
+
+```bibtex
+@misc{hybridtlsdowngrademlkem,
+  author = {Gupta, Aarush},
+  title = {When Hybrid Is Not Negotiated: Downgrade and Crypto-Agility Failure Modes of ML-KEM Hybrid Key Exchange in TLS 1.3},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  doi = {10.5281/zenodo.24763444},
+  url = {https://doi.org/10.5281/zenodo.24763444}
 }
 ```
 
@@ -487,4 +507,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 10 Dec 2026 09:38 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 15 Dec 2026 11:24 PM (Asia/Kolkata).
