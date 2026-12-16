@@ -17,7 +17,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
-| 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | — | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
+| 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf) | [10.5281/zenodo.24977051](https://doi.org/10.5281/zenodo.24977051) | [code](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
@@ -38,7 +38,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 <details>
 <summary><strong>2026 · Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges</strong></summary>
 
-**Preprint (independent research)**
+**Preprint (independent research)** · DOI: [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881)
 
 This paper examines explainability methods used with machine-learning intrusion detection systems, where high detection accuracy often clashes with the need for transparent decisions. It outlines three main categories of explainability: post-hoc feature attribution, model-level interpretability, and hybrid rule-based explanations, each tackling a different part of the black-box issue. Persistent challenges include scaling explanations to real-time settings, aligning explanation fidelity with analyst trust, and the absence of standardized evaluation metrics. The study finds that although progress has been made in applying XAI to IDS, a single framework that balances interpretability, performance, and operational feasibility is still lacking.
 
@@ -66,7 +66,8 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   title = {Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges},
   year = {2026},
   howpublished = {Preprint (independent research)},
-  url = {papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf}
+  doi = {10.5281/zenodo.25302881},
+  url = {https://doi.org/10.5281/zenodo.25302881}
 }
 ```
 

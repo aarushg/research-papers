@@ -24,3 +24,6 @@ version: 1.0.0
 date-released: 2026-12-10
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic
 url: https://github.com/aarushg/research-papers/tree/main/papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25302881"
