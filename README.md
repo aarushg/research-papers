@@ -17,6 +17,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
+| 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | — | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf) | [10.5281/zenodo.24977051](https://doi.org/10.5281/zenodo.24977051) | [code](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
@@ -34,6 +35,42 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 
 ### Abstracts and BibTeX
+<details>
+<summary><strong>2026 · Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This paper examines explainability methods used with machine-learning intrusion detection systems, where high detection accuracy often clashes with the need for transparent decisions. It outlines three main categories of explainability: post-hoc feature attribution, model-level interpretability, and hybrid rule-based explanations, each tackling a different part of the black-box issue. Persistent challenges include scaling explanations to real-time settings, aligning explanation fidelity with analyst trust, and the absence of standardized evaluation metrics. The study finds that although progress has been made in applying XAI to IDS, a single framework that balances interpretability, performance, and operational feasibility is still lacking.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This paper systematically reviews the current landscape of explainability methods used in machine learning–based intrusion detection systems, drawing on thirteen rigorously vetted studies.
+
+**What was done, and what was found.** This paper examines explainability methods used with machine-learning intrusion detection systems, where high detection accuracy often clashes with the need for transparent decisions. It outlines three main categories of explainability: post-hoc feature attribution, model-level interpretability, and hybrid rule-based explanations, each tackling a different part of the black-box issue. Persistent challenges include scaling explanations to real-time settings, aligning explanation fidelity with analyst trust, and the absence of standardized evaluation metrics. The study finds that although progress has been made in applying XAI to IDS, a single framework that balances interpretability, performance, and operational feasibility is still lacking. These queries were executed against four freely accessible scholarly indexes: arXiv, Crossref, OpenAlex, and Semantic Scholar, ensuring coverage of both preprint and peer-reviewed venues.
+
+**Why it matters.** The reviewed evidence indicates that explainability methods can enhance the operational transparency of machine-learning-based intrusion detection systems, yet the empirical support for their practical impact remains limited. The systematic survey on XAI integration in IDS demonstrates that incorporating interpretability techniques can reduce the "black-box" effect and improve analyst comprehension, but it does not quantify performance gains or user satisfaction metrics.
+
+**Limitations and open questions.** Limitations of This Review This review is constrained by the non-systematic nature of the search, which relied exclusively on freely available application programming interface (API) endpoints and abstract-level metadata; consequently, it may have omitted relevant works that are only accessible through subscription-based repositories or that lack an abstract in the indexed source. The focus on abstracts further limits the depth of analysis, as nuanced methodological details and contextual factors are often only disclosed in the full text, potentially leading to an incomplete representation of the state of the art.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{explainabilitymethodsformachinelearningintrusiondetectionsystemsasystematic,
+  author = {Gupta, Aarush},
+  title = {Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf}
+}
+```
+
+</details>
 <details>
 <summary><strong>2026 · Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies</strong></summary>
 
@@ -507,4 +544,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 15 Dec 2026 11:24 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 16 Dec 2026 11:46 PM (Asia/Kolkata).

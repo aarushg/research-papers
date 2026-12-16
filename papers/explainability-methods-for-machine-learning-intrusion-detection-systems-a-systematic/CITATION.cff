@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper examines explainability methods used with machine-learning intrusion detection systems, where high detection accuracy often clashes with the need for transparent decisions. It outlines three main categories of explainability: post-hoc feature attribution, model-level interpretability, and hybrid rule-based explanations, each tackling a different part of the black-box issue. Persistent challenges include scaling explanations to real-time settings, aligning explanation fidelity with analyst trust, and the absence of standardized evaluation metrics. The study finds that although progress has been made in applying XAI to IDS, a single framework that balances interpretability, performance, and operational feasibility is still lacking.
+keywords:
+  - explainability
+  - machine learning
+  - intrusion detection systems
+  - xai
+  - survey
+  - cybersecurity
+  - deep neural networks
+  - interpretability
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-10
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic
+url: https://github.com/aarushg/research-papers/tree/main/papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic

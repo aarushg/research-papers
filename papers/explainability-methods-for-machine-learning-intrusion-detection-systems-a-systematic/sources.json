@@ -1,0 +1,208 @@
+[
+ {
+  "key": "wang2020explainable",
+  "title": "An Explainable Machine Learning Framework for Intrusion Detection Systems",
+  "authors": [
+   "Maonan Wang",
+   "Kangfeng Zheng",
+   "Yanqing Yang",
+   "Xiujuan Wang"
+  ],
+  "year": 2020,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2020.2988359",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/access.2020.2988359",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "neupane2022explainable",
+  "title": "Explainable Intrusion Detection Systems (X-IDS): A Survey of Current Methods, Challenges, and Opportunities",
+  "authors": [
+   "Subash Neupane",
+   "Jesse Ables",
+   "William Anderson",
+   "Sudip Mittal",
+   "Shahram Rahimi",
+   "Ioana Banicescu",
+   "Maria Seale"
+  ],
+  "year": 2022,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2022.3216617",
+  "arxiv": "2207.06236",
+  "url": "https://doi.org/10.1109/access.2022.3216617",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "mohale2025systematic",
+  "title": "A systematic review on the integration of explainable artificial intelligence in intrusion detection systems to enhancing transparency and interpretability in cybersecurity",
+  "authors": [
+   "Vincent Zibi Mohale",
+   "Ibidun Christiana Obagbuwa"
+  ],
+  "year": 2025,
+  "venue": "Frontiers in Artificial Intelligence",
+  "doi": "10.3389/frai.2025.1526221",
+  "arxiv": null,
+  "url": "https://doi.org/10.3389/frai.2025.1526221",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "mohseni2021multidisciplinary",
+  "title": "A Multidisciplinary Survey and Framework for Design and Evaluation of Explainable AI Systems",
+  "authors": [
+   "Sina Mohseni",
+   "Niloofar Zarei",
+   "Eric D. Ragan"
+  ],
+  "year": 2021,
+  "venue": "ACM Transactions on Interactive Intelligent Systems",
+  "doi": "10.1145/3387166",
+  "arxiv": "1811.11839",
+  "url": "https://doi.org/10.1145/3387166",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "patil2022explainable",
+  "title": "Explainable Artificial Intelligence for Intrusion Detection System",
+  "authors": [
+   "Shruti Patil",
+   "Vijayakumar Varadarajan",
+   "Siddiqui Mohd Mazhar",
+   "Abdulwodood Sahibzada",
+   "Nihal Ahmed",
+   "Onkar Sinha",
+   "Satish Kumar",
+   "Kailash Shaw",
+   "Ketan Kotecha"
+  ],
+  "year": 2022,
+  "venue": "Electronics",
+  "doi": "10.3390/electronics11193079",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/electronics11193079",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "hleha2025optimization",
+  "title": "XAI Optimization for Low-Latency Neural-Based Intrusion Detection Systems in Network Environments",
+  "authors": [
+   "Kateryna Hleha",
+   "Vladyslav Hol"
+  ],
+  "year": 2025,
+  "venue": "Bulletin of V N Karazin Kharkiv National University series \u00abMathematical modeling Information technology Automated control systems\u00bb",
+  "doi": "10.26565/2304-6201-2025-66-02",
+  "arxiv": null,
+  "url": "https://doi.org/10.26565/2304-6201-2025-66-02",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "arreche2024evaluating",
+  "title": "E-XAI: Evaluating Black-Box Explainable AI Frameworks for Network Intrusion Detection",
+  "authors": [
+   "Osvaldo Arreche",
+   "Tanish R. Guntur",
+   "Jack W. Roberts",
+   "Mustafa Abdallah"
+  ],
+  "year": 2024,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2024.3365140",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/access.2024.3365140",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sajjala2025explainable",
+  "title": "Explainable Intrusion Detection System for Network Security Using Machine learning",
+  "authors": [
+   "Reethu Bhargavi Sajjala",
+   "Venkata Sai Laxman B",
+   "Paladugu Lakshmi Sai Prakash",
+   "Beecha Venkata Naga Hareesh",
+   "Shiva Shankar Mutupuri",
+   "Satish Anamalamudi"
+  ],
+  "year": 2025,
+  "venue": "International Conference on Emerging Engineering Technologies and Applications (IC-EETA)",
+  "doi": "10.1109/ic-eeta66496.2025.11548358",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/ic-eeta66496.2025.11548358",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "nugraha2024efficient",
+  "title": "An Efficient Explainable Artificial Intelligence (XAI)-Based Framework for a Robust and Explainable IDS",
+  "authors": [
+   "Beny Nugraha",
+   "Abhishek Venkatesh Jnanashree",
+   "Thomas Bauschert"
+  ],
+  "year": 2024,
+  "venue": "Cyber Security in Networking Conference (CSNet)",
+  "doi": "10.1109/csnet64211.2024.10851760",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/csnet64211.2024.10851760",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "arreche2024proposing",
+  "title": "XAI-IDS: Toward Proposing an Explainable Artificial Intelligence Framework for Enhancing Network Intrusion Detection Systems",
+  "authors": [
+   "Osvaldo Arreche",
+   "Tanish Guntur",
+   "Mustafa Abdallah"
+  ],
+  "year": 2024,
+  "venue": "Applied Sciences",
+  "doi": "10.3390/app14104170",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/app14104170",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "mane2021explaining",
+  "title": "Explaining Network Intrusion Detection System Using Explainable AI Framework",
+  "authors": [
+   "Shraddha Mane",
+   "Dattaraj Jagdish Rao"
+  ],
+  "year": 2021,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2103.07110",
+  "arxiv": "2103.07110",
+  "url": "https://doi.org/10.48550/arxiv.2103.07110",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "duraz2023explainability",
+  "title": "Explainability-based Metrics to Help Cyber Operators Find and Correct Misclassified Cyberattacks",
+  "authors": [
+   "Robin Duraz",
+   "David Espes",
+   "Julien Francq",
+   "Sandrine Vaton"
+  ],
+  "year": 2023,
+  "venue": "Proceedings of the 2023 on Explainable and Safety Bounded, Fidelitous, Machine Learning for Networking",
+  "doi": "10.1145/3630050.3630177",
+  "arxiv": null,
+  "url": "https://doi.org/10.1145/3630050.3630177",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "binsawad2026forest",
+  "title": "CS-Forest: A Cost-Sensitive Explainable Ensemble Framework for Minority Attack Detection in Intrusion Detection Systems",
+  "authors": [
+   "Muhammad Binsawad"
+  ],
+  "year": 2026,
+  "venue": "Electronics",
+  "doi": "10.3390/electronics15153299",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/electronics15153299",
+  "verified_by": "crossref-doi"
+ }
+]
