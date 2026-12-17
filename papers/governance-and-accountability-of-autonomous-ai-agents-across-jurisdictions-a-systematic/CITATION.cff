@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Governance and Accountability of Autonomous AI Agents Across Jurisdictions: A Systematic Review and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper investigates the governance and accountability of autonomous artificial intelligence agents operating across multiple legal jurisdictions, a topic of escalating importance as such agents increasingly perform consequential tasks in finance, healthcare, and critical infrastructure. The literature was assembled through a rapid review of eleven works identified via targeted queries in arXiv, Crossref, OpenAlex, and Semantic Scholar, and subsequently verified for relevance and completeness. The retained studies reveal three principal thematic categories: (1) integrated governance frameworks that embed compliance, quality assurance, and identity management; (2) cryptographic and policy-enforced identity architectures for decentralized agents; and (3) runtime measurement and benchmarking of governance enforcement. Across these categories, key open challenges emerge, including the lack of standardized metrics for accountability, the difficulty of mapping jurisdictional norms to machine-readable policies, and the scalability of identity verification for high-volume autonomous interactions. The review underscores that without a unified, operationally grounded framework, autonomous agents risk operating beyond the reach of existing regulatory and ethical safeguards, thereby jeopardizing public trust and safety.
+keywords:
+  - governance
+  - accountability
+  - autonomous ai agents
+  - jurisdictions
+  - framework
+  - standard
+  - compliance
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-04
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/governance-and-accountability-of-autonomous-ai-agents-across-jurisdictions-a-systematic
+url: https://github.com/aarushg/research-papers/tree/main/papers/governance-and-accountability-of-autonomous-ai-agents-across-jurisdictions-a-systematic

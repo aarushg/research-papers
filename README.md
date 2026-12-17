@@ -23,6 +23,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
 | 2026 | Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/paper.pdf) | [10.5281/zenodo.24941445](https://doi.org/10.5281/zenodo.24941445) | [code](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/) |
 | 2026 | Local vs Cloud Deployment of Large Language Models: A Review of Privacy Controls | Preprint (independent research) | [PDF](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/paper.pdf) | [10.5281/zenodo.25061429](https://doi.org/10.5281/zenodo.25061429) | [code](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/) |
+| 2026 | Governance and Accountability of Autonomous AI Agents Across Jurisdictions: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/governance-and-accountability-of-autonomous-ai-agents-across-jurisdictions-a-systematic/paper.pdf) | — | [code](papers/governance-and-accountability-of-autonomous-ai-agents-across-jurisdictions-a-systematic/) |
 | 2026 | Zero Trust Architecture Adoption: Frameworks, Maturity Models, and Evaluation Methods Review | Preprint (independent research) | [PDF](papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/paper.pdf) | [10.5281/zenodo.24993395](https://doi.org/10.5281/zenodo.24993395) | [code](papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/) |
 | 2026 | When Hybrid Is Not Negotiated: Downgrade and Crypto-Agility Failure Modes of ML-KEM Hybrid Key Exchange in TLS 1.3 | Preprint (independent research) | [PDF](https://github.com/aarushg/hybrid-tls-downgrade-ml-kem/blob/main/paper.pdf) | [10.5281/zenodo.24763444](https://doi.org/10.5281/zenodo.24763444) | [repo](https://github.com/aarushg/hybrid-tls-downgrade-ml-kem) |
 | 2026 | Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/paper.pdf) | [10.5281/zenodo.24885780](https://doi.org/10.5281/zenodo.24885780) | [code](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/) |
@@ -253,6 +254,42 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.25061429},
   url = {https://doi.org/10.5281/zenodo.25061429}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Governance and Accountability of Autonomous AI Agents Across Jurisdictions: A Systematic Review and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This paper investigates the governance and accountability of autonomous artificial intelligence agents operating across multiple legal jurisdictions, a topic of escalating importance as such agents increasingly perform consequential tasks in finance, healthcare, and critical infrastructure. The literature was assembled through a rapid review of eleven works identified via targeted queries in arXiv, Crossref, OpenAlex, and Semantic Scholar, and subsequently verified for relevance and completeness. The retained studies reveal three principal thematic categories: (1) integrated governance frameworks that embed compliance, quality assurance, and identity management; (2) cryptographic and policy-enforced identity architectures for decentralized agents; and (3) runtime measurement and benchmarking of governance enforcement. Across these categories, key open challenges emerge, including the lack of standardized metrics for accountability, the difficulty of mapping jurisdictional norms to machine-readable policies, and the scalability of identity verification for high-volume autonomous interactions. The review underscores that without a unified, operationally grounded framework, autonomous agents risk operating beyond the reach of existing regulatory and ethical safeguards, thereby jeopardizing public trust and safety.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** The review shows that contemporary governance frameworks for autonomous AI agents remain nascent and fragmented.
+
+**What was done, and what was found.** This paper investigates the governance and accountability of autonomous artificial intelligence agents operating across multiple legal jurisdictions, a topic of escalating importance as such agents increasingly perform consequential tasks in finance, healthcare, and critical infrastructure. The literature was assembled through a rapid review of eleven works identified via targeted queries in arXiv, Crossref, OpenAlex, and Semantic Scholar, and subsequently verified for relevance and completeness. The retained studies reveal three principal thematic categories: (1) integrated governance frameworks that embed compliance, quality assurance, and identity management; (2) cryptographic and policy-enforced identity architectures for decentralized agents; and (3) runtime measurement and benchmarking of governance enforcement. Across these categories, key open challenges emerge, including the lack of standardized metrics for accountability, the difficulty of mapping jurisdictional norms to machine-readable policies, and the scalability of identity verification for high-volume autonomous interactions.
+
+**Why it matters.** Evidence shows that practitioners can rely on structured frameworks to embed governance and accountability into autonomous AI agents across multiple legal regimes. However, empirical validation of these frameworks is limited to conceptual and architectural proposals, not large-scale deployment studies. Engineers integrating autonomous agents into enterprise workflows can adopt the AI Governance and QA Integration Framework (AGQIF) to align operational monitoring with ISO/IEC standards, because the framework explicitly couples compliance, quality assurance, and continuous attestation.
+
+**Limitations and open questions.** Limitations of This Review The systematic review presented herein is constrained by the methodological choices adopted during its construction. First, the search strategy was limited to freely accessible APIs (arXiv, Crossref, OpenAlex, Semantic Scholar), thereby excluding proprietary databases and conference proceedings that may contain relevant but non-publicly indexed literature; consequently, the corpus may underrepresent recent or niche studies.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{governanceandaccountabilityofautonomousaiagentsacrossjurisdictionsasystematic,
+  author = {Gupta, Aarush},
+  title = {Governance and Accountability of Autonomous AI Agents Across Jurisdictions: A Systematic Review and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/governance-and-accountability-of-autonomous-ai-agents-across-jurisdictions-a-systematic/paper.pdf}
 }
 ```
 
@@ -545,4 +582,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 16 Dec 2026 11:46 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 17 Dec 2026 09:38 AM (Asia/Kolkata).

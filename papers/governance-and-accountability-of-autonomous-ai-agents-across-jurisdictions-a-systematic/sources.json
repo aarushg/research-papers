@@ -1,0 +1,145 @@
+[
+ {
+  "key": "galli2026governance",
+  "title": "AI Governance & QA Integration Framework. Integrated Framework for Compliance, QA Software, ISO Standards, AI Governance and LLM-based AI Agents",
+  "authors": [
+   "Marco Galli"
+  ],
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.20289046",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.20289046",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "prokopovychtkachenko2026trust",
+  "title": "Trust, Identity, and Continuous Attestation for Autonomous Neural Agents: An Integrated Framework Mapping the EVOLENTITY Infrastructure to Machine-Learning Evaluation Metrics",
+  "authors": [
+   "Dmytro Prokopovych-Tkachenko"
+  ],
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.20506604",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.20506604",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "rajat2025agentic",
+  "title": "Agentic AI Governance Framework",
+  "authors": [
+   "Pandey, Rajat"
+  ],
+  "year": 2025,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.17977088",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.17977088",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "p2026autonomy",
+  "title": "The Autonomy Accountability Framework: A Governance Standard for Autonomous AI Agent Systems",
+  "authors": [
+   "V. P."
+  ],
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.19018952",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.19018952",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "malonson2026cryptographic",
+  "title": "Cryptographic Governance for Autonomous AI Agents in Decentralized Systems: A Policy-Enforced Identity and Accountability Framework",
+  "authors": [
+   "Justin Malonson"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.14293/pr2199.004107.v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.14293/pr2199.004107.v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "shamo2026human",
+  "title": "Non-Human Identity for AI Agents, Bots, and Robots: A Complete Architectural Framework for Governance, Trust, and Accountability in Autonomous Systems",
+  "authors": [
+   "Sebastian Anetey Shamo"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.6684619",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6684619",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "p2026autonomyb",
+  "title": "The Autonomy Accountability Framework: A Governance Standard for Autonomous AI Agent Systems",
+  "authors": [
+   "V. P."
+  ],
+  "year": 2026,
+  "venue": "SSRN Electronic Journal",
+  "doi": "10.2139/ssrn.6391521",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6391521",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "priyadarshini2026ghost",
+  "title": "Ghost in the Stack: The CISO Handbook for AI Agent Identity, Accountability, and Governance",
+  "authors": [
+   "B Priyadarshini"
+  ],
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.21499946",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.21499946",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "benton2026agentic",
+  "title": "The Agentic Governance Benchmark: A Standardized Framework for Measuring Runtime Governance Enforcement in Autonomous AI Systems",
+  "authors": [
+   "James D. Benton"
+  ],
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.20496564",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.20496564",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "li2026aegis",
+  "title": "AEGIS: Agent Execution Governance and Integrity Standard \u2014 A Survey and Reference Architecture for AI Agent Action Accountability",
+  "authors": [
+   "Alex Li"
+  ],
+  "year": 2026,
+  "venue": "SSRN Electronic Journal",
+  "doi": "10.2139/ssrn.6392459",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6392459",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "pasupuleti2026computational",
+  "title": "Computational Law and Responsible AI Governance for Algorithmic Accountability, Digital Rights and Autonomous Decision Systems",
+  "authors": [
+   "Murali Krishna Pasupuleti"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.62311/nesx/rb-69ag-978-81-68314-31-3",
+  "arxiv": null,
+  "url": "https://doi.org/10.62311/nesx/rb-69ag-978-81-68314-31-3",
+  "verified_by": "crossref-doi"
+ }
+]
