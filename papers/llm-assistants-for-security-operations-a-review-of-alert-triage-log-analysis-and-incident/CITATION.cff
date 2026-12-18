@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "LLM Assistants for Security Operations: A Review of Alert Triage, Log Analysis, and Incident Response Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper surveys the emerging role of large language model (LLM) assistants in security operations, focusing on alert triage, log analysis, and incident response. The rapid review methodology, involving targeted search queries across arXiv, Crossref, OpenAlex, and Semantic Scholar, yielded fifteen high-quality, peer-reviewed works that were subsequently verified for relevance and methodological soundness. The literature is organized into three principal categories: automated alert triage, contextual log interpretation, and autonomous incident response orchestration. Across these domains, the review identifies persistent challenges such as prompt injection vulnerabilities, high false-positive rates, limited auditability, and the need for explainable decision support. The findings underscore that while LLMs promise significant efficiency gains, their deployment must be coupled with robust security frameworks and human-in-the-loop safeguards. The takeaway is that a balanced integration of LLM assistants, guided by rigorous evaluation and defensive design, is essential for advancing resilient, scalable security operations.
+keywords:
+  - alert triage
+  - log analysis
+  - incident response
+  - security operations
+  - LLM assistants
+  - threat triage
+  - orchestration
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-04
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/llm-assistants-for-security-operations-a-review-of-alert-triage-log-analysis-and-incident
+url: https://github.com/aarushg/research-papers/tree/main/papers/llm-assistants-for-security-operations-a-review-of-alert-triage-log-analysis-and-incident

@@ -23,6 +23,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
 | 2026 | Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/paper.pdf) | [10.5281/zenodo.24941445](https://doi.org/10.5281/zenodo.24941445) | [code](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/) |
 | 2026 | Local vs Cloud Deployment of Large Language Models: A Review of Privacy Controls | Preprint (independent research) | [PDF](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/paper.pdf) | [10.5281/zenodo.25061429](https://doi.org/10.5281/zenodo.25061429) | [code](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/) |
+| 2026 | LLM Assistants for Security Operations: A Review of Alert Triage, Log Analysis, and Incident Response Challenges | Preprint (independent research) | [PDF](papers/llm-assistants-for-security-operations-a-review-of-alert-triage-log-analysis-and-incident/paper.pdf) | — | [code](papers/llm-assistants-for-security-operations-a-review-of-alert-triage-log-analysis-and-incident/) |
 | 2026 | Governance and Accountability of Autonomous AI Agents Across Jurisdictions: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/governance-and-accountability-of-autonomous-ai-agents-across-jurisdictions-a-systematic/paper.pdf) | [10.5281/zenodo.25314731](https://doi.org/10.5281/zenodo.25314731) | [code](papers/governance-and-accountability-of-autonomous-ai-agents-across-jurisdictions-a-systematic/) |
 | 2026 | Zero Trust Architecture Adoption: Frameworks, Maturity Models, and Evaluation Methods Review | Preprint (independent research) | [PDF](papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/paper.pdf) | [10.5281/zenodo.24993395](https://doi.org/10.5281/zenodo.24993395) | [code](papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/) |
 | 2026 | When Hybrid Is Not Negotiated: Downgrade and Crypto-Agility Failure Modes of ML-KEM Hybrid Key Exchange in TLS 1.3 | Preprint (independent research) | [PDF](https://github.com/aarushg/hybrid-tls-downgrade-ml-kem/blob/main/paper.pdf) | [10.5281/zenodo.24763444](https://doi.org/10.5281/zenodo.24763444) | [repo](https://github.com/aarushg/hybrid-tls-downgrade-ml-kem) |
@@ -254,6 +255,42 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.25061429},
   url = {https://doi.org/10.5281/zenodo.25061429}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · LLM Assistants for Security Operations: A Review of Alert Triage, Log Analysis, and Incident Response Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This paper surveys the emerging role of large language model (LLM) assistants in security operations, focusing on alert triage, log analysis, and incident response. The rapid review methodology, involving targeted search queries across arXiv, Crossref, OpenAlex, and Semantic Scholar, yielded fifteen high-quality, peer-reviewed works that were subsequently verified for relevance and methodological soundness. The literature is organized into three principal categories: automated alert triage, contextual log interpretation, and autonomous incident response orchestration. Across these domains, the review identifies persistent challenges such as prompt injection vulnerabilities, high false-positive rates, limited auditability, and the need for explainable decision support. The findings underscore that while LLMs promise significant efficiency gains, their deployment must be coupled with robust security frameworks and human-in-the-loop safeguards. The takeaway is that a balanced integration of LLM assistants, guided by rigorous evaluation and defensive design, is essential for advancing resilient, scalable security operations.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This paper has examined the current landscape of large language model assistants in security operations, focusing on alert triage, log analysis, and incident response.
+
+**What was done, and what was found.** This paper surveys the emerging role of large language model (LLM) assistants in security operations, focusing on alert triage, log analysis, and incident response. The rapid review methodology, involving targeted search queries across arXiv, Crossref, OpenAlex, and Semantic Scholar, yielded fifteen high-quality, peer-reviewed works that were subsequently verified for relevance and methodological soundness. The literature is organized into three principal categories: automated alert triage, contextual log interpretation, and autonomous incident response orchestration. Across these domains, the review identifies persistent challenges such as prompt injection vulnerabilities, high false-positive rates, limited auditability, and the need for explainable decision support. The findings underscore that while LLMs promise significant efficiency gains, their deployment must be coupled with robust security frameworks and human-in-the-loop safeguards. The takeaway is that a balanced integration of LLM assistants, guided by rigorous evaluation and defensive design, is essential for advancing resilient, scalable security operations.
+
+**Why it matters.** The reviewed evidence indicates that large language model–based assistants can materially reduce analyst workload by automating routine alert triage, log parsing, and preliminary incident summarization, yet the practical deployment of such systems remains contingent upon robust safeguards against prompt injection and other adversarial manipulations. For example, SecureCAI demonstrates that extending constitutional AI principles can mitigate prompt-injection attacks that arise when log fields are attacker-controlled, thereby preserving the integrity of automated triage outputs.
+
+**Limitations and open questions.** Limitations of This Review The present review was assembled through a non-systematic search confined to freely accessible APIs, namely arXiv, Crossref, OpenAlex, and Semantic Scholar, and relied exclusively on abstract text for initial screening. Consequently, the coverage is inherently incomplete, potentially omitting relevant works indexed in subscription-based repositories or those not yet indexed in the chosen APIs. The exclusive use of abstracts may have led to misclassification of studies, as nuanced methodological details and results are often omitted from summary sections.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{llmassistantsforsecurityoperationsareviewofalerttriageloganalysisandincident,
+  author = {Gupta, Aarush},
+  title = {LLM Assistants for Security Operations: A Review of Alert Triage, Log Analysis, and Incident Response Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/llm-assistants-for-security-operations-a-review-of-alert-triage-log-analysis-and-incident/paper.pdf}
 }
 ```
 
@@ -583,4 +620,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 17 Dec 2026 09:38 AM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 18 Dec 2026 04:23 PM (Asia/Kolkata).

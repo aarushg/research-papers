@@ -1,0 +1,240 @@
+[
+ {
+  "key": "zhang2025agent",
+  "title": "Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents",
+  "authors": [
+   "Hanrong Zhang",
+   "Huang, Jingyuan",
+   "Kai Mei",
+   "Yifei Yao",
+   "Zhenting Wang",
+   "Chenlu Zhan",
+   "Wang, Hongwei",
+   "Zhang, Yongfeng"
+  ],
+  "year": 2025,
+  "venue": "International Conference on Learning Representations",
+  "doi": "10.48550/arxiv.2410.02644",
+  "arxiv": "2410.02644",
+  "url": "https://doi.org/10.48550/arxiv.2410.02644",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "mareedu2025autonomous",
+  "title": "Autonomous Security Operations Centers (SOC): AI Agents for Threat Triage, Response, and Orchestration",
+  "authors": [
+   "Anitha Mareedu"
+  ],
+  "year": 2025,
+  "venue": "International Journal of Emerging Research in Engineering and Technology",
+  "doi": "10.63282/3050-922x.ijeret-v6i2p108",
+  "arxiv": null,
+  "url": "https://doi.org/10.63282/3050-922x.ijeret-v6i2p108",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ali2026securecai",
+  "title": "SecureCAI: Injection-Resilient LLM Assistants for Cybersecurity Operations",
+  "authors": [
+   "Mohammed Himayath Ali",
+   "Mohammed Aqib Abdullah",
+   "Mohammed Mudassir Uddin",
+   "Shahnawaz Alam"
+  ],
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2601.07835",
+  "arxiv": "2601.07835",
+  "url": "https://doi.org/10.48550/arxiv.2601.07835",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "nwachukwu2026cloud",
+  "title": "A Cloud-Based Incident Response Platform using Machine Learning Alert Triage and Automation",
+  "authors": [
+   "Nwosu John Nwachukwu"
+  ],
+  "year": 2026,
+  "venue": "INOSR SCIENTIFIC RESEARCH",
+  "doi": "10.59298/inosrsr/2026/122011",
+  "arxiv": null,
+  "url": "https://doi.org/10.59298/inosrsr/2026/122011",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "kazi2026explainable",
+  "title": "An Explainable AI Based Alert Triage Framework for Security Operations Centres: Architecture, Evaluation, And Analyst Centred Design",
+  "authors": [
+   "Majharoddin Kazi",
+   "Shubham Poinkar"
+  ],
+  "year": 2026,
+  "venue": "InfoTech Spectrum: Iraqi Journal of Data Science",
+  "doi": "10.51173/ijds.v3i2.84",
+  "arxiv": null,
+  "url": "https://doi.org/10.51173/ijds.v3i2.84",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ma2026secops",
+  "title": "SecOps-Agent: Policy-Grounded LLM-Assisted Security Incident Response for Production Environments",
+  "authors": [
+   "Wenrui Ma",
+   "Wanrong Cai",
+   "Tianyu Yu",
+   "Shaorui Pi",
+   "Heyi Wang"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.20944/preprints202609.1017.v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.20944/preprints202609.1017.v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "rieger2026possibilities",
+  "title": "Possibilities and limitations of using large language models (LLMs) for alert classification and prioritisation in security operations centers (SOCs)",
+  "authors": [
+   "Matthias Rieger",
+   "Atif Shah",
+   "Abu Alam",
+   "Md. Jakir Hossain"
+  ],
+  "year": 2026,
+  "venue": "Expert Systems with Applications",
+  "doi": "10.1016/j.eswa.2026.133194",
+  "arxiv": null,
+  "url": "https://doi.org/10.1016/j.eswa.2026.133194",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sayed2026root",
+  "title": "LLM-Based Root Cause Analysis and Automated Incident Response for Large-Scale Distributed Commerce Systems",
+  "authors": [
+   "Sohail Sayed",
+   "Nauman Sayed"
+  ],
+  "year": 2026,
+  "venue": "IOSR Journal of Computer Engineering",
+  "doi": "10.9790/0661-2805014761",
+  "arxiv": null,
+  "url": "https://doi.org/10.9790/0661-2805014761",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "tellache2025advancing",
+  "title": "Advancing Autonomous Incident Response: Leveraging LLMs and Cyber Threat Intelligence",
+  "authors": [
+   "Amine Tellache",
+   "Abdelaziz Amara Korba",
+   "Amdjed Mokhtari",
+   "Horea Moldovan",
+   "Yacine Ghamri-Doudane"
+  ],
+  "year": 2025,
+  "venue": "Globecom",
+  "doi": "10.1109/globecom59602.2025.11432623",
+  "arxiv": "2508.10677",
+  "url": "https://doi.org/10.1109/globecom59602.2025.11432623",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "srinivas2025augmented",
+  "title": "AI-Augmented SOC: A Survey of LLMs and Agents for Security Automation",
+  "authors": [
+   "Siddhant Srinivas",
+   "Brandon Kirk",
+   "Julissa Zendejas",
+   "Michael Espino",
+   "Matthew Boskovich",
+   "Abdul Bari",
+   "Khalil Dajani",
+   "Nabeel Alzahrani"
+  ],
+  "year": 2025,
+  "venue": "Journal of Cybersecurity and Privacy",
+  "doi": "10.3390/jcp5040095",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/jcp5040095",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "pandey2026poisoning",
+  "title": "Poisoning the Watchtower: Prompt Injection Attacks Against LLM-Augmented Security Operations Through Adversarial Log Content",
+  "authors": [
+   "Rohan Pandey",
+   "Archit Bhujang"
+  ],
+  "year": 2026,
+  "venue": "arXiv.org",
+  "doi": "10.48550/arxiv.2605.24421",
+  "arxiv": "2605.24421",
+  "url": "https://doi.org/10.48550/arxiv.2605.24421",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "jajodia2026before",
+  "title": "Before You Hand Over the Wheel: Evaluating LLMs for Security Incident Analysis",
+  "authors": [
+   "Sourov Jajodia",
+   "Madeena Sultana",
+   "Suryadipta Majumdar",
+   "Adrian Taylor",
+   "Grant Vandenberghe"
+  ],
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2603.06422",
+  "arxiv": "2603.06422",
+  "url": "https://doi.org/10.48550/arxiv.2603.06422",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "araujo2026cognitive",
+  "title": "Cognitive Alert Triage: A Fuzzy-Logic SOAR Framework for Reducing Analyst Fatigue in Mid-Market Security Operations",
+  "authors": [
+   "Marcelo Araujo"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.6703558",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6703558",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "hu2025novel",
+  "title": "A Novel LLM Approach of Cybersecurity Threat Analysis and Response",
+  "authors": [
+   "Tian Hu",
+   "Shangyuan Zhuang",
+   "zhaorui Guo",
+   "Jiyan Sun",
+   "Yinlong Liu",
+   "Wei Ma",
+   "Hongchao Wang",
+   "lingfeng zhao",
+   "xiaojie zhang"
+  ],
+  "year": 2025,
+  "venue": "Asia-Pacific Symposium on Internetware",
+  "doi": "10.1145/3755881.3755888",
+  "arxiv": null,
+  "url": "https://doi.org/10.1145/3755881.3755888",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "vinay2026evolution",
+  "title": "The Evolution of Agentic AI in Cybersecurity: From Single LLM Reasoners to Multi-Agent Systems and Autonomous Pipelines",
+  "authors": [
+   "Vaishali Vinay"
+  ],
+  "year": 2026,
+  "venue": "IEEE International Conference on AI in Cybersecurity (ICAIC)",
+  "doi": "10.1109/icaic67076.2026.11395809",
+  "arxiv": "2512.06659",
+  "url": "https://doi.org/10.1109/icaic67076.2026.11395809",
+  "verified_by": "crossref-doi"
+ }
+]
