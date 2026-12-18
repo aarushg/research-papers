@@ -24,3 +24,6 @@ version: 1.0.0
 date-released: 2026-12-04
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/llm-assistants-for-security-operations-a-review-of-alert-triage-log-analysis-and-incident
 url: https://github.com/aarushg/research-papers/tree/main/papers/llm-assistants-for-security-operations-a-review-of-alert-triage-log-analysis-and-incident
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25379361"
