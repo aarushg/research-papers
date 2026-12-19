@@ -20,7 +20,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf) | [10.5281/zenodo.24977051](https://doi.org/10.5281/zenodo.24977051) | [code](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/) |
-| 2026 | Token Theft and Replay in OAuth 2.0 and OpenID Connect: A Systematic Review of Attacks and Mitigations | Preprint (independent research) | [PDF](papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/paper.pdf) | — | [code](papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/) |
+| 2026 | Token Theft and Replay in OAuth 2.0 and OpenID Connect: A Systematic Review of Attacks and Mitigations | Preprint (independent research) | [PDF](papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/paper.pdf) | [10.5281/zenodo.25407317](https://doi.org/10.5281/zenodo.25407317) | [code](papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
 | 2026 | Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/paper.pdf) | [10.5281/zenodo.24941445](https://doi.org/10.5281/zenodo.24941445) | [code](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/) |
 | 2026 | Local vs Cloud Deployment of Large Language Models: A Review of Privacy Controls | Preprint (independent research) | [PDF](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/paper.pdf) | [10.5281/zenodo.25061429](https://doi.org/10.5281/zenodo.25061429) | [code](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/) |
@@ -152,7 +152,7 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
 <details>
 <summary><strong>2026 · Token Theft and Replay in OAuth 2.0 and OpenID Connect: A Systematic Review of Attacks and Mitigations</strong></summary>
 
-**Preprint (independent research)**
+**Preprint (independent research)** · DOI: [10.5281/zenodo.25407317](https://doi.org/10.5281/zenodo.25407317)
 
 This paper investigates token theft and replay vulnerabilities in OAuth 2.0 and OpenID Connect, a critical concern because these protocols underpin authentication for billions of web and mobile applications. A rapid literature review using curated search queries across major academic indexes identified ten relevant works after verification and relevance filtering. The review identifies three principal attack vectors: credential leakage, token replay, and weak token binding. Mitigations are categorized into sender-constrained tokens, token rotation, and real-time revocation, noting that many deployments still rely on legacy bearer tokens. Open challenges include limited adoption of proof-of-possession mechanisms, insufficient enforcement of token lifetimes, and the lack of standardized measurement frameworks for replay resilience. While contemporary specifications introduce robust defenses, practical implementation gaps persist, underscoring the need for industry-wide adherence to token-binding and rotation best practices to safeguard user sessions.
 
@@ -180,7 +180,8 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   title = {Token Theft and Replay in OAuth 2.0 and OpenID Connect: A Systematic Review of Attacks and Mitigations},
   year = {2026},
   howpublished = {Preprint (independent research)},
-  url = {papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/paper.pdf}
+  doi = {10.5281/zenodo.25407317},
+  url = {https://doi.org/10.5281/zenodo.25407317}
 }
 ```
 

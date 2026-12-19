@@ -24,3 +24,6 @@ version: 1.0.0
 date-released: 2026-12-04
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and
 url: https://github.com/aarushg/research-papers/tree/main/papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25407317"
