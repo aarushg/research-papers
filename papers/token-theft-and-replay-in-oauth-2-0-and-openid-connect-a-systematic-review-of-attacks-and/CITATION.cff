@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Token Theft and Replay in OAuth 2.0 and OpenID Connect: A Systematic Review of Attacks and Mitigations"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper investigates token theft and replay vulnerabilities in OAuth 2.0 and OpenID Connect, a critical concern because these protocols underpin authentication for billions of web and mobile applications. A rapid literature review using curated search queries across major academic indexes identified ten relevant works after verification and relevance filtering. The review identifies three principal attack vectors: credential leakage, token replay, and weak token binding. Mitigations are categorized into sender-constrained tokens, token rotation, and real-time revocation, noting that many deployments still rely on legacy bearer tokens. Open challenges include limited adoption of proof-of-possession mechanisms, insufficient enforcement of token lifetimes, and the lack of standardized measurement frameworks for replay resilience. While contemporary specifications introduce robust defenses, practical implementation gaps persist, underscoring the need for industry-wide adherence to token-binding and rotation best practices to safeguard user sessions.
+keywords:
+  - token theft
+  - replay
+  - oauth 2.0
+  - openid connect
+  - attacks
+  - mitigations
+  - survey
+  - zero trust
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-04
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and
+url: https://github.com/aarushg/research-papers/tree/main/papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and

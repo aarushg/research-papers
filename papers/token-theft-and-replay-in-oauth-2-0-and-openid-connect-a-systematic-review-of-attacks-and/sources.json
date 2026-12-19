@@ -1,0 +1,141 @@
+[
+ {
+  "key": "senathipathi2022enhancing",
+  "title": "Enhancing API Security in Guidewire PolicyCenter Cloud: Zero Trust with OAuth 2.0, JWT, Keycloak & OpenID Connect",
+  "authors": [
+   "Shanmugasundaram Senathipathi"
+  ],
+  "year": 2022,
+  "venue": "ISCSITR-INTERNATIONAL JOURNAL OF COMPUTER APPLICATIONS",
+  "doi": "10.63397/iscsitr-ijca_03_01_001",
+  "arxiv": null,
+  "url": "https://doi.org/10.63397/iscsitr-ijca_03_01_001",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "petrovi2026oauth",
+  "title": "Analysis of OAuth 2.0 Vulnerabilities Arising from Weak Implementation Choices",
+  "authors": [
+   "Leo Petrovi\u0107"
+  ],
+  "year": 2026,
+  "venue": "International Journal of Innovative Solutions in Engineering",
+  "doi": "10.47960/3029-3200.2026.2.1.15",
+  "arxiv": null,
+  "url": "https://doi.org/10.47960/3029-3200.2026.2.1.15",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "flanagan2024token",
+  "title": "Token Lifetimes and Security in OAuth 2.0: Best Practices and Emerging Trends",
+  "authors": [
+   "Heather Flanagan"
+  ],
+  "year": 2024,
+  "venue": "IDPro Body of Knowledge",
+  "doi": "10.55621/idpro.108",
+  "arxiv": null,
+  "url": "https://doi.org/10.55621/idpro.108",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "chmelev2025evolution",
+  "title": "EVOLUTION OF USER SESSION SECURITY USING OAUTH 2.1 AND OPENID CONNECT: 2025 PRACTICES",
+  "authors": [
+   "Andrei Chmelev"
+  ],
+  "year": 2025,
+  "venue": "Universum Technical sciences",
+  "doi": "10.32743/unitech.2025.134.5.20012",
+  "arxiv": null,
+  "url": "https://doi.org/10.32743/unitech.2025.134.5.20012",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "li2019oauthguard",
+  "title": "OAuthGuard: Protecting User Security and Privacy with OAuth 2.0 and OpenID Connect",
+  "authors": [
+   "Wanpeng Li",
+   "Chris J Mitchell",
+   "Thomas Chen"
+  ],
+  "year": 2019,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "1901.08960",
+  "url": "https://arxiv.org/abs/1901.08960",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "sharma2023security",
+  "title": "Security Analysis of OAuth 2.0 Implementation",
+  "authors": [
+   "Swarag Sharma",
+   "Jevitha KP"
+  ],
+  "year": 2023,
+  "venue": "Innovations in Power and Advanced Computing Technologies (i-PACT)",
+  "doi": "10.1109/i-pact58649.2023.10434479",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/i-pact58649.2023.10434479",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "fontalvo2026operational",
+  "title": "Operational Realities of Sender-Constrained OAuth: Replay-State Scaling Thresholds and Silent Binding Failures in Distributed Resource-Server Deployments",
+  "authors": [
+   "Sergio Emiliano Mancinas Fontalvo"
+  ],
+  "year": 2026,
+  "venue": "Cologne Open Science (TH K\u00f6ln)",
+  "doi": "10.57684/cos-1495",
+  "arxiv": null,
+  "url": "https://doi.org/10.57684/cos-1495",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "opirskyy2026mitigation",
+  "title": "Analysis and mitigation of JWT and OAuth 2.0 vulnerabilities in REST APIs",
+  "authors": [
+   "I.R. Opirskyy",
+   "I.A. Kunakh"
+  ],
+  "year": 2026,
+  "venue": "Radiotekhnika",
+  "doi": "10.30837/rt.2026.2.225.05",
+  "arxiv": null,
+  "url": "https://doi.org/10.30837/rt.2026.2.225.05",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "zhang2026mafoauth",
+  "title": "MAFOAuth: A Multi-Party Automated Framework for Revealing Protocol Logic Vulnerabilities in OAuth 2.0 Implementations",
+  "authors": [
+   "Guanping Zhang",
+   "Fushan Wei",
+   "Liying Zhang",
+   "Mingliang Zhu",
+   "Mengcheng Ju",
+   "Chunxiang Gu"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.6502862",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6502862",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ahuja2026adoption",
+  "title": "ADOPTION OF SECURE SESSION MANAGEMENT IN MULTI-DEVICE APPLICATIONS FOR MITIGATING SESSION HIJACKING AND REPLAY ATTACKS THROUGH TOKEN ROTATION AND EXPIRY CONTROLS",
+  "authors": [
+   "Rohit Ahuja"
+  ],
+  "year": 2026,
+  "venue": "Journal of Integrative Science and Societal Impact",
+  "doi": "10.29121/jissi.v2.i1.2026.49",
+  "arxiv": null,
+  "url": "https://doi.org/10.29121/jissi.v2.i1.2026.49",
+  "verified_by": "crossref-doi"
+ }
+]
