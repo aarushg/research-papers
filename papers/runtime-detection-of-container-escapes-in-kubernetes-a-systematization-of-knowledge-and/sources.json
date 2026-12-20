@@ -1,0 +1,161 @@
+[
+ {
+  "key": "syairozi2025comparative",
+  "title": "Comparative Analysis of eBPF-Based Runtime Security Monitoring Tools in Monitoring and Threat Detection on Kubernetes",
+  "authors": [
+   "Aldien Asy Syairozi",
+   ". Arizal"
+  ],
+  "year": 2025,
+  "venue": "Proceedings of the 1st International Conference on Research and Innovations in Information and Engineering Technology",
+  "doi": "10.5220/0014272700004928",
+  "arxiv": null,
+  "url": "https://doi.org/10.5220/0014272700004928",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ramadass2025kubernetes",
+  "title": "Kubernetes runtime security framework: Integrated detection and automated remediation workflow",
+  "authors": [
+   "Rosh Perumpully Ramadass"
+  ],
+  "year": 2025,
+  "venue": "World Journal of Advanced Engineering Technology and Sciences",
+  "doi": "10.30574/wjaets.2025.15.3.1091",
+  "arxiv": null,
+  "url": "https://doi.org/10.30574/wjaets.2025.15.3.1091",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "souza2026enforcing",
+  "title": "Enforcing Access Control at Container Runtime: A Systematic Survey of Mechanisms, Architectures, and Policy Models",
+  "authors": [
+   "Allan Souza",
+   "Seungsoo Lee"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.6721326",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.6721326",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "molleti2024container",
+  "title": "Container runtime security detection and prevention techniques",
+  "authors": [
+   "Ramasankar Molleti"
+  ],
+  "year": 2024,
+  "venue": "World Journal of Advanced Research and Reviews",
+  "doi": "10.30574/wjarr.2024.24.3.4003",
+  "arxiv": null,
+  "url": "https://doi.org/10.30574/wjarr.2024.24.3.4003",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "yuhefizar2024ebpf",
+  "title": "An eBPF-Enabled Security Framework for Continuous Kubernetes Workload Monitoring and Real-Time Runtime Threat Detection",
+  "authors": [
+   "Yuhefizar"
+  ],
+  "year": 2024,
+  "venue": "International Journal of Humanities and Information Technology",
+  "doi": null,
+  "arxiv": null,
+  "url": "https://ijhit.info/index.php/ijhit/article/view/507",
+  "verified_by": "url-200+title"
+ },
+ {
+  "key": "ryu2025hybrid",
+  "title": "Hybrid Runtime Detection of Malicious Containers Using eBPF",
+  "authors": [
+   "Jeongeun Ryu",
+   "Riyeong Kim",
+   "Soomin Lee",
+   "Sumin Kim",
+   "Hyunwoo Choi",
+   "Seongmin Kim"
+  ],
+  "year": 2025,
+  "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
+  "doi": "10.32604/cmc.2025.074871",
+  "arxiv": null,
+  "url": "https://doi.org/10.32604/cmc.2025.074871",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "fan2026bulkhead",
+  "title": "Bulkhead: Automated Semantic Detection and Remediation of Container Escape Vulnerabilities",
+  "authors": [
+   "Qiyuan Fan",
+   "Zhi Li",
+   "Junjie Li",
+   "Xiaofeng Wang",
+   "Bin Yuan",
+   "Deqing Zou"
+  ],
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2607.12723",
+  "arxiv": "2607.12723",
+  "url": "https://doi.org/10.48550/arxiv.2607.12723",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "zehra2025desfam",
+  "title": "DeSFAM: An Adaptive eBPF and AI-Driven Framework for Securing Cloud Containers in Real Time",
+  "authors": [
+   "Sehar Zehra",
+   "Hassan Jamil Syed",
+   "Fahad Samad",
+   "Ummay Faseeha"
+  ],
+  "year": 2025,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2025.3592192",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/access.2025.3592192",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "abbas2022paced",
+  "title": "PACED: Provenance-based Automated Container Escape Detection",
+  "authors": [
+   "Mashal Abbas",
+   "Shahpar Khan",
+   "Abdul Monum",
+   "Fareed Zaffar",
+   "Rashid Tahir",
+   "David Eyers",
+   "Hassaan Irshad",
+   "Ashish Gehani",
+   "Vinod Yegneswaran",
+   "Thomas Pasquier"
+  ],
+  "year": 2022,
+  "venue": "IEEE International Conference on Cloud Engineering",
+  "doi": "10.1109/ic2e55432.2022.00035",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/ic2e55432.2022.00035",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "chen2024container",
+  "title": "A Container Escape Detection Method Based on a Dependency Graph",
+  "authors": [
+   "Kai Chen",
+   "Yufei Zhao",
+   "Jing Guo",
+   "Zhimin Gu",
+   "Longxi Han",
+   "Keyi Tang"
+  ],
+  "year": 2024,
+  "venue": "Electronics",
+  "doi": "10.3390/electronics13234773",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/electronics13234773",
+  "verified_by": "crossref-doi"
+ }
+]

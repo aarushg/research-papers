@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Runtime Detection of Container Escapes in Kubernetes: A Systematization of Knowledge and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper examines the current state of runtime detection for container escape incidents in Kubernetes clusters, a key concern as container orchestration spreads across cloud-native deployments. The literature was grouped into three main categories: (1) eBPF-based monitoring that offers real-time syscall visibility and anomaly detection; (2) policy-driven enforcement frameworks that combine runtime detection with automated remediation; and (3) semantic and provenance-based methods that rebuild execution contexts to spot escape attempts. Across these categories, several challenges remain: low-overhead, high-coverage detection; seamless integration with existing CI/CD pipelines; and robust handling of complex multi-tenant workloads. While progress has been made in tools and methods, a unified, scalable, and context-aware detection ecosystem is still lacking for secure Kubernetes operations.
+keywords:
+  - runtime detection
+  - container escape
+  - kubernetes
+  - eBPF
+  - Falco
+  - automated remediation
+  - access control
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-04
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/runtime-detection-of-container-escapes-in-kubernetes-a-systematization-of-knowledge-and
+url: https://github.com/aarushg/research-papers/tree/main/papers/runtime-detection-of-container-escapes-in-kubernetes-a-systematization-of-knowledge-and

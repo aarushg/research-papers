@@ -22,6 +22,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | 2026 | Secrets Management in CI/CD Pipelines: A Systematic Review of Practices and Credential Leakage Challenges | Preprint (independent research) | [PDF](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/paper.pdf) | [10.5281/zenodo.25436675](https://doi.org/10.5281/zenodo.25436675) | [code](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/) |
 | 2026 | Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf) | [10.5281/zenodo.24977051](https://doi.org/10.5281/zenodo.24977051) | [code](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/) |
 | 2026 | Token Theft and Replay in OAuth 2.0 and OpenID Connect: A Systematic Review of Attacks and Mitigations | Preprint (independent research) | [PDF](papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/paper.pdf) | [10.5281/zenodo.25407317](https://doi.org/10.5281/zenodo.25407317) | [code](papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/) |
+| 2026 | Runtime Detection of Container Escapes in Kubernetes: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/runtime-detection-of-container-escapes-in-kubernetes-a-systematization-of-knowledge-and/paper.pdf) | — | [code](papers/runtime-detection-of-container-escapes-in-kubernetes-a-systematization-of-knowledge-and/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
 | 2026 | Post-Quantum Migration in Enterprise PKI: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/paper.pdf) | [10.5281/zenodo.24941445](https://doi.org/10.5281/zenodo.24941445) | [code](papers/post-quantum-migration-in-enterprise-pki-a-systematization-of-knowledge-and-open/) |
 | 2026 | Local vs Cloud Deployment of Large Language Models: A Review of Privacy Controls | Preprint (independent research) | [PDF](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/paper.pdf) | [10.5281/zenodo.25061429](https://doi.org/10.5281/zenodo.25061429) | [code](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/) |
@@ -220,6 +221,42 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.25407317},
   url = {https://doi.org/10.5281/zenodo.25407317}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Runtime Detection of Container Escapes in Kubernetes: A Systematization of Knowledge and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This paper examines the current state of runtime detection for container escape incidents in Kubernetes clusters, a key concern as container orchestration spreads across cloud-native deployments. The literature was grouped into three main categories: (1) eBPF-based monitoring that offers real-time syscall visibility and anomaly detection; (2) policy-driven enforcement frameworks that combine runtime detection with automated remediation; and (3) semantic and provenance-based methods that rebuild execution contexts to spot escape attempts. Across these categories, several challenges remain: low-overhead, high-coverage detection; seamless integration with existing CI/CD pipelines; and robust handling of complex multi-tenant workloads. While progress has been made in tools and methods, a unified, scalable, and context-aware detection ecosystem is still lacking for secure Kubernetes operations.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This paper has systematically examined the current landscape of runtime detection techniques for container escape incidents within Kubernetes orchestration environments, synthesizing findings from ten peer-reviewed studies that were identified through a comprehensive literature search.
+
+**What was done, and what was found.** This paper examines the current state of runtime detection for container escape incidents in Kubernetes clusters, a key concern as container orchestration spreads across cloud-native deployments. The literature was grouped into three main categories: (1) eBPF-based monitoring that offers real-time syscall visibility and anomaly detection; (2) policy-driven enforcement frameworks that combine runtime detection with automated remediation; and (3) semantic and provenance-based methods that rebuild execution contexts to spot escape attempts. Across these categories, several challenges remain: low-overhead, high-coverage detection; seamless integration with existing CI/CD pipelines; and robust handling of complex multi-tenant workloads. While progress has been made in tools and methods, a unified, scalable, and context-aware detection ecosystem is still lacking for secure Kubernetes operations. The review was conducted as a rapid, non-exhaustive survey rather than a systematic review following PRISMA guidelines.
+
+**Why it matters.** The reviewed evidence demonstrates that eBPF-based monitoring frameworks such as Falco, Tetragon, and Tracee provide real-time visibility into system call activity and can detect container escape attempts with high granularity, as shown by comparative analyses of key performance indicators and detection efficacy . However, the studies also reveal that the effectiveness of these tools varies depending on the attack vector and the underlying policy model, and that no single framework offers comprehensive coverage of all escape scenarios.
+
+**Limitations and open questions.** The present literature review is constrained by the non-systematic nature of the search process, which relied exclusively on freely available application programming interfaces and the abstract sections of identified works; consequently, potentially relevant studies indexed in subscription-only repositories or those whose full texts were not publicly accessible were omitted. In addition, the reliance on abstract-level information introduces a risk of incomplete or superficial interpretation of the authors' contributions, as nuanced methodological details and contextual caveats are often relegated to the main body of the articles.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{runtimedetectionofcontainerescapesinkubernetesasystematizationofknowledgeand,
+  author = {Gupta, Aarush},
+  title = {Runtime Detection of Container Escapes in Kubernetes: A Systematization of Knowledge and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/runtime-detection-of-container-escapes-in-kubernetes-a-systematization-of-knowledge-and/paper.pdf}
 }
 ```
 
@@ -697,4 +734,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 20 Dec 2026 08:23 AM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 21 Dec 2026 05:11 AM (Asia/Kolkata).
