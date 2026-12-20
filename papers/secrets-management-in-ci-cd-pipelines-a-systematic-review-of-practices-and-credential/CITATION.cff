@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Secrets Management in CI/CD Pipelines: A Systematic Review of Practices and Credential Leakage Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper investigates the current state of secrets management practices and credential leakage in continuous integration and continuous deployment pipelines, a critical concern as automated build and release processes become ubiquitous in modern software engineering. A rapid literature review was conducted using targeted search queries across major scholarly databases, yielding ten relevant works that were subsequently verified and filtered for relevance. The review identifies three principal categories of vulnerability: static credential exposure in source code, misconfigurations in pipeline tooling, and inadequate lifecycle management of secrets. Across the literature, persistent challenges emerge, including the difficulty of enforcing least-privilege access in dynamic environments, the lack of standardized tooling for automated secret rotation, and the limited visibility into credential usage across distributed pipeline stages. The paper concludes that while several best-practice frameworks exist, a cohesive, end-to-end strategy that integrates automated detection, dynamic credential provisioning, and continuous compliance monitoring remains an open research frontier.
+keywords:
+  - ci/cd pipelines
+  - secrets management
+  - credential leakage
+  - devsecops
+  - github actions
+  - cloud-native
+  - zero-touch
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-05
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential
+url: https://github.com/aarushg/research-papers/tree/main/papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential

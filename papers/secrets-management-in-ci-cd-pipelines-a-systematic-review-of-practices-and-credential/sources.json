@@ -1,0 +1,153 @@
+[
+ {
+  "key": "amirova2026securing",
+  "title": "Securing CI/CD Pipelines: A DevSecOps Framework for Preventing Credential Leaks and Misconfigurations",
+  "authors": [
+   "Akzhibek Amirova"
+  ],
+  "year": 2026,
+  "venue": "International Journal of Wireless and Microwave Technologies",
+  "doi": "10.5815/ijwmt.2026.04.16",
+  "arxiv": null,
+  "url": "https://doi.org/10.5815/ijwmt.2026.04.16",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "boschanski2026evaluating",
+  "title": "Evaluating CI/CD Security Best Practices in the GitHub Actions Documentation",
+  "authors": [
+   "Lukas Boschanski",
+   "Marco Paulo Amorim Vieira"
+  ],
+  "year": 2026,
+  "venue": "DROPS (Schloss Dagstuhl \u2013 Leibniz Center for Informatics)",
+  "doi": "10.4230/lipics.esem.2026.15",
+  "arxiv": null,
+  "url": "https://doi.org/10.4230/lipics.esem.2026.15",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "b2026design",
+  "title": "Design and Implementation of a Secure Cloud-Native CI/CD Pipeline Using DevSecOps Practices on AWS",
+  "authors": [
+   "Muralidharan B.",
+   "Mallesh T."
+  ],
+  "year": 2026,
+  "venue": "IRO Computing Series",
+  "doi": "10.36548/irocs.2026.1.004",
+  "arxiv": null,
+  "url": "https://doi.org/10.36548/irocs.2026.1.004",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "lakade2025zero",
+  "title": "Zero-Touch Secrets Management: Securing Ci/Cd Pipelines Through Ephemeral Credentials",
+  "authors": [
+   "Sameer Lakade"
+  ],
+  "year": 2025,
+  "venue": "Journal of International Crisis and Risk Communication Research",
+  "doi": "10.63278/jicrcr.vi.3601",
+  "arxiv": null,
+  "url": "https://doi.org/10.63278/jicrcr.vi.3601",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "martseniuk2025automated",
+  "title": "AUTOMATED MANAGEMENT OF SECRET DATA LEAKAGE RISKS IN SOURCE CODE",
+  "authors": [
+   "Yevhenii Martseniuk",
+   "\u0412\u043b\u0430\u0434\u0438\u0441\u043b\u0430\u0432 \u0412\u043e\u043b\u043e\u0434\u0438\u043c\u0438\u0440\u043e\u0432\u0438\u0447 \u0427\u043e\u0440\u043d\u0456\u0439",
+   "\u0406\u0433\u043e\u0440\u043e\u0432\u0438\u0447 \u0410\u043d\u0434\u0440\u0456\u0439 \u041f\u0430\u0440\u0442\u0438\u043a\u0430",
+   "\u041e\u043b\u0435\u0433 \u0406\u0433\u043e\u0440\u043e\u0432\u0438\u0447 \u0413\u0430\u0440\u0430\u0441\u0438\u043c\u0447\u0443\u043a"
+  ],
+  "year": 2025,
+  "venue": "Telecommunication and information technologies",
+  "doi": "10.31673/2412-4338.2025.038705",
+  "arxiv": null,
+  "url": "https://doi.org/10.31673/2412-4338.2025.038705",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "usa2024securing",
+  "title": "Securing DevOps CI/CD pipelines with Agent-Based and Agentless Solutions",
+  "authors": [
+   "PAM Program Lead Texas, USA",
+   "Anil Kumar Malipeddi",
+   "Sreekanth Pasunuru",
+   "Cyber Security Engineer Sr. Consultant"
+  ],
+  "year": 2024,
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "doi": "10.55041/isjem01319",
+  "arxiv": null,
+  "url": "https://doi.org/10.55041/isjem01319",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "jinna2022supply",
+  "title": "Supply-Chain-Aware CI/CD for Regulated Enterprises: Integrating Artifact Signing, Secret Injection and Promotion Gates in Kubernetes-Native Pipelines",
+  "authors": [
+   "Kartheek Reddy Jinna",
+   "Senthil Kumar Subramani"
+  ],
+  "year": 2022,
+  "venue": "International Journal of Computer Technology and Electronics Communication",
+  "doi": "10.15680/ijctece.2022.0506028",
+  "arxiv": null,
+  "url": "https://doi.org/10.15680/ijctece.2022.0506028",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "kenney2026secrets",
+  "title": "API Secrets Should Never Become Tokens in the LLM's Vocabulary: A Threat Analysis of API Credential Handling in LLM Agent Systems and an Empirical Evaluation of a Vault-Mediated Execution Boundary",
+  "authors": [
+   "Patrick Kenney",
+   "Hadi Ahmadi",
+   "Denis Lusson",
+   "Donald Nguyen",
+   "Gurbinder Gill"
+  ],
+  "year": 2026,
+  "venue": "arXiv.org",
+  "doi": "10.48550/arxiv.2609.33371",
+  "arxiv": "2609.33371",
+  "url": "https://doi.org/10.48550/arxiv.2609.33371",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "patel2025enhancing",
+  "title": "Enhancing CI/CD security with provenance metadata and supply chain best practices",
+  "authors": [
+   "Devashish Ghanshyambhai Patel"
+  ],
+  "year": 2025,
+  "venue": "World Journal of Advanced Engineering Technology and Sciences",
+  "doi": "10.30574/wjaets.2025.16.1.1181",
+  "arxiv": null,
+  "url": "https://doi.org/10.30574/wjaets.2025.16.1.1181",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "pan2024ambush",
+  "title": "Ambush from All Sides: Understanding Security Threats in Open-Source Software CI/CD Pipelines",
+  "authors": [
+   "Ziyue Pan",
+   "Wenbo Shen",
+   "Xingkai Wang",
+   "Yutian Yang",
+   "Rui Chang",
+   "Yao Liu",
+   "Chengwei Liu",
+   "Yang Liu",
+   "Kui Ren"
+  ],
+  "year": 2024,
+  "venue": "arXiv preprint",
+  "doi": "10.1109/tdsc.2023.3253572",
+  "arxiv": "2401.17606",
+  "url": "https://doi.org/10.1109/tdsc.2023.3253572",
+  "verified_by": "crossref-doi"
+ }
+]

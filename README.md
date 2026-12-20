@@ -19,6 +19,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | ---: | --- | --- | --- | --- | --- |
 | 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
+| 2026 | Secrets Management in CI/CD Pipelines: A Systematic Review of Practices and Credential Leakage Challenges | Preprint (independent research) | [PDF](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/paper.pdf) | — | [code](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/) |
 | 2026 | Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf) | [10.5281/zenodo.24977051](https://doi.org/10.5281/zenodo.24977051) | [code](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/) |
 | 2026 | Token Theft and Replay in OAuth 2.0 and OpenID Connect: A Systematic Review of Attacks and Mitigations | Preprint (independent research) | [PDF](papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/paper.pdf) | [10.5281/zenodo.25407317](https://doi.org/10.5281/zenodo.25407317) | [code](papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/) |
 | 2026 | Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.24836237](https://doi.org/10.5281/zenodo.24836237) | [code](papers/red-teaming-and-evaluation-benchmarks-for-llm-agent-safety-a-systematic-review-and-open/) |
@@ -108,6 +109,42 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.24846968},
   url = {https://doi.org/10.5281/zenodo.24846968}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Secrets Management in CI/CD Pipelines: A Systematic Review of Practices and Credential Leakage Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This paper investigates the current state of secrets management practices and credential leakage in continuous integration and continuous deployment pipelines, a critical concern as automated build and release processes become ubiquitous in modern software engineering. A rapid literature review was conducted using targeted search queries across major scholarly databases, yielding ten relevant works that were subsequently verified and filtered for relevance. The review identifies three principal categories of vulnerability: static credential exposure in source code, misconfigurations in pipeline tooling, and inadequate lifecycle management of secrets. Across the literature, persistent challenges emerge, including the difficulty of enforcing least-privilege access in dynamic environments, the lack of standardized tooling for automated secret rotation, and the limited visibility into credential usage across distributed pipeline stages. The paper concludes that while several best-practice frameworks exist, a cohesive, end-to-end strategy that integrates automated detection, dynamic credential provisioning, and continuous compliance monitoring remains an open research frontier.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This paper has synthesized the current state of research on secrets management within continuous integration and continuous deployment pipelines, drawing exclusively on peer-reviewed and preprint literature.
+
+**What was done, and what was found.** This paper investigates the current state of secrets management practices and credential leakage in continuous integration and continuous deployment pipelines, a critical concern as automated build and release processes become ubiquitous in modern software engineering. A rapid literature review was conducted using targeted search queries across major scholarly databases, yielding ten relevant works that were subsequently verified and filtered for relevance. The review identifies three principal categories of vulnerability: static credential exposure in source code, misconfigurations in pipeline tooling, and inadequate lifecycle management of secrets. Across the literature, persistent challenges emerge, including the difficulty of enforcing least-privilege access in dynamic environments, the lack of standardized tooling for automated secret rotation, and the limited visibility into credential usage across distributed pipeline stages. The paper concludes that while several best-practice frameworks exist, a cohesive, end-to-end strategy that integrates automated detection, dynamic credential provisioning, and continuous compliance monitoring remains an open research frontier.
+
+**Why it matters.** The systematic review demonstrates that credential leakage in continuous integration and continuous deployment pipelines remains a pervasive threat, yet the evidence base for mitigating practices is uneven. The analysis of GitHub Actions documentation shows that official security best practices are incomplete and that many pipelines still rely on static, long-lived secrets, which are frequently exposed through source-code commits or build logs . Conversely, zero-touch secrets management architectures that employ short-lived, identity-bound credentials have been shown to eliminate persistent secrets from build environments, thereby reducing the attack surface for automated pipelines.
+
+**Limitations and open questions.** Limitations of This Review This review is limited by the methodological choices made during the literature search and selection. First, the search was confined to freely accessible APIs (arXiv, Crossref, OpenAlex, Semantic Scholar), thereby excluding proprietary databases and subscription-based repositories that may host relevant studies, which introduces a potential publication bias toward openly available work. Second, the review relied exclusively on abstract-level information for initial screening; consequently, nuanced methodological details or contextual factors that appear only in full texts could have been overlooked, potentially affecting the completeness of the evidence synthesis.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{secretsmanagementincicdpipelinesasystematicreviewofpracticesandcredential,
+  author = {Gupta, Aarush},
+  title = {Secrets Management in CI/CD Pipelines: A Systematic Review of Practices and Credential Leakage Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/paper.pdf}
 }
 ```
 
@@ -659,4 +696,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 19 Dec 2026 11:49 AM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 20 Dec 2026 08:23 AM (Asia/Kolkata).
