@@ -24,3 +24,6 @@ version: 1.0.0
 date-released: 2026-12-05
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential
 url: https://github.com/aarushg/research-papers/tree/main/papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25436675"
