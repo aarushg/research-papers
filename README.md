@@ -17,6 +17,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
+| 2026 | Adversarial Attacks on Deep Learning Malware Classifiers: A Systematic Review and Future Directions | Preprint (independent research) | [PDF](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/paper.pdf) | — | [code](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/) |
 | 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Secrets Management in CI/CD Pipelines: A Systematic Review of Practices and Credential Leakage Challenges | Preprint (independent research) | [PDF](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/paper.pdf) | [10.5281/zenodo.25436675](https://doi.org/10.5281/zenodo.25436675) | [code](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/) |
@@ -40,6 +41,42 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 
 ### Abstracts and BibTeX
+<details>
+<summary><strong>2026 · Adversarial Attacks on Deep Learning Malware Classifiers: A Systematic Review and Future Directions</strong></summary>
+
+**Preprint (independent research)**
+
+Adversarial examples against deep learning malware classifiers represent a critical vulnerability that threatens the reliability of modern cybersecurity defenses, yet a coherent synthesis of the existing research remains elusive. This paper presents a rapid review of twenty peer-reviewed works identified through targeted queries across major scholarly indexes, ensuring relevance and quality without the overhead of a full systematic review. The literature is organized into three principal categories: (1) attack methodologies, encompassing gradient-based, reinforcement-learning, and black-box query-efficient strategies; (2) defensive mechanisms, including ensemble learning, randomized smoothing, and certified robustness techniques; and (3) evaluation frameworks that assess robustness under realistic constraints such as file integrity preservation and adversarial realism. Across these categories, key challenges include the lack of standardized threat models, limited cross-domain transferability of attacks, and the scalability of certified defenses to complex malware representations. In summary, defensive research has advanced, but a unified, rigorously evaluated benchmark is essential to guide future progress in securing deep learning-based malware detection.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This paper has systematically surveyed the current state of adversarial attacks and defenses targeting deep learning–based malware classifiers, synthesizing findings from twenty rigorously vetted studies.
+
+**What was done, and what was found.** Adversarial examples against deep learning malware classifiers represent a critical vulnerability that threatens the reliability of modern cybersecurity defenses, yet a coherent synthesis of the existing research remains elusive. This paper presents a rapid review of twenty peer-reviewed works identified through targeted queries across major scholarly indexes, ensuring relevance and quality without the overhead of a full systematic review. The literature is organized into three principal categories: (1) attack methodologies, encompassing gradient-based, reinforcement-learning, and black-box query-efficient strategies; (2) defensive mechanisms, including ensemble learning, randomized smoothing, and certified robustness techniques; and (3) evaluation frameworks that assess robustness under realistic constraints such as file integrity preservation and adversarial realism. Across these categories, key challenges include the lack of standardized threat models, limited cross-domain transferability of attacks, and the scalability of certified defenses to complex malware representations.
+
+**Why it matters.** The systematic review shows that deep learning–based malware classifiers trained on raw bytes, opcode sequences, or API-call traces are consistently vulnerable to carefully crafted adversarial perturbations, even when those perturbations are constrained to keep malware functional. For practitioners, this evidence highlights the need to include adversarial robustness assessments in the development lifecycle of detection systems; achieving high clean-data accuracy alone does not guarantee operational security.
+
+**Limitations and open questions.** Limitations of This Review This review is constrained by the methodological choices adopted during the literature search and synthesis. The search was confined to freely accessible APIs (arXiv, Crossref, OpenAlex, Semantic Scholar) and relied exclusively on abstract-level metadata, thereby excluding studies that are only available through subscription databases or that have not yet been indexed by these services; this limitation may introduce a publication bias toward works that are openly available and could omit relevant contributions from proprietary venues.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{adversarialattacksondeeplearningmalwareclassifiersasystematicreviewandfuture,
+  author = {Gupta, Aarush},
+  title = {Adversarial Attacks on Deep Learning Malware Classifiers: A Systematic Review and Future Directions},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/paper.pdf}
+}
+```
+
+</details>
 <details>
 <summary><strong>2026 · Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges</strong></summary>
 
@@ -735,4 +772,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 21 Dec 2026 05:11 AM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 22 Dec 2026 12:01 AM (Asia/Kolkata).
