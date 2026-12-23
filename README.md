@@ -29,6 +29,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | 2026 | Local vs Cloud Deployment of Large Language Models: A Review of Privacy Controls | Preprint (independent research) | [PDF](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/paper.pdf) | [10.5281/zenodo.25061429](https://doi.org/10.5281/zenodo.25061429) | [code](papers/local-vs-cloud-deployment-of-large-language-models-a-review-of-privacy-controls/) |
 | 2026 | LLM Assistants for Security Operations: A Review of Alert Triage, Log Analysis, and Incident Response Challenges | Preprint (independent research) | [PDF](papers/llm-assistants-for-security-operations-a-review-of-alert-triage-log-analysis-and-incident/paper.pdf) | [10.5281/zenodo.25379361](https://doi.org/10.5281/zenodo.25379361) | [code](papers/llm-assistants-for-security-operations-a-review-of-alert-triage-log-analysis-and-incident/) |
 | 2026 | Governance and Accountability of Autonomous AI Agents Across Jurisdictions: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/governance-and-accountability-of-autonomous-ai-agents-across-jurisdictions-a-systematic/paper.pdf) | [10.5281/zenodo.25314731](https://doi.org/10.5281/zenodo.25314731) | [code](papers/governance-and-accountability-of-autonomous-ai-agents-across-jurisdictions-a-systematic/) |
+| 2026 | A Survey of Software Supply-Chain Security for Machine Learning Models and Datasets | Preprint (independent research) | [PDF](papers/a-survey-of-software-supply-chain-security-for-machine-learning-models-and-datasets/paper.pdf) | — | [code](papers/a-survey-of-software-supply-chain-security-for-machine-learning-models-and-datasets/) |
 | 2026 | Zero Trust Architecture Adoption: Frameworks, Maturity Models, and Evaluation Methods Review | Preprint (independent research) | [PDF](papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/paper.pdf) | [10.5281/zenodo.24993395](https://doi.org/10.5281/zenodo.24993395) | [code](papers/zero-trust-architecture-adoption-frameworks-maturity-models-and-evaluation-methods-review/) |
 | 2026 | When Hybrid Is Not Negotiated: Downgrade and Crypto-Agility Failure Modes of ML-KEM Hybrid Key Exchange in TLS 1.3 | Preprint (independent research) | [PDF](https://github.com/aarushg/hybrid-tls-downgrade-ml-kem/blob/main/paper.pdf) | [10.5281/zenodo.24763444](https://doi.org/10.5281/zenodo.24763444) | [repo](https://github.com/aarushg/hybrid-tls-downgrade-ml-kem) |
 | 2026 | Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/paper.pdf) | [10.5281/zenodo.24885780](https://doi.org/10.5281/zenodo.24885780) | [code](papers/security-of-model-context-protocols-and-llm-agent-tool-ecosystems-a-systematic-review-and/) |
@@ -485,6 +486,24 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
 
 </details>
 <details>
+<summary><strong>2026 · A Survey of Software Supply-Chain Security for Machine Learning Models and Datasets</strong></summary>
+
+**Preprint (independent research)**
+
+This paper surveys the emerging domain of software supply-chain security for machine-learning models and datasets, a critical concern as ML components increasingly permeate software systems across domains such as natural language processing, computer vision, and healthcare. A rapid literature review was conducted using search queries focused on model provenance, dataset integrity, and regulatory compliance, retrieving 20 relevant works from arXiv, Crossref, OpenAlex, and Semantic Scholar after verification and relevance filtering. The survey identifies three principal categories of risk: (1) model supply-chain vulnerabilities arising from outsourced training and pre-trained model reuse, (2) dataset provenance and integrity challenges that enable data poisoning and privacy violations, and (3) regulatory and compliance gaps that hinder traceability and accountability. Key open challenges include the lack of standardized documentation for model lineage, limited tooling for automated provenance auditing, and the need for harmonized compliance frameworks that address both technical and legal dimensions. The takeaway is that robust supply-chain security for ML demands coordinated efforts across tooling, standards, and policy to safeguard the integrity and trustworthiness of AI-enabled systems.
+
+```bibtex
+@misc{asurveyofsoftwaresupplychainsecurityformachinelearningmodelsanddatasets,
+  author = {Gupta, Aarush},
+  title = {A Survey of Software Supply-Chain Security for Machine Learning Models and Datasets},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/a-survey-of-software-supply-chain-security-for-machine-learning-models-and-datasets/paper.pdf}
+}
+```
+
+</details>
+<details>
 <summary><strong>2026 · Zero Trust Architecture Adoption: Frameworks, Maturity Models, and Evaluation Methods Review</strong></summary>
 
 **Preprint (independent research)** · DOI: [10.5281/zenodo.24993395](https://doi.org/10.5281/zenodo.24993395)
@@ -772,4 +791,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 22 Dec 2026 12:01 AM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 23 Dec 2026 11:47 AM (Asia/Kolkata).

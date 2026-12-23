@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A Survey of Software Supply-Chain Security for Machine Learning Models and Datasets"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper surveys the emerging domain of software supply-chain security for machine-learning models and datasets, a critical concern as ML components increasingly permeate software systems across domains such as natural language processing, computer vision, and healthcare. A rapid literature review was conducted using search queries focused on model provenance, dataset integrity, and regulatory compliance, retrieving 20 relevant works from arXiv, Crossref, OpenAlex, and Semantic Scholar after verification and relevance filtering. The survey identifies three principal categories of risk: (1) model supply-chain vulnerabilities arising from outsourced training and pre-trained model reuse, (2) dataset provenance and integrity challenges that enable data poisoning and privacy violations, and (3) regulatory and compliance gaps that hinder traceability and accountability. Key open challenges include the lack of standardized documentation for model lineage, limited tooling for automated provenance auditing, and the need for harmonized compliance frameworks that address both technical and legal dimensions. The takeaway is that robust supply-chain security for ML demands coordinated efforts across tooling, standards, and policy to safeguard the integrity and trustworthiness of AI-enabled systems.
+keywords:
+  - software supply-chain security
+  - machine learning models
+  - datasets
+  - supply chain
+  - vulnerability
+  - containerized
+  - cloud
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-04
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/a-survey-of-software-supply-chain-security-for-machine-learning-models-and-datasets
+url: https://github.com/aarushg/research-papers/tree/main/papers/a-survey-of-software-supply-chain-security-for-machine-learning-models-and-datasets

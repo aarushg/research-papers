@@ -1,0 +1,315 @@
+[
+ {
+  "key": "stalnaker2026empirical",
+  "title": "An Empirical Analysis of Machine Learning Model and Dataset Documentation, Supply Chain, and Licensing Challenges on Hugging Face",
+  "authors": [
+   "Trevor Stalnaker",
+   "Nathan Wintersgill",
+   "Oscar Chaparro",
+   "Laura A. Heymann",
+   "Massimiliano Di Penta",
+   "Daniel M. German",
+   "Denys Poshyvanyk"
+  ],
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "doi": "10.1145/3776739",
+  "arxiv": "2502.04484",
+  "url": "https://doi.org/10.1145/3776739",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "gu2017badnets",
+  "title": "BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain",
+  "authors": [
+   "Tianyu Gu",
+   "Brendan Dolan-Gavitt",
+   "Siddharth Garg"
+  ],
+  "year": 2017,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.1708.06733",
+  "arxiv": "1708.06733",
+  "url": "https://doi.org/10.48550/arxiv.1708.06733",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "oyekunle2026optimized",
+  "title": "An Optimized Machine Learning Model for Detection and Classification of Supply Chain Attacks in Containerized Cloud Systems",
+  "authors": [
+   "Ganiyu Waheed Oyekunle",
+   "Ojo Olufemi Samuel",
+   "Oyediran Mayowa Oyedepo",
+   "Ayeni Joshua Ayobami",
+   "Amoo Jelili Olalekan"
+  ],
+  "year": 2026,
+  "venue": "International journal of research and scientific innovation",
+  "doi": "10.51244/ijrsi.2026.1313cs008",
+  "arxiv": null,
+  "url": "https://doi.org/10.51244/ijrsi.2026.1313cs008",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "dudnyk2026software",
+  "title": "SOFTWARE SUPPLY CHAIN SECURITY: CONCEPTS, MODELS AND CHALLENGES OF TODAY",
+  "authors": [
+   "Oleksandr DUDNYK",
+   "Oleksandr ROMANYUK"
+  ],
+  "year": 2026,
+  "venue": "Scientific papers of Donetsk National Technical University. Series: Informatics, Cybernetics and Computer Science",
+  "doi": "10.31474/1996-1588-2026-1-42-102-108",
+  "arxiv": null,
+  "url": "https://doi.org/10.31474/1996-1588-2026-1-42-102-108",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "riad2024enhancing",
+  "title": "Enhancing Supply Chain Resilience Through Artificial Intelligence: Developing a Comprehensive Conceptual Framework for AI Implementation and Supply Chain Optimization",
+  "authors": [
+   "Meriem Riad",
+   "Mohamed Naimi",
+   "Chafik Okar"
+  ],
+  "year": 2024,
+  "venue": "Logistics",
+  "doi": "10.3390/logistics8040111",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/logistics8040111",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "lin2022innovative",
+  "title": "An innovative machine learning model for supply chain management",
+  "authors": [
+   "Haifeng Lin",
+   "Ji Lin",
+   "Fang Wang"
+  ],
+  "year": 2022,
+  "venue": "Journal of Innovation & Knowledge",
+  "doi": "10.1016/j.jik.2022.100276",
+  "arxiv": null,
+  "url": "https://doi.org/10.1016/j.jik.2022.100276",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "anon2025explainable",
+  "title": "Explainable AI and Federated Learning in Healthcare Supply Chain Intelligence: Addressing Ethical Constraints, Bias Mitigation, and Regulatory Compliance for Global Pharmaceutical Distribution",
+  "authors": [],
+  "year": 2025,
+  "venue": "International Journal of Computer Applications Technology and Research",
+  "doi": "10.7753/ijcatr1404.1002",
+  "arxiv": null,
+  "url": "https://doi.org/10.7753/ijcatr1404.1002",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "akter2022software",
+  "title": "Software Supply Chain Vulnerabilities Detection in Source Code: Performance Comparison between Traditional and Quantum Machine Learning Algorithms",
+  "authors": [
+   "Mst Shapna Akter",
+   "Md Jobair Hossain Faruk",
+   "Nafisa Anjum",
+   "Mohammad Masum",
+   "Hossain Shahriar",
+   "Nazmus Sakib",
+   "Akond Rahman",
+   "Fan Wu",
+   "Alfredo Cuzzocrea"
+  ],
+  "year": 2022,
+  "venue": "IEEE International Conference on Big Data (BigData)",
+  "doi": "10.1109/bigdata55660.2022.10020813",
+  "arxiv": "2306.08060",
+  "url": "https://doi.org/10.1109/bigdata55660.2022.10020813",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "meiklejohn2025machine",
+  "title": "Machine Learning Models Have a Supply Chain Problem",
+  "authors": [
+   "Sarah Meiklejohn",
+   "Hayden Blauzvern",
+   "Mihai Maruseac",
+   "Spencer Schrock",
+   "Simon, Laurent",
+   "Ilia Shumailov"
+  ],
+  "year": 2025,
+  "venue": "International Conference on Machine Learning",
+  "doi": "10.48550/arxiv.2505.22778",
+  "arxiv": "2505.22778",
+  "url": "https://doi.org/10.48550/arxiv.2505.22778",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "taylor2025machine",
+  "title": "Machine Learning in Healthcare: Security, Supply Chains, and Patient Engagement",
+  "authors": [
+   "Thomas M Taylor",
+   "Kathryn P Lopez",
+   "Jerry F James"
+  ],
+  "year": 2025,
+  "venue": "International Journal of Multidisciplinary Research and Growth Evaluation",
+  "doi": "10.54660/.ijmrge.2025.6.6.1285-1295",
+  "arxiv": null,
+  "url": "https://doi.org/10.54660/.ijmrge.2025.6.6.1285-1295",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "wang2026enhancing",
+  "title": "Enhancing supply chain security with automated machine learning",
+  "authors": [
+   "Haibo Wang",
+   "Lutfu S. Sua",
+   "Bahram Alidaee"
+  ],
+  "year": 2026,
+  "venue": "Asian J of Management Science and Applications",
+  "doi": "10.1504/ajmsa.2026.156301",
+  "arxiv": null,
+  "url": "https://doi.org/10.1504/ajmsa.2026.156301",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "song2019auditing",
+  "title": "Auditing Data Provenance in Text-Generation Models",
+  "authors": [
+   "Congzheng Song",
+   "Vitaly Shmatikov"
+  ],
+  "year": 2019,
+  "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+  "doi": "10.1145/3292500.3330885",
+  "arxiv": "1811.00513",
+  "url": "https://doi.org/10.1145/3292500.3330885",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "wang2026enhancingb",
+  "title": "Enhancing supply chain security with automated machine learning",
+  "authors": [
+   "Haibo Wang",
+   "Lutfu S. Sua",
+   "Bahram Alidaee"
+  ],
+  "year": 2026,
+  "venue": "Asian J of Management Science and Applications",
+  "doi": "10.1504/ajmsa.2026.10080746",
+  "arxiv": "2406.13166",
+  "url": "https://doi.org/10.1504/ajmsa.2026.10080746",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "khan2025technological",
+  "title": "Technological innovation for religious compliance: a framework for AI and blockchain implementation in halal food supply chains",
+  "authors": [
+   "Nohman Khan",
+   "Mohammad Falahat",
+   "Ihtisham Ullah",
+   "Huma Sikandar",
+   "Nguyen Thuy Van"
+  ],
+  "year": 2025,
+  "venue": "Journal of Islamic marketing",
+  "doi": "10.1108/jima-04-2025-0263",
+  "arxiv": null,
+  "url": "https://doi.org/10.1108/jima-04-2025-0263",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "wang2023enhancing",
+  "title": "Enhancing supply chain security with automated machine learning",
+  "authors": [
+   "Haibo Wang",
+   "Lutfu Sagbansua",
+   "Bahram Alidaee"
+  ],
+  "year": 2023,
+  "venue": "",
+  "doi": "10.21203/rs.3.rs-3317886/v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.21203/rs.3.rs-3317886/v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "lokanan2024supply",
+  "title": "Supply chain fraud prediction with machine learning and artificial intelligence",
+  "authors": [
+   "Mark E. Lokanan",
+   "Vikas Maddhesia"
+  ],
+  "year": 2024,
+  "venue": "International Journal of Production Research",
+  "doi": "10.1080/00207543.2024.2361434",
+  "arxiv": null,
+  "url": "https://doi.org/10.1080/00207543.2024.2361434",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "katre2025revolutionizing",
+  "title": "Revolutionizing Supply Chain Management with Advance Machine Learning Models",
+  "authors": [
+   "Jay Katre"
+  ],
+  "year": 2025,
+  "venue": "",
+  "doi": "10.2139/ssrn.5381425",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.5381425",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "srilatha2025real",
+  "title": "Real-Time Cyber Threat Prediction for Supply Chain Security: A Machine Learning-Based Framework",
+  "authors": [
+   "Baddam Srilatha",
+   "K. Vijaya Babu"
+  ],
+  "year": 2025,
+  "venue": "International Conference on Research in Intelligent Computing in Engineering (RICE)",
+  "doi": "10.1109/rice67503.2025.11439960",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/rice67503.2025.11439960",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "kelly2024navigating",
+  "title": "Navigating the EU AI Act: A Methodological Approach to Compliance for Safety-critical Products",
+  "authors": [
+   "Jessica Kelly",
+   "Shanza Ali Zafar",
+   "Lena Heidemann",
+   "Jo\u00e3o-Vitor Zacchi",
+   "Delfina Espinoza",
+   "N\u00faria Mata"
+  ],
+  "year": 2024,
+  "venue": "IEEE Conference on Artificial Intelligence (CAI)",
+  "doi": "10.1109/cai59869.2024.00179",
+  "arxiv": "2403.16808",
+  "url": "https://doi.org/10.1109/cai59869.2024.00179",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "khan2026proactive",
+  "title": "Proactive Cyber Supply Chain Security Using Machine Learning and Behavioral Analytics",
+  "authors": [
+   "Patan Feridoz Khan",
+   "Miriyala ManiTeja",
+   "Nusum Mounika",
+   "Nuthalapati Himapriya",
+   "Nune Raja",
+   "P Bhaskar"
+  ],
+  "year": 2026,
+  "venue": "International Conference on Intelligent Data Communication Technologies and Internet of Things (IDCIoT)",
+  "doi": "10.1109/idciot67589.2026.11455705",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/idciot67589.2026.11455705",
+  "verified_by": "crossref-doi"
+ }
+]
