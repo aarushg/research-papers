@@ -24,3 +24,6 @@ version: 1.0.0
 date-released: 2026-12-04
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/a-survey-of-software-supply-chain-security-for-machine-learning-models-and-datasets
 url: https://github.com/aarushg/research-papers/tree/main/papers/a-survey-of-software-supply-chain-security-for-machine-learning-models-and-datasets
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25554613"

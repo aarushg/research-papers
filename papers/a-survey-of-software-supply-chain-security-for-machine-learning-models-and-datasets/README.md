@@ -50,3 +50,6 @@ Rapid, non-systematic literature review. Every cited work was machine-verified (
 
 ## How to cite
 See `CITATION.cff`. Licence: paper CC BY 4.0; code MIT (`LICENSE-CODE`).
+
+## DOI
+[10.5281/zenodo.25554613](https://doi.org/10.5281/zenodo.25554613)
