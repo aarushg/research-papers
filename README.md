@@ -21,6 +21,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Secrets Management in CI/CD Pipelines: A Systematic Review of Practices and Credential Leakage Challenges | Preprint (independent research) | [PDF](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/paper.pdf) | [10.5281/zenodo.25436675](https://doi.org/10.5281/zenodo.25436675) | [code](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/) |
+| 2026 | Homomorphic Encryption for Privacy-Preserving Machine Learning Inference: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/homomorphic-encryption-for-privacy-preserving-machine-learning-inference-a-systematic/paper.pdf) | — | [code](papers/homomorphic-encryption-for-privacy-preserving-machine-learning-inference-a-systematic/) |
 | 2026 | Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf) | [10.5281/zenodo.24977051](https://doi.org/10.5281/zenodo.24977051) | [code](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/) |
 | 2026 | Token Theft and Replay in OAuth 2.0 and OpenID Connect: A Systematic Review of Attacks and Mitigations | Preprint (independent research) | [PDF](papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/paper.pdf) | [10.5281/zenodo.25407317](https://doi.org/10.5281/zenodo.25407317) | [code](papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/) |
 | 2026 | Runtime Detection of Container Escapes in Kubernetes: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/runtime-detection-of-container-escapes-in-kubernetes-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.25466646](https://doi.org/10.5281/zenodo.25466646) | [code](papers/runtime-detection-of-container-escapes-in-kubernetes-a-systematization-of-knowledge-and/) |
@@ -185,6 +186,42 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.25436675},
   url = {https://doi.org/10.5281/zenodo.25436675}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Homomorphic Encryption for Privacy-Preserving Machine Learning Inference: A Systematic Review and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This paper surveys the rapidly expanding field of homomorphic encryption for privacy-preserving machine learning inference, a critical technology for safeguarding sensitive data in cloud, edge, and collaborative settings. A rapid review of twenty relevant works, identified through targeted queries across major scholarly databases, was conducted and verified for relevance and methodological soundness. The literature clusters into three principal categories: (1) fully homomorphic encryption (FHE)--based inference for deep neural networks, decision trees, and graph neural networks; (2) hybrid homomorphic encryption (HHE) schemes that combine symmetric encryption with FHE to reduce overhead on resource-constrained devices; and (3) frameworks that integrate secure multiparty computation or garbled circuits with HE to balance security and efficiency. Across these categories, key open challenges emerge, including computational latency, noise management, model expressiveness, and standardization of benchmarking metrics. The review underscores that while HE offers strong confidentiality guarantees, practical deployment requires continued advances in algorithmic optimization, cross-platform evaluation, and integration with existing machine learning pipelines.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This paper examined the current landscape of homomorphic encryption for privacy-preserving machine learning inference, synthesizing evidence from twenty peer-reviewed works covering deep neural networks, decision trees, graph neural networks, and hybrid encryption schemes.
+
+**What was done, and what was found.** This paper surveys the rapidly expanding field of homomorphic encryption for privacy-preserving machine learning inference, a critical technology for safeguarding sensitive data in cloud, edge, and collaborative settings. A rapid review of twenty relevant works, identified through targeted queries across major scholarly databases, was conducted and verified for relevance and methodological soundness. The literature clusters into three principal categories: (1) fully homomorphic encryption (FHE)–based inference for deep neural networks, decision trees, and graph neural networks; (2) hybrid homomorphic encryption (HHE) schemes that combine symmetric encryption with FHE to reduce overhead on resource-constrained devices; and (3) frameworks that integrate secure multiparty computation or garbled circuits with HE to balance security and efficiency. Across these categories, key open challenges emerge, including computational latency, noise management, model expressiveness, and standardization of benchmarking metrics.
+
+**Why it matters.** Evidence shows that fully homomorphic encryption (FHE) and hybrid homomorphic encryption (HHE) can provide strong confidentiality guarantees for machine learning inference in cloud and edge environments, but deployment is limited by computational overhead and limited support for complex model architectures. For example, the HE-CloudML framework demonstrates that a three-tier architecture can enable secure deep neural network inference over encrypted data, yet the underlying CKKS scheme still incurs significant latency and communication costs that may preclude real-time applications.
+
+**Limitations and open questions.** This review is limited by a non-systematic search strategy that used only freely available APIs and the abstracts of identified works. As a result, it may have missed studies in subscription repositories or those whose full texts are not publicly accessible. Relying solely on abstracts risks misinterpretation or an incomplete picture of methods and results, because key implementation details and performance nuances are often found only in the full papers. The AI-assisted drafting process, which the author reviewed, may still carry subtle biases from its training data.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{homomorphicencryptionforprivacypreservingmachinelearninginferenceasystematic,
+  author = {Gupta, Aarush},
+  title = {Homomorphic Encryption for Privacy-Preserving Machine Learning Inference: A Systematic Review and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/homomorphic-encryption-for-privacy-preserving-machine-learning-inference-a-systematic/paper.pdf}
 }
 ```
 
@@ -792,4 +829,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 23 Dec 2026 11:48 AM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 24 Dec 2026 01:56 PM (Asia/Kolkata).

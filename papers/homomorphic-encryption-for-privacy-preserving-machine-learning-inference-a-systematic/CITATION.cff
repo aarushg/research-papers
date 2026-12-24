@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Homomorphic Encryption for Privacy-Preserving Machine Learning Inference: A Systematic Review and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper surveys the rapidly expanding field of homomorphic encryption for privacy-preserving machine learning inference, a critical technology for safeguarding sensitive data in cloud, edge, and collaborative settings. A rapid review of twenty relevant works, identified through targeted queries across major scholarly databases, was conducted and verified for relevance and methodological soundness. The literature clusters into three principal categories: (1) fully homomorphic encryption (FHE)--based inference for deep neural networks, decision trees, and graph neural networks; (2) hybrid homomorphic encryption (HHE) schemes that combine symmetric encryption with FHE to reduce overhead on resource-constrained devices; and (3) frameworks that integrate secure multiparty computation or garbled circuits with HE to balance security and efficiency. Across these categories, key open challenges emerge, including computational latency, noise management, model expressiveness, and standardization of benchmarking metrics. The review underscores that while HE offers strong confidentiality guarantees, practical deployment requires continued advances in algorithmic optimization, cross-platform evaluation, and integration with existing machine learning pipelines.
+keywords:
+  - homomorphic encryption
+  - privacy-preserving machine learning
+  - inference
+  - fully homomorphic encryption
+  - partially homomorphic encryption
+  - federated learning
+  - cloud ml
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-05
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/homomorphic-encryption-for-privacy-preserving-machine-learning-inference-a-systematic
+url: https://github.com/aarushg/research-papers/tree/main/papers/homomorphic-encryption-for-privacy-preserving-machine-learning-inference-a-systematic

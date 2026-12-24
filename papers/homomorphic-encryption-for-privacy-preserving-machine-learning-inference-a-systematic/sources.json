@@ -1,0 +1,329 @@
+[
+ {
+  "key": "lee2022privacy",
+  "title": "Privacy-Preserving Machine Learning With Fully Homomorphic Encryption for Deep Neural Network",
+  "authors": [
+   "Joon-Woo Lee",
+   "Hyungchul Kang",
+   "Yongwoo Lee",
+   "Woosuk Choi",
+   "Jieun Eom",
+   "Maxim Deryabin",
+   "Eunsang Lee",
+   "Junghyun Lee",
+   "Donghoon Yoo",
+   "Young-Sik Kim",
+   "Jong-Seon No"
+  ],
+  "year": 2022,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2022.3159694",
+  "arxiv": "2106.07229",
+  "url": "https://doi.org/10.1109/access.2022.3159694",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "fang2021privacy",
+  "title": "Privacy Preserving Machine Learning with Homomorphic Encryption and Federated Learning",
+  "authors": [
+   "Haokun Fang",
+   "Quan Qian"
+  ],
+  "year": 2021,
+  "venue": "Future Internet",
+  "doi": "10.3390/fi13040094",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/fi13040094",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ferdowsi2026differentially",
+  "title": "Differentially private and explainable machine learning for vasovagal syncope detection: a feasibility study of homomorphic encryption for secure inference",
+  "authors": [
+   "Mahbuba Ferdowsi",
+   "Ban-Hoe Kwan",
+   "Maw Pin Tan",
+   "Choon-Hian Goh"
+  ],
+  "year": 2026,
+  "venue": "BioMedical Engineering OnLine",
+  "doi": "10.1186/s12938-026-01626-2",
+  "arxiv": null,
+  "url": "https://doi.org/10.1186/s12938-026-01626-2",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "abdirahman2026cloudml",
+  "title": "HE-CloudML: a privacy-preserving framework for secure machine learning inference over encrypted cloud data using homomorphic encryption",
+  "authors": [
+   "Abdullahi Ahmed Abdirahman",
+   "Abdirahman Osman Hashi",
+   "Ubaid Mohamed Dahir",
+   "Mohamed Abdirahman Elmi"
+  ],
+  "year": 2026,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-026-69466-7",
+  "arxiv": null,
+  "url": "https://doi.org/10.1038/s41598-026-69466-7",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "abdirahman2026cloudmlb",
+  "title": "HE-CloudML: A Privacy-Preserving Framework for Secure Machine Learning Inference over Encrypted Cloud Data Using Homomorphic Encryption",
+  "authors": [
+   "Abdullahi Ahmed Abdirahman",
+   "Abdirahman Osman Hashi",
+   "Ubaid Mohamed Dahir",
+   "Mohamed Abdirahman Elmi"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.21203/rs.3.rs-9660473/v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.21203/rs.3.rs-9660473/v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "umar2025multi",
+  "title": "Multi-Metric Benchmarking Framework for Hybrid Homomorphic Encryption in Privacy-Preserving Machine Learning",
+  "authors": [
+   "S K Umar",
+   "U. Zayyanu",
+   "A. Ibrahim",
+   "Sirajo Abdullahi Bakura",
+   "L. T. Sabiu"
+  ],
+  "year": 2025,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.19603756",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.19603756",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "wei2026safedt",
+  "title": "SAFEDT: A Privacy-Preserving Decision Tree Inference Framework Using Homomorphic Encryption",
+  "authors": [
+   "Shiwen Wei",
+   "Zhili Chen",
+   "Yanzhuo Yu",
+   "Xin Chen"
+  ],
+  "year": 2026,
+  "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
+  "doi": "10.46586/tches.v2026.i4.156-180",
+  "arxiv": null,
+  "url": "https://doi.org/10.46586/tches.v2026.i4.156-180",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "cheerla2025comparison",
+  "title": "Comparison of Fully Homomorphic Encryption and Garbled Circuit Techniques in Privacy-Preserving Machine Learning Inference",
+  "authors": [
+   "Kalyan Cheerla",
+   "Lotfi Ben Othmane",
+   "Kirill Morozov"
+  ],
+  "year": 2025,
+  "venue": "IEEE Secure Development Conference (SecDev)",
+  "doi": "10.1109/secdev66745.2025.00014",
+  "arxiv": "2510.07457",
+  "url": "https://doi.org/10.1109/secdev66745.2025.00014",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "kim2023optimized",
+  "title": "Optimized Privacy-Preserving CNN Inference With Fully Homomorphic Encryption",
+  "authors": [
+   "Dongwoo Kim",
+   "Cyril Guyot"
+  ],
+  "year": 2023,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "doi": "10.1109/tifs.2023.3263631",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/tifs.2023.3263631",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "wood2020homomorphic",
+  "title": "Homomorphic Encryption for Machine Learning in Medicine and Bioinformatics",
+  "authors": [
+   "Alexander Wood",
+   "Kayvan Najarian",
+   "Delaram Kahrobaei"
+  ],
+  "year": 2020,
+  "venue": "ACM Computing Surveys",
+  "doi": "10.1145/3394658",
+  "arxiv": null,
+  "url": "https://doi.org/10.1145/3394658",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "rahman2026privacy",
+  "title": "Privacy-Preserving Graph Neural Network Inference Using Homomorphic Encryption for Secure Graph Classification",
+  "authors": [
+   "Saeed Ur Rahman",
+   "Zhao Chang",
+   "Ke Cheng"
+  ],
+  "year": 2026,
+  "venue": "Journal of Networking and Network Applications",
+  "doi": "10.33969/j-nana.2026.060302",
+  "arxiv": null,
+  "url": "https://doi.org/10.33969/j-nana.2026.060302",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "popescu2021privacy",
+  "title": "Privacy Preserving Classification of EEG Data Using Machine Learning and Homomorphic Encryption",
+  "authors": [
+   "Andreea Bianca Popescu",
+   "Ioana Antonia Taca",
+   "Cosmin Ioan Nita",
+   "Anamaria Vizitiu",
+   "Robert Demeter",
+   "Constantin Suciu",
+   "Lucian Mihai Itu"
+  ],
+  "year": 2021,
+  "venue": "Applied Sciences",
+  "doi": "10.3390/app11167360",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/app11167360",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "carpov2022genoppml",
+  "title": "GenoPPML \u2013 a framework for genomic privacy-preserving machine learning",
+  "authors": [
+   "Sergiu Carpov",
+   "Nicolas Gama",
+   "Mariya Georgieva",
+   "Dimitar Jetchev"
+  ],
+  "year": 2022,
+  "venue": "IEEE International Conference on Cloud Computing",
+  "doi": "10.1109/cloud55607.2022.00076",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/cloud55607.2022.00076",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "juvekar2018gazelle",
+  "title": "Gazelle: A Low Latency Framework for Secure Neural Network Inference",
+  "authors": [
+   "Chiraag Juvekar",
+   "Vinod Vaikuntanathan",
+   "Anantha P. Chandrakasan"
+  ],
+  "year": 2018,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.1801.05507",
+  "arxiv": "1801.05507",
+  "url": "https://doi.org/10.48550/arxiv.1801.05507",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "chan2025hheml",
+  "title": "HHEML: Hybrid Homomorphic Encryption for Privacy-Preserving Machine Learning on Edge",
+  "authors": [
+   "Yu Hin Chan",
+   "Hao Yang",
+   "Shiyu Shen",
+   "Xingyu Fan",
+   "Shengzhe Lyu",
+   "Patrick S. Y. Hung",
+   "Ray C. C. Cheung"
+  ],
+  "year": 2025,
+  "venue": "International Conference on Field-Programmable Technology",
+  "doi": "10.1109/icfpt67023.2025.00045",
+  "arxiv": "2510.20243",
+  "url": "https://doi.org/10.1109/icfpt67023.2025.00045",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "harb2025privacy",
+  "title": "Privacy-Preserving Machine Learning: ANN Activation Function Estimators for Homomorphic Encrypted Inference",
+  "authors": [
+   "Mhd Raja Abou Harb",
+   "Baris Celiktas"
+  ],
+  "year": 2025,
+  "venue": "",
+  "doi": "10.36227/techrxiv.173591916.67267507/v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.36227/techrxiv.173591916.67267507/v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "effendi2024privacy",
+  "title": "Privacy-Preserving Graph-Based Machine Learning with Fully Homomorphic Encryption for Collaborative Anti-Money Laundering",
+  "authors": [
+   "Fabrianne Effendi",
+   "Anupam Chattopadhyay"
+  ],
+  "year": 2024,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2411.02926",
+  "url": "https://arxiv.org/abs/2411.02926",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "fu2025swift",
+  "title": "Swift: Fast Secure Neural Network Inference With Fully Homomorphic Encryption",
+  "authors": [
+   "Yu Fu",
+   "Yu Tong",
+   "Yijing Ning",
+   "Tianshi Xu",
+   "Meng Li",
+   "Jingqiang Lin",
+   "Dengguo Feng"
+  ],
+  "year": 2025,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "doi": "10.1109/tifs.2025.3547308",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/tifs.2025.3547308",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "frimpong2024guardml",
+  "title": "GuardML: Efficient Privacy-Preserving Machine Learning Services Through Hybrid Homomorphic Encryption",
+  "authors": [
+   "Eugene Frimpong",
+   "Khoa Nguyen",
+   "Mindaugas Budzys",
+   "Tanveer Khan",
+   "Antonis Michalas"
+  ],
+  "year": 2024,
+  "venue": "ACM Symposium on Applied Computing",
+  "doi": "10.1145/3605098.3635983",
+  "arxiv": "2401.14840",
+  "url": "https://doi.org/10.1145/3605098.3635983",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "lee2025efficient",
+  "title": "An Efficient Homomorphic Encryption Technique for Privacy-Preserving Machine Learning Inference",
+  "authors": [
+   "Sumin Lee",
+   "Jaeky Oh",
+   "Byoungwoo Yoon",
+   "Min-Wook Jeong",
+   "Jongho Shin"
+  ],
+  "year": 2025,
+  "venue": "International Conference on Electrical, Computer and Energy Technologies (ICECET)",
+  "doi": "10.1109/icecet63943.2025.11472586",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/icecet63943.2025.11472586",
+  "verified_by": "crossref-doi"
+ }
+]
