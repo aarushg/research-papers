@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Machine Unlearning and the Right to Erasure: A Systematic Review of Techniques and Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper investigates the intersection of machine unlearning and the right to erasure mandated by privacy regulations, focusing on how trained models can be instructed to forget specific data contributions while preserving utility. The review identifies three methodological families: (i) retraining-based approaches that re-train on subsets of data, (ii) post-hoc forgetting techniques that adjust model parameters or outputs, and (iii) verification frameworks that assess compliance with deletion requests. Across these families, challenges include the impossibility of perfect retrain equivalence in multi-stage pipelines, the trade-off between forgetting efficacy and model performance, and the vulnerability of unlearning to privacy and security attacks. The paper concludes that while significant progress has been made, a unified, provably secure, and computationally efficient unlearning paradigm remains an urgent research priority.
+keywords:
+  - machine unlearning
+  - right to erasure
+  - gdpr
+  - sisa
+  - llm
+  - retrain equivalence
+  - information theoretic
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-05
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/machine-unlearning-and-the-right-to-erasure-a-systematic-review-of-techniques-and
+url: https://github.com/aarushg/research-papers/tree/main/papers/machine-unlearning-and-the-right-to-erasure-a-systematic-review-of-techniques-and

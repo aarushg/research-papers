@@ -1,0 +1,279 @@
+[
+ {
+  "key": "saniya2026machine",
+  "title": "Machine Unlearning for GDPR Right-to-Erasure in Antimicrobial Resistance Prediction Models",
+  "authors": [
+   "Saniya",
+   "Abdullah Ahmad Khan"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.64898/2026.03.09.26347960",
+  "arxiv": null,
+  "url": "https://doi.org/10.64898/2026.03.09.26347960",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "khan2026unlearning",
+  "title": "<p><span>Unlearning The Machine: Bridging The Gap Between AI Architecture and the 'Right to Erasure' Under GDPR &amp; DPDP Act, 2023</span></p>",
+  "authors": [
+   "Vaseem Ali Khan"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.7290299",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7290299",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "yu2025impossibility",
+  "title": "On the Impossibility of Retrain Equivalence in Machine Unlearning",
+  "authors": [
+   "Jiatong Yu",
+   "Yinghui He",
+   "Anirudh Goyal",
+   "Sanjeev Arora"
+  ],
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2510.16629",
+  "url": "https://arxiv.org/abs/2510.16629",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "foster2024information",
+  "title": "An Information Theoretic Approach to Machine Unlearning",
+  "authors": [
+   "Jack Foster",
+   "Kyle Fogarty",
+   "Stefan Schoepf",
+   "Zack Dugue",
+   "Cengiz \u00d6ztireli",
+   "Alexandra Brintrup"
+  ],
+  "year": 2024,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2402.01401",
+  "url": "https://arxiv.org/abs/2402.01401",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "sommer2020probabilistic",
+  "title": "Towards Probabilistic Verification of Machine Unlearning",
+  "authors": [
+   "David Marco Sommer",
+   "Liwei Song",
+   "Sameer Wagh",
+   "Prateek Mittal"
+  ],
+  "year": 2020,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2003.04247",
+  "url": "https://arxiv.org/abs/2003.04247",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "oesterling2023fair",
+  "title": "Fair Machine Unlearning: Data Removal while Mitigating Disparities",
+  "authors": [
+   "Alex Oesterling",
+   "Jiaqi Ma",
+   "Flavio P. Calmon",
+   "Hima Lakkaraju"
+  ],
+  "year": 2023,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2307.14754",
+  "url": "https://arxiv.org/abs/2307.14754",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "milner2024threat",
+  "title": "Threat Models to Machine Unlearning",
+  "authors": [
+   "Larry Milner"
+  ],
+  "year": 2024,
+  "venue": "",
+  "doi": "10.20944/preprints202409.2068.v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.20944/preprints202409.2068.v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "juliussen2023algorithms",
+  "title": "Algorithms that forget: Machine unlearning and the right to erasure",
+  "authors": [
+   "Bj\u00f8rn Aslak Juliussen",
+   "Jon Petter Rui",
+   "Dag Johansen"
+  ],
+  "year": 2023,
+  "venue": "Computer Law &amp; Security Review",
+  "doi": "10.1016/j.clsr.2023.105885",
+  "arxiv": null,
+  "url": "https://doi.org/10.1016/j.clsr.2023.105885",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "qu2025frontier",
+  "title": "The Frontier of Data Erasure: A Survey on Machine Unlearning for Large Language Models",
+  "authors": [
+   "Youyang Qu",
+   "Ming Ding",
+   "Nan Sun",
+   "Kanchana Thilakarathna",
+   "Tianqing Zhu",
+   "Dusit Niyato"
+  ],
+  "year": 2025,
+  "venue": "Computer",
+  "doi": "10.1109/mc.2024.3405397",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/mc.2024.3405397",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "liu2023muter",
+  "title": "MUter: Machine Unlearning on Adversarially Trained Models",
+  "authors": [
+   "Junxu Liu",
+   "Mingsheng Xue",
+   "Jian Lou",
+   "Xiaoyu Zhang",
+   "Li Xiong",
+   "Zhan Qin"
+  ],
+  "year": 2023,
+  "venue": "2023 IEEE/CVF International Conference on Computer Vision (ICCV)",
+  "doi": "10.1109/iccv51070.2023.00451",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/iccv51070.2023.00451",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sugiura2025removing",
+  "title": "Removing Mislabeled Data from Trained Models via Machine Unlearning",
+  "authors": [
+   "Issa SUGIURA",
+   "Shingo OKAMURA",
+   "Naoto YANAI"
+  ],
+  "year": 2025,
+  "venue": "IEICE Transactions on Information and Systems",
+  "doi": "10.1587/transinf.2024dat0002",
+  "arxiv": null,
+  "url": "https://doi.org/10.1587/transinf.2024dat0002",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "koma2026erasure",
+  "title": "Erasure or Erosion? Evaluating Compositional Degradation in Unlearned Text-To-Image Diffusion Models",
+  "authors": [
+   "Arian Komaei Koma",
+   "Seyed Amir Kasaei",
+   "Ali Aghayari",
+   "AmirMahdi Sadeghzadeh",
+   "Mohammad Hossein Rohban"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2604.04575",
+  "url": "https://arxiv.org/abs/2604.04575",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "spartalis2025unleashing",
+  "title": "Unleashing Uncertainty: Efficient Machine Unlearning for Generative AI",
+  "authors": [
+   "Christoforos N. Spartalis",
+   "Theodoros Semertzidis",
+   "Petros Daras",
+   "Efstratios Gavves"
+  ],
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2508.20773",
+  "url": "https://arxiv.org/abs/2508.20773",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "spohn2025align",
+  "title": "Align-then-Unlearn: Embedding Alignment for LLM Unlearning",
+  "authors": [
+   "Philipp Spohn",
+   "Leander Girrbach",
+   "Jessica Bader",
+   "Zeynep Akata"
+  ],
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2506.13181",
+  "url": "https://arxiv.org/abs/2506.13181",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "wang2026machine",
+  "title": "Machine Unlearning in Diffusion Models",
+  "authors": [
+   "Weiqi Wang",
+   "Shui Yu"
+  ],
+  "year": 2026,
+  "venue": "Digital Privacy and Security",
+  "doi": "10.1007/978-981-92-1142-5_8",
+  "arxiv": null,
+  "url": "https://doi.org/10.1007/978-981-92-1142-5_8",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "rinberg2026easy",
+  "title": "Easy Data Unlearning Bench",
+  "authors": [
+   "Roy Rinberg",
+   "Pol Puigdemont",
+   "Martin Pawelczyk",
+   "Volkan Cevher"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2602.16400",
+  "url": "https://arxiv.org/abs/2602.16400",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "liu2026optimization",
+  "title": "Optimization Foundations for Machine Unlearning",
+  "authors": [
+   "Sijia Liu"
+  ],
+  "year": 2026,
+  "venue": "Synthesis Lectures on Computer Vision",
+  "doi": "10.1007/978-3-032-17282-2_2",
+  "arxiv": null,
+  "url": "https://doi.org/10.1007/978-3-032-17282-2_2",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "di2026label",
+  "title": "Label Smoothing Improves Machine Unlearning",
+  "authors": [
+   "Zonglin Di"
+  ],
+  "year": 2026,
+  "venue": "Synthesis Lectures on Computer Vision",
+  "doi": "10.1007/978-3-032-17282-2_8",
+  "arxiv": null,
+  "url": "https://doi.org/10.1007/978-3-032-17282-2_8",
+  "verified_by": "crossref-doi"
+ }
+]
