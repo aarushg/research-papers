@@ -19,6 +19,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | ---: | --- | --- | --- | --- | --- |
 | 2026 | Adversarial Attacks on Deep Learning Malware Classifiers: A Systematic Review and Future Directions | Preprint (independent research) | [PDF](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/paper.pdf) | — | [code](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/) |
 | 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
+| 2026 | Ransomware Detection and Recovery Strategies for Enterprise Backups: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review/paper.pdf) | — | [code](papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review/) |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Secrets Management in CI/CD Pipelines: A Systematic Review of Practices and Credential Leakage Challenges | Preprint (independent research) | [PDF](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/paper.pdf) | [10.5281/zenodo.25436675](https://doi.org/10.5281/zenodo.25436675) | [code](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/) |
 | 2026 | Machine Unlearning and the Right to Erasure: A Systematic Review of Techniques and Challenges | Preprint (independent research) | [PDF](papers/machine-unlearning-and-the-right-to-erasure-a-systematic-review-of-techniques-and/paper.pdf) | [10.5281/zenodo.25636014](https://doi.org/10.5281/zenodo.25636014) | [code](papers/machine-unlearning-and-the-right-to-erasure-a-systematic-review-of-techniques-and/) |
@@ -113,6 +114,42 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.25302881},
   url = {https://doi.org/10.5281/zenodo.25302881}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Ransomware Detection and Recovery Strategies for Enterprise Backups: A Systematic Review and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This paper examines ransomware detection and recovery strategies for enterprise backups, a critical concern as ransomware increasingly targets both on-premises and cloud-based data stores, threatening operational continuity and data integrity. We reviewed ten peer-reviewed works that we found by searching arXiv, Crossref, OpenAlex, and Semantic Scholar, and we verified each for relevance and methodological soundness. The literature falls into three principal categories: (1) proactive backup resilience, including immutable and real-time backup triggers; (2) detection mechanisms that leverage file-lifecycle events and anomaly analytics; and (3) recovery frameworks that address double extortion and compromised backups. Across these categories, key open challenges emerge: ensuring cross-platform consistency in hybrid cloud environments, quantifying resilience metrics, and integrating detection with automated recovery pipelines. The review shows that while technical advances have improved backup robustness, comprehensive, interoperable frameworks remain underdeveloped, highlighting the need for standardized evaluation and deployment guidelines.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** The synthesis presented herein demonstrates that contemporary ransomware mitigation and recovery for enterprise backups has evolved from reactive, file-level safeguards toward integrated, lifecycle-aware, and immutable architectures that span hybrid cloud and virtualized environments.
+
+**What was done, and what was found.** This paper examines ransomware detection and recovery strategies for enterprise backups, a critical concern as ransomware increasingly targets both on-premises and cloud-based data stores, threatening operational continuity and data integrity. We reviewed ten peer-reviewed works that we found by searching arXiv, Crossref, OpenAlex, and Semantic Scholar, and we verified each for relevance and methodological soundness. The literature falls into three principal categories: (1) proactive backup resilience, including immutable and real-time backup triggers; (2) detection mechanisms that leverage file-lifecycle events and anomaly analytics; and (3) recovery frameworks that address double extortion and compromised backups. Across these categories, key open challenges emerge: ensuring cross-platform consistency in hybrid cloud environments, quantifying resilience metrics, and integrating detection with automated recovery pipelines. The review shows that while technical advances have improved backup robustness, comprehensive, interoperable frameworks remain underdeveloped, highlighting the need for standardized evaluation and deployment guidelines.
+
+**Why it matters.** The systematic review demonstrates that contemporary enterprise backup and recovery strategies must incorporate immutable, real-time backup mechanisms to mitigate ransomware damage, as evidenced by the lifecycle-based trigger research that highlights the importance of file-open, read, write, and rename events for timely snapshotting.
+
+**Limitations and open questions.** Limitations of This Review The systematic review is limited by the search strategy, which was confined to freely accessible public APIs such as arXiv, Crossref, OpenAlex, and Semantic Scholar. Proprietary databases and subscription-based repositories were not included, so studies behind paywalls may have been omitted. The review used only abstract-level information because full-text access was not uniformly available for all identified works, which restricts analysis to the content explicitly stated in abstracts.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{ransomwaredetectionandrecoverystrategiesforenterprisebackupsasystematicreview,
+  author = {Gupta, Aarush},
+  title = {Ransomware Detection and Recovery Strategies for Enterprise Backups: A Systematic Review and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review/paper.pdf}
 }
 ```
 
@@ -868,4 +905,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 25 Dec 2026 10:33 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 26 Dec 2026 03:09 AM (Asia/Kolkata).

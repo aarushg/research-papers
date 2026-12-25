@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Ransomware Detection and Recovery Strategies for Enterprise Backups: A Systematic Review and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper examines ransomware detection and recovery strategies for enterprise backups, a critical concern as ransomware increasingly targets both on-premises and cloud-based data stores, threatening operational continuity and data integrity. We reviewed ten peer-reviewed works that we found by searching arXiv, Crossref, OpenAlex, and Semantic Scholar, and we verified each for relevance and methodological soundness. The literature falls into three principal categories: (1) proactive backup resilience, including immutable and real-time backup triggers; (2) detection mechanisms that leverage file-lifecycle events and anomaly analytics; and (3) recovery frameworks that address double extortion and compromised backups. Across these categories, key open challenges emerge: ensuring cross-platform consistency in hybrid cloud environments, quantifying resilience metrics, and integrating detection with automated recovery pipelines. The review shows that while technical advances have improved backup robustness, comprehensive, interoperable frameworks remain underdeveloped, highlighting the need for standardized evaluation and deployment guidelines.
+keywords:
+  - ransomware
+  - detection
+  - recovery
+  - enterprise backups
+  - backup
+  - disaster recovery
+  - cloud
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-06
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review
+url: https://github.com/aarushg/research-papers/tree/main/papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review

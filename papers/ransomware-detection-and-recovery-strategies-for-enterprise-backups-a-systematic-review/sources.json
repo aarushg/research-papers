@@ -1,0 +1,150 @@
+[
+ {
+  "key": "prince2024strengthening",
+  "title": "Strengthening Enterprise Cybersecurity: A Survey on Ransomware Mitigation and Recovery Strategies",
+  "authors": [
+   "Nayem Uddin Prince",
+   "Mohd Abdullah Al Mamun",
+   "Raed Basfar",
+   "Shuaib Ahmed Wadho",
+   "Muhammad Muwahid Asim",
+   "S.K Md. Anik Hassan Rabby",
+   "Sijjad Ali"
+  ],
+  "year": 2024,
+  "venue": "Nanotechnology Perceptions",
+  "doi": "10.62441/nano-ntp.v20i6.35",
+  "arxiv": null,
+  "url": "https://doi.org/10.62441/nano-ntp.v20i6.35",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "jadala2025ransomware",
+  "title": "Ransomware Resilience in Cloud and Enterprise Systems: Detection, Response, and Recovery Frameworks",
+  "authors": [
+   "Santosh Kumar Jadala"
+  ],
+  "year": 2025,
+  "venue": "Journal of Cyber-Physical Security and Robotics",
+  "doi": null,
+  "arxiv": null,
+  "url": "https://jocpsr.com/index.php/journal/article/view/29",
+  "verified_by": "url-200+title"
+ },
+ {
+  "key": "zgureanu2026backup",
+  "title": "BACKUP AND RECOVERY STRATEGIES IN MODERN ENTERPRISE IT SYSTEMS",
+  "authors": [
+   "AURELIU ZGUREANU",
+   "VICTOR ANDRONATIEV"
+  ],
+  "year": 2026,
+  "venue": "Competitiveness and Innovation in the Knowledge Economy",
+  "doi": "10.24818/cike2025.62",
+  "arxiv": null,
+  "url": "https://doi.org/10.24818/cike2025.62",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "farooq2025cross",
+  "title": "Cross-Platform Backup and Disaster Recovery Automation in Hybrid Clouds",
+  "authors": [
+   "Hamza Farooq"
+  ],
+  "year": 2025,
+  "venue": "International Journal of Sciences and Innovation Engineering",
+  "doi": "10.70849/ijsci02112025025",
+  "arxiv": null,
+  "url": "https://doi.org/10.70849/ijsci02112025025",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "mehmood2026ransomware",
+  "title": "Ransomware-Resilient Backup and Recovery in Data Centres and Cloud Storage",
+  "authors": [
+   "Mustafa Mehmood"
+  ],
+  "year": 2026,
+  "venue": "Open Science Framework",
+  "doi": "10.17605/osf.io/rj2ev",
+  "arxiv": null,
+  "url": "https://doi.org/10.17605/osf.io/rj2ev",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "higuchi2026lifecycle",
+  "title": "Lifecycle-Based Design and Evaluation of Real-Time Backup Triggers for Ransomware Damage Mitigation",
+  "authors": [
+   "Kosuke Higuchi",
+   "Ryotaro Kobayashi"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2610.07854",
+  "url": "https://arxiv.org/abs/2610.07854",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "abdulnoor2026enhancing",
+  "title": "Enhancing Ransomware Resilience in VMware Environments ThroughImmutable Backup Architectures A Comparative Study of Veeam Backup & Replication and Cohesity Data Protect",
+  "authors": [
+   "NAWAF ABDULJALIL ABDULAZIZ ABDULNOOR",
+   "Ahmed Razzaz Ahmed Qaid",
+   "Rani Abduljalil Abdulaziz Abdulnoor"
+  ],
+  "year": 2026,
+  "venue": "Research Square",
+  "doi": "10.21203/rs.3.rs-10733187/v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.21203/rs.3.rs-10733187/v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "mcintosh2024ransomware",
+  "title": "Ransomware Reloaded: Re-examining Its Trend, Research and Mitigation in the Era of Data Exfiltration",
+  "authors": [
+   "Timothy McIntosh",
+   "Teo Susnjak",
+   "Tong Liu",
+   "Dan Xu",
+   "Paul Watters",
+   "Dongwei Liu",
+   "Yaqi Hao",
+   "Alex Ng",
+   "Malka Halgamuge"
+  ],
+  "year": 2024,
+  "venue": "ACM Computing Surveys",
+  "doi": "10.1145/3691340",
+  "arxiv": null,
+  "url": "https://doi.org/10.1145/3691340",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "manivannan2026comprehensive",
+  "title": "A Comprehensive and Critical Analysis of Ransomware Detection, Prevention, Mitigation, and Recovery Approaches",
+  "authors": [
+   "Dakshnamoorthy Manivannan"
+  ],
+  "year": 2026,
+  "venue": "Journal of Cyber Security",
+  "doi": "10.32604/jcs.2026.082741",
+  "arxiv": null,
+  "url": "https://doi.org/10.32604/jcs.2026.082741",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "perin2025cloud",
+  "title": "Cloud Ransomware Defense and Data Recovery",
+  "authors": [
+   "Lucas Perin"
+  ],
+  "year": 2025,
+  "venue": "International Journal of Advances in Engineering and Management",
+  "doi": "10.35629/5252-0708877894",
+  "arxiv": null,
+  "url": "https://doi.org/10.35629/5252-0708877894",
+  "verified_by": "crossref-doi"
+ }
+]
