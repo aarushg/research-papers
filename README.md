@@ -21,7 +21,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Secrets Management in CI/CD Pipelines: A Systematic Review of Practices and Credential Leakage Challenges | Preprint (independent research) | [PDF](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/paper.pdf) | [10.5281/zenodo.25436675](https://doi.org/10.5281/zenodo.25436675) | [code](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/) |
-| 2026 | Machine Unlearning and the Right to Erasure: A Systematic Review of Techniques and Challenges | Preprint (independent research) | [PDF](papers/machine-unlearning-and-the-right-to-erasure-a-systematic-review-of-techniques-and/paper.pdf) | — | [code](papers/machine-unlearning-and-the-right-to-erasure-a-systematic-review-of-techniques-and/) |
+| 2026 | Machine Unlearning and the Right to Erasure: A Systematic Review of Techniques and Challenges | Preprint (independent research) | [PDF](papers/machine-unlearning-and-the-right-to-erasure-a-systematic-review-of-techniques-and/paper.pdf) | [10.5281/zenodo.25636014](https://doi.org/10.5281/zenodo.25636014) | [code](papers/machine-unlearning-and-the-right-to-erasure-a-systematic-review-of-techniques-and/) |
 | 2026 | Homomorphic Encryption for Privacy-Preserving Machine Learning Inference: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/homomorphic-encryption-for-privacy-preserving-machine-learning-inference-a-systematic/paper.pdf) | [10.5281/zenodo.25594154](https://doi.org/10.5281/zenodo.25594154) | [code](papers/homomorphic-encryption-for-privacy-preserving-machine-learning-inference-a-systematic/) |
 | 2026 | Workload Identity and Secretless Authentication in Cloud-Native Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/paper.pdf) | [10.5281/zenodo.24977051](https://doi.org/10.5281/zenodo.24977051) | [code](papers/workload-identity-and-secretless-authentication-in-cloud-native-systems-a-systematic/) |
 | 2026 | Token Theft and Replay in OAuth 2.0 and OpenID Connect: A Systematic Review of Attacks and Mitigations | Preprint (independent research) | [PDF](papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/paper.pdf) | [10.5281/zenodo.25407317](https://doi.org/10.5281/zenodo.25407317) | [code](papers/token-theft-and-replay-in-oauth-2-0-and-openid-connect-a-systematic-review-of-attacks-and/) |
@@ -194,7 +194,7 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
 <details>
 <summary><strong>2026 · Machine Unlearning and the Right to Erasure: A Systematic Review of Techniques and Challenges</strong></summary>
 
-**Preprint (independent research)**
+**Preprint (independent research)** · DOI: [10.5281/zenodo.25636014](https://doi.org/10.5281/zenodo.25636014)
 
 This paper investigates the intersection of machine unlearning and the right to erasure mandated by privacy regulations, focusing on how trained models can be instructed to forget specific data contributions while preserving utility. The review identifies three methodological families: (i) retraining-based approaches that re-train on subsets of data, (ii) post-hoc forgetting techniques that adjust model parameters or outputs, and (iii) verification frameworks that assess compliance with deletion requests. Across these families, challenges include the impossibility of perfect retrain equivalence in multi-stage pipelines, the trade-off between forgetting efficacy and model performance, and the vulnerability of unlearning to privacy and security attacks. The paper concludes that while significant progress has been made, a unified, provably secure, and computationally efficient unlearning paradigm remains an urgent research priority.
 
@@ -222,7 +222,8 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   title = {Machine Unlearning and the Right to Erasure: A Systematic Review of Techniques and Challenges},
   year = {2026},
   howpublished = {Preprint (independent research)},
-  url = {papers/machine-unlearning-and-the-right-to-erasure-a-systematic-review-of-techniques-and/paper.pdf}
+  doi = {10.5281/zenodo.25636014},
+  url = {https://doi.org/10.5281/zenodo.25636014}
 }
 ```
 

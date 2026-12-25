@@ -24,3 +24,6 @@ version: 1.0.0
 date-released: 2026-12-05
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/machine-unlearning-and-the-right-to-erasure-a-systematic-review-of-techniques-and
 url: https://github.com/aarushg/research-papers/tree/main/papers/machine-unlearning-and-the-right-to-erasure-a-systematic-review-of-techniques-and
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25636014"
