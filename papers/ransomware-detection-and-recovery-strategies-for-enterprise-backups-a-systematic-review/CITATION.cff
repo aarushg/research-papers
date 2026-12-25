@@ -24,3 +24,6 @@ version: 1.0.0
 date-released: 2026-12-06
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review
 url: https://github.com/aarushg/research-papers/tree/main/papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25641657"
