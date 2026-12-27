@@ -1,0 +1,218 @@
+[
+ {
+  "key": "bommakanti2026ebpf",
+  "title": "eBPF\u2011Secure: A Lightweight eBPF\u2011Based Confinement and Observability Framework for Container Security",
+  "authors": [
+   "Shiva Kumar Bommakanti"
+  ],
+  "year": 2026,
+  "venue": "International Journal of Intelligent Systems and Data Science",
+  "doi": "10.67231/xahg1262",
+  "arxiv": null,
+  "url": "https://doi.org/10.67231/xahg1262",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "pinnapareddy2025ebpf",
+  "title": "eBPF for high-performance networking and security in cloud-native environments",
+  "authors": [
+   "Nishanth Reddy Pinnapareddy"
+  ],
+  "year": 2025,
+  "venue": "International Journal of Science and Research Archive",
+  "doi": "10.30574/ijsra.2025.15.2.1264",
+  "arxiv": null,
+  "url": "https://doi.org/10.30574/ijsra.2025.15.2.1264",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ficior2026zero",
+  "title": "Towards Zero-Trust Application Execution: An eBPF-Based Policy Enforcement Engine",
+  "authors": [
+   "Andrei-Ioan Ficior",
+   "Roxana Rusu-Both",
+   "Ovidiu Stan"
+  ],
+  "year": 2026,
+  "venue": "IEEE International Conference on Automation, Quality and Testing, Robotics (AQTR)",
+  "doi": "10.1109/aqtr70159.2026.11577971",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/aqtr70159.2026.11577971",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "zaki2026real",
+  "title": "A Real-Time eBPF-Based Intrusion Detection Framework for Adaptive and Scalable Linux Kernel Security",
+  "authors": [
+   "Maryam Alaa Zaki",
+   "Nuha Omran Abokhdair"
+  ],
+  "year": 2026,
+  "venue": "Al-Farooq Journal of Sciences",
+  "doi": "10.65405/ee569x23",
+  "arxiv": null,
+  "url": "https://doi.org/10.65405/ee569x23",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "soldani2023ebpf",
+  "title": "eBPF: A New Approach to Cloud-Native Observability, Networking and Security for Current (5G) and Future Mobile Networks (6G and Beyond)",
+  "authors": [
+   "David Soldani",
+   "Petrit Nahi",
+   "Hami Bour",
+   "Saber Jafarizadeh",
+   "Mohammed F. Soliman",
+   "Leonardo Di Giovanna",
+   "Francesco Monaco",
+   "Giuseppe Ognibene",
+   "Fulvio Risso"
+  ],
+  "year": 2023,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2023.3281480",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/access.2023.3281480",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "kostopoulos2026ebpf",
+  "title": "eBPF-Based Cybersecurity Mechanisms: A Systematic Literature Review",
+  "authors": [
+   "Stamatios Kostopoulos",
+   "Panagiotis Tsakonas",
+   "Evangelos K. Markakis"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": "10.1007/s10207-026-01326-x",
+  "arxiv": "2608.27511",
+  "url": "https://doi.org/10.1007/s10207-026-01326-x",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "singh2024leveraging",
+  "title": "LEVERAGING eBPF FOR RUNTIME SECURITY",
+  "authors": [
+   "Neeraj Kr Singh",
+   "Shruti Arya",
+   "Abhishek Jain"
+  ],
+  "year": 2024,
+  "venue": "Journal of Analysis and Computations",
+  "doi": "10.30696/jac.xviii.1.2024.397-406",
+  "arxiv": null,
+  "url": "https://doi.org/10.30696/jac.xviii.1.2024.397-406",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "gwak2023container",
+  "title": "Container Instrumentation and Enforcement System for Runtime Security of Kubernetes Platform with eBPF",
+  "authors": [
+   "Songi Gwak",
+   "Thien-Phuc Doan",
+   "Souhwan Jung"
+  ],
+  "year": 2023,
+  "venue": "Intelligent Automation & Soft Computing",
+  "doi": "10.32604/iasc.2023.039565",
+  "arxiv": null,
+  "url": "https://doi.org/10.32604/iasc.2023.039565",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sen2026relevance",
+  "title": "The Relevance and Applications of eBPF and XDP in Modern Network Security and Observability Systems",
+  "authors": [
+   "Shouvik Sen",
+   "Rajdeep Das",
+   "Indrajit De"
+  ],
+  "year": 2026,
+  "venue": "2026 IEEE Guwahati Subsection Conference (GCON)",
+  "doi": "10.1109/gcon69192.2026.11648398",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/gcon69192.2026.11648398",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "alti2026engineering",
+  "title": "Engineering Real-Time Observability and Kernel-Level Security in Microservices via eBPF-Driven Analytics",
+  "authors": [
+   "Balarama Krishna Alti"
+  ],
+  "year": 2026,
+  "venue": "Journal of Intelligent Decision Making and Information Science",
+  "doi": "10.59543/jidmis.v3.847",
+  "arxiv": null,
+  "url": "https://doi.org/10.59543/jidmis.v3.847",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "jia2023programmable",
+  "title": "Programmable System Call Security with eBPF",
+  "authors": [
+   "Jinghao Jia",
+   "YiFei Zhu",
+   "Dan Williams",
+   "Andrea Arcangeli",
+   "Claudio Canella",
+   "Hubertus Franke",
+   "Tobin Feldman-Fitzthum",
+   "Dimitrios Skarlatos",
+   "Daniel Gruss",
+   "Tianyin Xu"
+  ],
+  "year": 2023,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2302.10366",
+  "arxiv": "2302.10366",
+  "url": "https://doi.org/10.48550/arxiv.2302.10366",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "galletta2026enforcement",
+  "title": "Enforcement of In-Kernel Stateful Security Policies via eBPF",
+  "authors": [
+   "Letterio Galletta"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2609.13930",
+  "url": "https://arxiv.org/abs/2609.13930",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "hartwig2026inline",
+  "title": "Inline Security Enforcement for Containers Using eBPF",
+  "authors": [
+   "Axel Hartwig",
+   "Peter Sergo"
+  ],
+  "year": 2026,
+  "venue": "Lund University Publications Student Papers (Lund University)",
+  "doi": null,
+  "arxiv": null,
+  "url": "https://lup.lub.lu.se/student-papers/record/9232746",
+  "verified_by": "url-200+title"
+ },
+ {
+  "key": "chen2026ebpf",
+  "title": "eBPF Security in the Wild: Structural Concentration, Failure Mechanisms, and Discovery Gaps",
+  "authors": [
+   "Bai-Hong Chen",
+   "Ming Hua",
+   "Wei-Feng Pan",
+   "Tian Xie",
+   "Xiao-Jun Qi",
+   "Wen Li"
+  ],
+  "year": 2026,
+  "venue": "arXiv.org",
+  "doi": "10.48550/arxiv.2609.26254",
+  "arxiv": "2609.26254",
+  "url": "https://doi.org/10.48550/arxiv.2609.26254",
+  "verified_by": "doi.org-handle"
+ }
+]

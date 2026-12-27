@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Security of eBPF-Based Observability and Enforcement in Linux: A Systematization of Knowledge and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper examines the security implications of using extended Berkeley Packet Filter (eBPF) for observability and enforcement on Linux, a topic that has become more relevant as containerized and cloud-native workloads grow. A rapid literature review was carried out, searching major scholarly databases with focused terms and filtering for relevance, which produced fourteen peer-reviewed studies that together describe the current state of eBPF-based security. The selected studies were grouped into three principal categories: (1) dynamic confinement and observability frameworks that combine eBPF with traditional kernel primitives; (2) real-time intrusion detection and policy enforcement engines that use eBPF's in-kernel execution; and (3) systematic surveys that map eBPF's cybersecurity potential across networking, container, and microservice contexts. Across these categories, several open challenges appear, such as the need for formal verification of eBPF programs, mitigation of stateful policy-enforcement vulnerabilities, and the creation of standardized evaluation methods. The paper concludes that eBPF provides powerful, low-overhead security capabilities, but widespread adoption will depend on addressing these gaps to deliver robust, provable protection for modern Linux deployments.
+keywords:
+  - ebpf
+  - observability
+  - enforcement
+  - linux kernel
+  - security
+  - container
+  - zero-trust
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-07
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of
+url: https://github.com/aarushg/research-papers/tree/main/papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of
