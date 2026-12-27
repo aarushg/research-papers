@@ -19,7 +19,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | ---: | --- | --- | --- | --- | --- |
 | 2026 | Adversarial Attacks on Deep Learning Malware Classifiers: A Systematic Review and Future Directions | Preprint (independent research) | [PDF](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/paper.pdf) | — | [code](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/) |
 | 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
-| 2026 | Security of eBPF-Based Observability and Enforcement in Linux: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of/paper.pdf) | — | [code](papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of/) |
+| 2026 | Security of eBPF-Based Observability and Enforcement in Linux: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of/paper.pdf) | [10.5281/zenodo.25679829](https://doi.org/10.5281/zenodo.25679829) | [code](papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of/) |
 | 2026 | Ransomware Detection and Recovery Strategies for Enterprise Backups: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review/paper.pdf) | [10.5281/zenodo.25641657](https://doi.org/10.5281/zenodo.25641657) | [code](papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review/) |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
 | 2026 | Secrets Management in CI/CD Pipelines: A Systematic Review of Practices and Credential Leakage Challenges | Preprint (independent research) | [PDF](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/paper.pdf) | [10.5281/zenodo.25436675](https://doi.org/10.5281/zenodo.25436675) | [code](papers/secrets-management-in-ci-cd-pipelines-a-systematic-review-of-practices-and-credential/) |
@@ -122,7 +122,7 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
 <details>
 <summary><strong>2026 · Security of eBPF-Based Observability and Enforcement in Linux: A Systematization of Knowledge and Open Challenges</strong></summary>
 
-**Preprint (independent research)**
+**Preprint (independent research)** · DOI: [10.5281/zenodo.25679829](https://doi.org/10.5281/zenodo.25679829)
 
 This paper examines the security implications of using extended Berkeley Packet Filter (eBPF) for observability and enforcement on Linux, a topic that has become more relevant as containerized and cloud-native workloads grow. A rapid literature review was carried out, searching major scholarly databases with focused terms and filtering for relevance, which produced fourteen peer-reviewed studies that together describe the current state of eBPF-based security. The selected studies were grouped into three principal categories: (1) dynamic confinement and observability frameworks that combine eBPF with traditional kernel primitives; (2) real-time intrusion detection and policy enforcement engines that use eBPF's in-kernel execution; and (3) systematic surveys that map eBPF's cybersecurity potential across networking, container, and microservice contexts. Across these categories, several open challenges appear, such as the need for formal verification of eBPF programs, mitigation of stateful policy-enforcement vulnerabilities, and the creation of standardized evaluation methods. The paper concludes that eBPF provides powerful, low-overhead security capabilities, but widespread adoption will depend on addressing these gaps to deliver robust, provable protection for modern Linux deployments.
 
@@ -150,7 +150,8 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   title = {Security of eBPF-Based Observability and Enforcement in Linux: A Systematization of Knowledge and Open Challenges},
   year = {2026},
   howpublished = {Preprint (independent research)},
-  url = {papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of/paper.pdf}
+  doi = {10.5281/zenodo.25679829},
+  url = {https://doi.org/10.5281/zenodo.25679829}
 }
 ```
 
@@ -943,4 +944,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 27 Dec 2026 01:23 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 27 Dec 2026 01:24 PM (Asia/Kolkata).

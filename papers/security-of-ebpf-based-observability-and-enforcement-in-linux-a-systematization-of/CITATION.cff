@@ -24,3 +24,6 @@ version: 1.0.0
 date-released: 2026-12-07
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of
 url: https://github.com/aarushg/research-papers/tree/main/papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25679829"
