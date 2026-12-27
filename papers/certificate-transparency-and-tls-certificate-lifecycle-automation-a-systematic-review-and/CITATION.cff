@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Certificate Transparency and TLS Certificate Lifecycle Automation: A Systematic Review and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper surveys the emerging field of certificate transparency and automated TLS certificate lifecycle management, a domain critical to sustaining secure, resilient digital infrastructures. By conducting a rapid review of thirteen peer-reviewed works identified through targeted search queries across arXiv, Crossref, OpenAlex, and Semantic Scholar, the study synthesizes prevailing practices, architectural patterns, and policy frameworks. The literature is organized into three principal categories: (1) enterprise-scale automation frameworks leveraging ACME and cloud-native APIs, (2) policy-driven Kubernetes-centric solutions that embed zero-trust principles, and (3) monitoring and discovery architectures that expose systemic gaps in current transparency mechanisms. Across these categories, the review highlights persistent open challenges, including the integration of automated certificate authorities with existing PKI governance, the scalability of log-based transparency for large-scale deployments, and the alignment of automated renewal processes with regulatory compliance. The takeaway is that while automation has matured, achieving comprehensive, trust-worthy certificate lifecycle management demands coordinated advances in policy, tooling, and transparency standards.
+keywords:
+  - certificate lifecycle management
+  - automation
+  - tls
+  - enterprise
+  - acme
+  - let's encrypt
+  - certificate renewal
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-08
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/certificate-transparency-and-tls-certificate-lifecycle-automation-a-systematic-review-and
+url: https://github.com/aarushg/research-papers/tree/main/papers/certificate-transparency-and-tls-certificate-lifecycle-automation-a-systematic-review-and

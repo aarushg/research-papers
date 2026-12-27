@@ -19,6 +19,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | ---: | --- | --- | --- | --- | --- |
 | 2026 | Adversarial Attacks on Deep Learning Malware Classifiers: A Systematic Review and Future Directions | Preprint (independent research) | [PDF](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/paper.pdf) | — | [code](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/) |
 | 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
+| 2026 | Certificate Transparency and TLS Certificate Lifecycle Automation: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/certificate-transparency-and-tls-certificate-lifecycle-automation-a-systematic-review-and/paper.pdf) | — | [code](papers/certificate-transparency-and-tls-certificate-lifecycle-automation-a-systematic-review-and/) |
 | 2026 | Security of eBPF-Based Observability and Enforcement in Linux: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of/paper.pdf) | [10.5281/zenodo.25679829](https://doi.org/10.5281/zenodo.25679829) | [code](papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of/) |
 | 2026 | Ransomware Detection and Recovery Strategies for Enterprise Backups: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review/paper.pdf) | [10.5281/zenodo.25641657](https://doi.org/10.5281/zenodo.25641657) | [code](papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review/) |
 | 2026 | Side-Channel Attacks on Shared Cloud Infrastructure: A Systematization of Knowledge and Mitigation Strategies | Preprint (independent research) | [PDF](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/paper.pdf) | [10.5281/zenodo.24846968](https://doi.org/10.5281/zenodo.24846968) | [code](papers/side-channel-attacks-on-shared-cloud-infrastructure-a-systematization-of-knowledge-and/) |
@@ -115,6 +116,42 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.25302881},
   url = {https://doi.org/10.5281/zenodo.25302881}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Certificate Transparency and TLS Certificate Lifecycle Automation: A Systematic Review and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This paper surveys the emerging field of certificate transparency and automated TLS certificate lifecycle management, a domain critical to sustaining secure, resilient digital infrastructures. By conducting a rapid review of thirteen peer-reviewed works identified through targeted search queries across arXiv, Crossref, OpenAlex, and Semantic Scholar, the study synthesizes prevailing practices, architectural patterns, and policy frameworks. The literature is organized into three principal categories: (1) enterprise-scale automation frameworks leveraging ACME and cloud-native APIs, (2) policy-driven Kubernetes-centric solutions that embed zero-trust principles, and (3) monitoring and discovery architectures that expose systemic gaps in current transparency mechanisms. Across these categories, the review highlights persistent open challenges, including the integration of automated certificate authorities with existing PKI governance, the scalability of log-based transparency for large-scale deployments, and the alignment of automated renewal processes with regulatory compliance. The takeaway is that while automation has matured, achieving comprehensive, trust-worthy certificate lifecycle management demands coordinated advances in policy, tooling, and transparency standards.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This paper examined the current state of certificate transparency and TLS certificate lifecycle automation, synthesizing evidence from thirteen peer-reviewed works that survived rigorous relevance filtering.
+
+**What was done, and what was found.** This paper surveys the emerging field of certificate transparency and automated TLS certificate lifecycle management, a domain critical to sustaining secure, resilient digital infrastructures. By conducting a rapid review of thirteen peer-reviewed works identified through targeted search queries across arXiv, Crossref, OpenAlex, and Semantic Scholar, the study synthesizes prevailing practices, architectural patterns, and policy frameworks. The literature is organized into three principal categories: (1) enterprise-scale automation frameworks leveraging ACME and cloud-native APIs, (2) policy-driven Kubernetes-centric solutions that embed zero-trust principles, and (3) monitoring and discovery architectures that expose systemic gaps in current transparency mechanisms. Across these categories, the review highlights persistent open challenges, including the integration of automated certificate authorities with existing PKI governance, the scalability of log-based transparency for large-scale deployments, and the alignment of automated renewal processes with regulatory compliance.
+
+**Why it matters.** The reviewed evidence indicates that automated certificate lifecycle management frameworks, such as those employing the ACME protocol with Let's Encrypt, can substantially reduce operational risk by eliminating manual renewal processes and associated outages, as demonstrated in enterprise deployments and in IBM Sterling environments . These frameworks provide policy-driven renewal workflows, monitoring capabilities, and governance structures that align with zero-trust principles, particularly in cloud-native contexts where Kubernetes integration enables mutual TLS enforcement.
+
+**Limitations and open questions.** The scope of this literature review is constrained by the methodological choices adopted during the evidence gathering phase, which inevitably introduce several limitations that must be acknowledged. First, the systematic search was confined to freely accessible public APIs—specifically those of arXiv, Crossref, OpenAlex, and Semantic Scholar—thereby excluding potentially relevant works indexed exclusively in subscription-based repositories or proprietary databases; this restriction may have introduced a publication bias toward open-access venues and a recency bias toward more recent, freely available studies.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{certificatetransparencyandtlscertificatelifecycleautomationasystematicreviewand,
+  author = {Gupta, Aarush},
+  title = {Certificate Transparency and TLS Certificate Lifecycle Automation: A Systematic Review and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/certificate-transparency-and-tls-certificate-lifecycle-automation-a-systematic-review-and/paper.pdf}
 }
 ```
 
@@ -944,4 +981,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 27 Dec 2026 01:24 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 28 Dec 2026 12:36 AM (Asia/Kolkata).

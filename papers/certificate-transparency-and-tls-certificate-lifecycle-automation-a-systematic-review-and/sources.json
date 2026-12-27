@@ -1,0 +1,190 @@
+[
+ {
+  "key": "sheri2025enterprise",
+  "title": "Enterprise-Scale SSL/TLS Automation Using Let\u2019s Encrypt: A Practical Framework for Certificate Lifecycle Management",
+  "authors": [
+   "Usha Rani Sheri",
+   "VasanthRao Jadav"
+  ],
+  "year": 2025,
+  "venue": "2025 International Conference on Computer and Applications (ICCA)",
+  "doi": "10.1109/icca66035.2025.11430913",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/icca66035.2025.11430913",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "akuthota2023automating",
+  "title": "Automating Certificate Renewal in IBM Sterling Environments: A Framework for Secure, Scalable, and Policy-Compliant Lifecycle Management",
+  "authors": [
+   "Raghavendar Akuthota"
+  ],
+  "year": 2023,
+  "venue": "Journal of recent trends in computer science and engineering.",
+  "doi": "10.70589/jrtcse.2023.2.10",
+  "arxiv": null,
+  "url": "https://doi.org/10.70589/jrtcse.2023.2.10",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "soma2026automating",
+  "title": "Automating SSL/TLS Certificate Lifecycle Management in Enterprise Environments: A Framework for Eliminating Expiration Risk at Scale",
+  "authors": [
+   "Uday Kumar Soma"
+  ],
+  "year": 2026,
+  "venue": "Journal of Information Systems Engineering & Management",
+  "doi": "10.5281/zenodo.21478536",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.21478536",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "kolluri2025automated",
+  "title": "Automated Certificate Lifecycle Management Framework for SAP Landscapes: A Technical Implementation Guide",
+  "authors": [
+   "Srinivas Kolluri"
+  ],
+  "year": 2025,
+  "venue": "European Journal of Computer Science and Information Technology",
+  "doi": "10.37745/ejcsit.2013/vol13n46137148",
+  "arxiv": null,
+  "url": "https://doi.org/10.37745/ejcsit.2013/vol13n46137148",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "shaik2025automated",
+  "title": "Automated TLS certificate lifecycle management: A policy-driven framework for kubernetes security hardening",
+  "authors": [
+   "Nawazpasha Shaik"
+  ],
+  "year": 2025,
+  "venue": "Global Journal of Engineering and Technology Advances",
+  "doi": "10.5281/zenodo.17760842",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.17760842",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "shaik2025automatedb",
+  "title": "Automated TLS certificate lifecycle management: A policy-driven framework for kubernetes security hardening",
+  "authors": [
+   "Nawazpasha Shaik"
+  ],
+  "year": 2025,
+  "venue": "Global Journal of Engineering and Technology Advances",
+  "doi": "10.30574/gjeta.2025.23.1.0110",
+  "arxiv": null,
+  "url": "https://doi.org/10.30574/gjeta.2025.23.1.0110",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "simanjuntak2026development",
+  "title": "Development of Web Application for Certificate Automation using Cloudflare DNS API and ZeroSSL",
+  "authors": [
+   "Fredian Simanjuntak",
+   "Gary Happydinata`",
+   "Herman Herman"
+  ],
+  "year": 2026,
+  "venue": "Mobile and Forensics",
+  "doi": "10.12928/mf.v8i2.15016",
+  "arxiv": null,
+  "url": "https://doi.org/10.12928/mf.v8i2.15016",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "turuntaev2026reducing",
+  "title": "Reducing \u201cUnknown Certificate\u201d Risk at Scale: A Comparative Evaluation of TLS Certificate Discovery Architectures",
+  "authors": [
+   "Vasilii Turuntaev"
+  ],
+  "year": 2026,
+  "venue": "International Journal of Computer (IJC)",
+  "doi": null,
+  "arxiv": null,
+  "url": "https://ijcjournal.org/InternationalJournalOfComputer/article/view/2485",
+  "verified_by": "url-200+title"
+ },
+ {
+  "key": "tolvanen2026automated",
+  "title": "Automated X.509 certificate management system : An Implementation Study",
+  "authors": [
+   "Samuli Tolvanen"
+  ],
+  "year": 2026,
+  "venue": "Tampere University Institutional Repository (Tampere University)",
+  "doi": null,
+  "arxiv": null,
+  "url": "https://trepo.tuni.fi/handle/10024/240523",
+  "verified_by": "url-200+title"
+ },
+ {
+  "key": "dong2025data",
+  "title": "Data-Driven Analysis of Key and Certificate Management for Networked Systems",
+  "authors": [
+   "Hongying Dong"
+  ],
+  "year": 2025,
+  "venue": "Libra",
+  "doi": "10.18130/h6ev-h371",
+  "arxiv": null,
+  "url": "https://doi.org/10.18130/h6ev-h371",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "khan2020attack",
+  "title": "Attack-Resilient TLS Certificate Transparency",
+  "authors": [
+   "Salabat Khan",
+   "Liehuang Zhu",
+   "Zijian Zhang",
+   "Mussadiq Abdul Rahim",
+   "Khalid Khan",
+   "Meng Li"
+  ],
+  "year": 2020,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2020.2996997",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/access.2020.2996997",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "newman2023reducing",
+  "title": "Reducing Trust in Automated Certificate Authorities via Proofs-of-Authentication",
+  "authors": [
+   "Zachary Newman"
+  ],
+  "year": 2023,
+  "venue": "arXiv.org",
+  "doi": "10.48550/arxiv.2307.08201",
+  "arxiv": "2307.08201",
+  "url": "https://doi.org/10.48550/arxiv.2307.08201",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "winfield2021ieee",
+  "title": "IEEE P7001: A Proposed Standard on Transparency",
+  "authors": [
+   "Alan F. T. Winfield",
+   "Serena Booth",
+   "Louise A. Dennis",
+   "Takashi Egawa",
+   "Helen Hastie",
+   "Naomi Jacobs",
+   "Roderick I. Muttram",
+   "Joanna I. Olszewska",
+   "Fahimeh Rajabiyazdi",
+   "Andreas Theodorou",
+   "Mark A. Underwood",
+   "Robert H. Wortham"
+  ],
+  "year": 2021,
+  "venue": "Frontiers in Robotics and AI",
+  "doi": "10.3389/frobt.2021.665729",
+  "arxiv": null,
+  "url": "https://doi.org/10.3389/frobt.2021.665729",
+  "verified_by": "crossref-doi"
+ }
+]
