@@ -19,6 +19,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 | ---: | --- | --- | --- | --- | --- |
 | 2026 | Adversarial Attacks on Deep Learning Malware Classifiers: A Systematic Review and Future Directions | Preprint (independent research) | [PDF](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/paper.pdf) | — | [code](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/) |
 | 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
+| 2026 | Watermarking and Provenance of AI-Generated Content: A Systematic Review of Techniques, Challenges, and Future Directions | Preprint (independent research) | [PDF](papers/watermarking-and-provenance-of-ai-generated-content-a-systematic-review-of-techniques/paper.pdf) | — | [code](papers/watermarking-and-provenance-of-ai-generated-content-a-systematic-review-of-techniques/) |
 | 2026 | Certificate Transparency and TLS Certificate Lifecycle Automation: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/certificate-transparency-and-tls-certificate-lifecycle-automation-a-systematic-review-and/paper.pdf) | [10.5281/zenodo.25695734](https://doi.org/10.5281/zenodo.25695734) | [code](papers/certificate-transparency-and-tls-certificate-lifecycle-automation-a-systematic-review-and/) |
 | 2026 | Security of eBPF-Based Observability and Enforcement in Linux: A Systematization of Knowledge and Open Challenges | Preprint (independent research) | [PDF](papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of/paper.pdf) | [10.5281/zenodo.25679829](https://doi.org/10.5281/zenodo.25679829) | [code](papers/security-of-ebpf-based-observability-and-enforcement-in-linux-a-systematization-of/) |
 | 2026 | Ransomware Detection and Recovery Strategies for Enterprise Backups: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review/paper.pdf) | [10.5281/zenodo.25641657](https://doi.org/10.5281/zenodo.25641657) | [code](papers/ransomware-detection-and-recovery-strategies-for-enterprise-backups-a-systematic-review/) |
@@ -116,6 +117,42 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   howpublished = {Preprint (independent research)},
   doi = {10.5281/zenodo.25302881},
   url = {https://doi.org/10.5281/zenodo.25302881}
+}
+```
+
+</details>
+<details>
+<summary><strong>2026 · Watermarking and Provenance of AI-Generated Content: A Systematic Review of Techniques, Challenges, and Future Directions</strong></summary>
+
+**Preprint (independent research)**
+
+This paper reviews the emerging field of watermarking and provenance for artificial-intelligence-generated content, a domain of growing importance as generative models produce increasingly realistic text, images, audio, and video. A rapid literature search across arXiv, Crossref, OpenAlex, and Semantic Scholar yielded fourteen relevant works after verification and relevance filtering, encompassing both technical watermarking schemes and governance frameworks. The review identifies three principal categories: (1) algorithmic watermarking techniques that embed imperceptible signals for authenticity verification; (2) provenance-based approaches that combine metadata, digital signatures, and trusted-execution environments; and (3) hybrid defense-in-depth frameworks that integrate multiple evidence sources to counteract adversarial manipulation. Key open challenges include robustness against editing and compression, cross-modal generalization, cultural and linguistic bias in watermark detectability, and the lack of standardized evaluation metrics. The takeaway is that while watermarking and provenance technologies are advancing rapidly, a coordinated, standards-driven approach is essential to ensure reliable attribution, accountability, and trust in AI-generated media.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This paper systematically reviews the current landscape of watermarking and provenance techniques for AI-generated content, drawing on fourteen peer-reviewed studies that cover text, image, audio, video, and code.
+
+**What was done, and what was found.** This paper reviews the emerging field of watermarking and provenance for artificial-intelligence-generated content, a domain of growing importance as generative models produce increasingly realistic text, images, audio, and video. A rapid literature search across arXiv, Crossref, OpenAlex, and Semantic Scholar yielded fourteen relevant works after verification and relevance filtering, encompassing both technical watermarking schemes and governance frameworks. The review identifies three principal categories: (1) algorithmic watermarking techniques that embed imperceptible signals for authenticity verification; (2) provenance-based approaches that combine metadata, digital signatures, and trusted-execution environments; and (3) hybrid defense-in-depth frameworks that integrate multiple evidence sources to counteract adversarial manipulation. Key open challenges include robustness against editing and compression, cross-modal generalization, cultural and linguistic bias in watermark detectability, and the lack of standardized evaluation metrics.
+
+**Why it matters.** The reviewed evidence indicates that watermarking remains the most tractable technical approach for establishing provenance of AI-generated content, yet its effectiveness is highly contingent on the modality, compression level, and adversarial editing applied to the content.
+
+**Limitations and open questions.** The present systematic review, comprehensive within the constraints of the available literature, has several methodological limitations that warrant explicit acknowledgment. First, the search strategy was confined to free public APIs (arXiv, Crossref, OpenAlex, Semantic Scholar) and relied exclusively on abstract text, thereby excluding potentially relevant studies indexed in subscription-based repositories or those whose full content is not publicly accessible; this restriction may have introduced a publication bias toward works that are openly available and could skew the representation of watermarking techniques that are proprietary or unpublished.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{watermarkingandprovenanceofaigeneratedcontentasystematicreviewoftechniques,
+  author = {Gupta, Aarush},
+  title = {Watermarking and Provenance of AI-Generated Content: A Systematic Review of Techniques, Challenges, and Future Directions},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/watermarking-and-provenance-of-ai-generated-content-a-systematic-review-of-techniques/paper.pdf}
 }
 ```
 
@@ -982,4 +1019,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 28 Dec 2026 12:37 AM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 29 Dec 2026 09:06 PM (Asia/Kolkata).

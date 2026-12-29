@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Watermarking and Provenance of AI-Generated Content: A Systematic Review of Techniques, Challenges, and Future Directions"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper reviews the emerging field of watermarking and provenance for artificial-intelligence-generated content, a domain of growing importance as generative models produce increasingly realistic text, images, audio, and video. A rapid literature search across arXiv, Crossref, OpenAlex, and Semantic Scholar yielded fourteen relevant works after verification and relevance filtering, encompassing both technical watermarking schemes and governance frameworks. The review identifies three principal categories: (1) algorithmic watermarking techniques that embed imperceptible signals for authenticity verification; (2) provenance-based approaches that combine metadata, digital signatures, and trusted-execution environments; and (3) hybrid defense-in-depth frameworks that integrate multiple evidence sources to counteract adversarial manipulation. Key open challenges include robustness against editing and compression, cross-modal generalization, cultural and linguistic bias in watermark detectability, and the lack of standardized evaluation metrics. The takeaway is that while watermarking and provenance technologies are advancing rapidly, a coordinated, standards-driven approach is essential to ensure reliable attribution, accountability, and trust in AI-generated media.
+keywords:
+  - watermarking
+  - provenance
+  - authenticity
+  - ai-generated content
+  - deepfake
+  - llm
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-09
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/watermarking-and-provenance-of-ai-generated-content-a-systematic-review-of-techniques
+url: https://github.com/aarushg/research-papers/tree/main/papers/watermarking-and-provenance-of-ai-generated-content-a-systematic-review-of-techniques

@@ -1,0 +1,230 @@
+[
+ {
+  "key": "sengupta2026authenticity",
+  "title": "Authenticity Debt and the Synthetic Content Threat Landscape: A Layered Framework for Trust, Provenance, and IP Governance in the Generative AI Era",
+  "authors": [
+   "Shubhashis Sengupta",
+   "Benjamin McCarty",
+   "Milind Savagaonkar",
+   "Rhine Andotra"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2606.00621",
+  "url": "https://arxiv.org/abs/2606.00621",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "kim2026research",
+  "title": "Research on Watermarking Technologies for Authenticity Verification of AI-Generated Content",
+  "authors": [
+   "Yu Jin Kim",
+   "Seo Hyun Han",
+   "Min Seong Kim",
+   "Ki Hyun Jung"
+  ],
+  "year": 2026,
+  "venue": "Asia-pacific Journal of Convergent Research Interchange",
+  "doi": "10.47116/apjcri.2026.07.03",
+  "arxiv": null,
+  "url": "https://doi.org/10.47116/apjcri.2026.07.03",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "xuandong2024provable",
+  "title": "Provable Robust Watermarking for AI-Generated Text",
+  "authors": [
+   "Zhao, Xuandong",
+   "Prabhanjan Ananth",
+   "Lei Li",
+   "Yuxiang Wang"
+  ],
+  "year": 2024,
+  "venue": "International Conference on Learning Representations",
+  "doi": "10.48550/arxiv.2306.17439",
+  "arxiv": "2306.17439",
+  "url": "https://doi.org/10.48550/arxiv.2306.17439",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "bhusari2026hybrid",
+  "title": "A Hybrid Framework for AI-Generated Media Authentication: Content Provenance, Invisible Watermarking and Deep Learning Forensics",
+  "authors": [
+   "Shivam Bhusari",
+   "Dr Jitendra Musale",
+   "Rutuja Binawade",
+   "Anshul Gawai",
+   "Prajwal Kherade"
+  ],
+  "year": 2026,
+  "venue": "SSRN Electronic Journal",
+  "doi": "10.2139/ssrn.7642294",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7642294",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "kandati2026detection",
+  "title": "From Detection to Provenance: A Deterministic Architecture for Authenticating AI Generated Content",
+  "authors": [
+   "Bharath Kandati"
+  ],
+  "year": 2026,
+  "venue": "International Journal of Artificial Intelligence, Data Science, and Machine Learning",
+  "doi": "10.63282/3050-9262.ijaidsml-v7i1p139",
+  "arxiv": null,
+  "url": "https://doi.org/10.63282/3050-9262.ijaidsml-v7i1p139",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "zhao2025watermarking",
+  "title": "SoK: Watermarking for AI-Generated Content",
+  "authors": [
+   "Xuandong Zhao",
+   "Sam Gunn",
+   "Miranda Christ",
+   "Jaiden Fairoze",
+   "Andres Fabrega",
+   "Nicholas Carlini",
+   "Sanjam Garg",
+   "Sanghyun Hong",
+   "Milad Nasr",
+   "Florian Tramer",
+   "Somesh Jha",
+   "Lei Li"
+  ],
+  "year": 2025,
+  "venue": "IEEE Symposium on Security and Privacy (S&P)",
+  "doi": "10.1109/sp61157.2025.00178",
+  "arxiv": "2411.18479",
+  "url": "https://doi.org/10.1109/sp61157.2025.00178",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "fauzi2026trust",
+  "title": "Trust Adaptive Provenance Watermarking for Synthetic News Broadcasting",
+  "authors": [
+   "Sabil Maulana Fauzi",
+   "Muhammad Syaeful Yusuf",
+   "Qolbinisa Qolbinisa"
+  ],
+  "year": 2026,
+  "venue": "Bridging of Emerging AI and Media Broadcasting (BEAM)",
+  "doi": "10.68012/beam.v2i1.265",
+  "arxiv": null,
+  "url": "https://doi.org/10.68012/beam.v2i1.265",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "kumar2024watermark",
+  "title": "AI Watermark Robustness: Evaluating Methods to Identify AI-Generated Content After Editing or Compression",
+  "authors": [
+   "Rohit Kumar",
+   "Swarna Verma",
+   "Deepanshu Mittal",
+   "Armaan Singh"
+  ],
+  "year": 2024,
+  "venue": "International Journal of Research and Review in Applied Science Humanities and Technology",
+  "doi": "10.71143/qrzzwv89",
+  "arxiv": null,
+  "url": "https://doi.org/10.71143/qrzzwv89",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "nemecek2026gets",
+  "title": "Who Gets Flagged? The Pluralistic Evaluation Gap in AI Content Watermarking",
+  "authors": [
+   "Alexander Nemecek",
+   "Osama Zafar",
+   "Yuqiao Xu",
+   "Wenbiao Li",
+   "Erman Ayday"
+  ],
+  "year": 2026,
+  "venue": "Proceedings of the AAAI Symposium Series",
+  "doi": "10.1609/aaaiss.v10i1.43530",
+  "arxiv": "2604.13776",
+  "url": "https://doi.org/10.1609/aaaiss.v10i1.43530",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "silva2026watermarking",
+  "title": "AI Watermarking, Digital Provenance, and FieldID: An Industry and Technical Assessment of Synthetic-Content Trust",
+  "authors": [
+   "Ivan Silva"
+  ],
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.21909032",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.21909032",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "dixit2026multimodal",
+  "title": "Multimodal AI-Watermarking for Protecting Generative Content in Metaverse Interactions",
+  "authors": [
+   "Ashish Dixit",
+   "Avadhesh Kumar Gupta",
+   "Sandeep Saxena",
+   "Divya Midhunchakkaravarthy",
+   "Deepak Gupta"
+  ],
+  "year": 2026,
+  "venue": "Metaverse",
+  "doi": "10.54517/m8436",
+  "arxiv": null,
+  "url": "https://doi.org/10.54517/m8436",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "nataala2026level",
+  "title": "AST-Level Semantic Watermarking Framework for AI-Generated Code: Robust Provenance Attribution via Structural Invariants",
+  "authors": [
+   "Alamin Abubakar Nataala"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.21203/rs.3.rs-10418588/v1",
+  "arxiv": null,
+  "url": "https://doi.org/10.21203/rs.3.rs-10418588/v1",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "das2026security",
+  "title": "A Security-Oriented Blind Audio Watermarking Framework for Provenance Verification of AI-Generated Speech",
+  "authors": [
+   "Argho Deb Das",
+   "Souhardyo Bhattacharjee",
+   "Anamika  Rani Nath"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.7244666",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7244666",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "liu2026implicit",
+  "title": "Implicit Identity Technologies for LLMs: Fingerprinting and Watermarking across Datasets, Models, and Generated Content",
+  "authors": [
+   "Bing Liu",
+   "Shunping Wang",
+   "Yufan Zhu",
+   "Xinyi Yu",
+   "Jing Huang",
+   "Linkang Du",
+   "Hongbin Pei",
+   "Wei Luo"
+  ],
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2605.29245",
+  "url": "https://arxiv.org/abs/2605.29245",
+  "verified_by": "arxiv-id"
+ }
+]
