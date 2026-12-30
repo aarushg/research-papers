@@ -1,0 +1,221 @@
+[
+ {
+  "key": "lo2022graphsage",
+  "title": "E-GraphSAGE: A Graph Neural Network based Intrusion Detection System for IoT",
+  "authors": [
+   "Wai Weng Lo",
+   "Siamak Layeghy",
+   "Mohanad Sarhan",
+   "Marcus Gallagher",
+   "Marius Portmann"
+  ],
+  "year": 2022,
+  "venue": "IEEE/IFIP Network Operations and Management Symposium (NOMS)",
+  "doi": "10.1109/noms54207.2022.9789878",
+  "arxiv": "2103.16329",
+  "url": "https://doi.org/10.1109/noms54207.2022.9789878",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "gamage2025role",
+  "title": "The Role of Graph Neural Networks, Transformers, and Reinforcement Learning in Network Threat Detection: A Systematic Literature Review",
+  "authors": [
+   "Thilina Prasanga Doremure Gamage",
+   "Jairo A. Gutierrez",
+   "Sayan K. Ray"
+  ],
+  "year": 2025,
+  "venue": "Electronics",
+  "doi": "10.3390/electronics14214163",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/electronics14214163",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "bilot2023graph",
+  "title": "Graph Neural Networks for Intrusion Detection: A Survey",
+  "authors": [
+   "Tristan Bilot",
+   "Nour El Madhoun",
+   "Khaldoun Al Agha",
+   "Anis Zouaoui"
+  ],
+  "year": 2023,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2023.3275789",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/access.2023.3275789",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "zhang2023intrusion",
+  "title": "Intrusion Detection of Industrial Internet-of-Things Based on Reconstructed Graph Neural Networks",
+  "authors": [
+   "Yichi Zhang",
+   "Chunhua Yang",
+   "Keke Huang",
+   "Yonggang Li"
+  ],
+  "year": 2023,
+  "venue": "IEEE Transactions on Network Science and Engineering",
+  "doi": "10.1109/tnse.2022.3184975",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/tnse.2022.3184975",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "naik2026risk",
+  "title": "A Risk-Aware Graph Neural Network Framework for Intrusion Detection and Risk-Aware Routing in Communication Networks",
+  "authors": [
+   "Bukkya Venkataramana Naik",
+   "Purandhar N",
+   "G. Vasundhara Devi",
+   "G. Arun Kumar",
+   "G. B. Renuka"
+  ],
+  "year": 2026,
+  "venue": "2026 International Conference on Secure IoT and Cybersecurity (ICOSICS)",
+  "doi": "10.1109/icosics70095.2026.11746812",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/icosics70095.2026.11746812",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "zhou2022hierarchical",
+  "title": "Hierarchical Adversarial Attacks Against Graph-Neural-Network-Based IoT Network Intrusion Detection System",
+  "authors": [
+   "Xiaokang Zhou",
+   "Wei Liang",
+   "Weimin Li",
+   "Ke Yan",
+   "Shohei Shimizu",
+   "Kevin I-Kai Wang"
+  ],
+  "year": 2022,
+  "venue": "IEEE Internet of Things Journal",
+  "doi": "10.1109/jiot.2021.3130434",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/jiot.2021.3130434",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "taba2026graph",
+  "title": "Graph neural networks for network intrusion detection systems: a comprehensive survey, taxonomy, and empirical evaluation",
+  "authors": [
+   "Mohammad Reza Ismaeli Taba",
+   "Hadi Zare",
+   "Saeed Rakhshani"
+  ],
+  "year": 2026,
+  "venue": "Artificial Intelligence Review",
+  "doi": "10.1007/s10462-026-11683-7",
+  "arxiv": null,
+  "url": "https://doi.org/10.1007/s10462-026-11683-7",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "pujolperich2022unveiling",
+  "title": "Unveiling the potential of Graph Neural Networks for robust Intrusion Detection",
+  "authors": [
+   "David Pujol-Perich",
+   "Jose Suarez-Varela",
+   "Albert Cabellos-Aparicio",
+   "Pere Barlet-Ros"
+  ],
+  "year": 2022,
+  "venue": "ACM SIGMETRICS Performance Evaluation Review",
+  "doi": "10.1145/3543146.3543171",
+  "arxiv": "2107.14756",
+  "url": "https://doi.org/10.1145/3543146.3543171",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "bhoi2025intrusion",
+  "title": "AI INTRUSION DETECTION SYSTEM USING GRAPH NEURAL NETWORKS FOR SOFTWARE DEFINED NETWORKS (SDN)",
+  "authors": [
+   "Upendra Bhoi"
+  ],
+  "year": 2025,
+  "venue": "International Journal of Applied Mathematics",
+  "doi": "10.12732/ijam.v38i12s.1654",
+  "arxiv": null,
+  "url": "https://doi.org/10.12732/ijam.v38i12s.1654",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ghadermazi2025gtae",
+  "title": "GTAE-IDS: Graph Transformer-Based Autoencoder Framework for Real-Time Network Intrusion Detection",
+  "authors": [
+   "Jalal Ghadermazi",
+   "Soumyadeep Hore",
+   "Ankit Shah",
+   "Nathaniel D. Bastian"
+  ],
+  "year": 2025,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "doi": "10.1109/tifs.2025.3557741",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/tifs.2025.3557741",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "lua2025sage",
+  "title": "TE-G-SAGE: Explainable Edge-Aware Graph Neural Networks for Network Intrusion Detection",
+  "authors": [
+   "Riko Lu\u0161a",
+   "Damir Pintar",
+   "Mihaela Vrani\u0107"
+  ],
+  "year": 2025,
+  "venue": "Modelling",
+  "doi": "10.3390/modelling6040165",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/modelling6040165",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "vijay2025intrusion",
+  "title": "Intrusion GNN: Graph Neural Network-Enhanced Network Intrusion Detection System",
+  "authors": [
+   "Guvvabathina Vijay",
+   "Kanakala Mani Bushan Rao",
+   "D. Geethanjali"
+  ],
+  "year": 2025,
+  "venue": "International Conference on Smart Structures and Systems (ICSSS)",
+  "doi": "10.1109/icsss66939.2025.11346447",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/icsss66939.2025.11346447",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "kim2022temporal",
+  "title": "Temporal Patterns Discovery of Evolving Graphs for Graph Neural Network (GNN)-based Anomaly Detection in Heterogeneous Networks",
+  "authors": [
+   "Jongmo Kim",
+   "Kunyoung Kim",
+   "Gi-Yoon Jeon",
+   "Mye M. Sohn"
+  ],
+  "year": 2022,
+  "venue": "Journal of Internet Services and Information Security",
+  "doi": "10.22667/jisis.2022.02.28.072",
+  "arxiv": null,
+  "url": "https://doi.org/10.22667/jisis.2022.02.28.072",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "hua2025privacy",
+  "title": "A privacy preserving intrusion detection framework for IIoT in 6G networks using homomorphic encryption and graph neural networks",
+  "authors": [
+   "Binjie Hua",
+   "Haiyan Xi"
+  ],
+  "year": 2025,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-025-32087-7",
+  "arxiv": null,
+  "url": "https://doi.org/10.1038/s41598-025-32087-7",
+  "verified_by": "crossref-doi"
+ }
+]

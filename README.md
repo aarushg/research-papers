@@ -17,6 +17,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
+| 2026 | Graph Neural Networks for Network Intrusion Detection: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/paper.pdf) | — | [code](papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/) |
 | 2026 | Adversarial Attacks on Deep Learning Malware Classifiers: A Systematic Review and Future Directions | Preprint (independent research) | [PDF](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/paper.pdf) | — | [code](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/) |
 | 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
 | 2026 | Watermarking and Provenance of AI-Generated Content: A Systematic Review of Techniques, Challenges, and Future Directions | Preprint (independent research) | [PDF](papers/watermarking-and-provenance-of-ai-generated-content-a-systematic-review-of-techniques/paper.pdf) | — | [code](papers/watermarking-and-provenance-of-ai-generated-content-a-systematic-review-of-techniques/) |
@@ -48,6 +49,42 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 
 ### Abstracts and BibTeX
+<details>
+<summary><strong>2026 · Graph Neural Networks for Network Intrusion Detection: A Systematic Review and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+Graph neural networks (GNNs) have emerged as a promising paradigm for network intrusion detection, yet their adoption remains fragmented across diverse application domains and methodological approaches. This paper surveys fourteen peer-reviewed studies identified through a rapid literature search of major scholarly indexes, employing query strings that target GNN-based intrusion detection, anomaly detection, and industrial Internet-of-Things contexts. The retained works span three principal categories: (1) GNN architectures tailored to flow-based or graph-reconstructed data, (2) hybrid explainability and risk-aware extensions, and (3) adversarial robustness and privacy-preserving adaptations for IIoT and SDN environments. Across these categories, recurring open challenges include limited labeled data, class imbalance, dynamic graph evolution, and the need for interpretable risk estimates. The synthesis underscores that while GNNs can capture structural dependencies beyond flat feature vectors, practical deployment demands integrated solutions that address data scarcity, real-time constraints, and adversarial resilience. The takeaway is that a unified taxonomy and benchmark framework are essential to accelerate the maturation of GNN-driven intrusion detection systems.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** Graph neural networks have emerged as a key methodological advance for network intrusion detection, allowing exploitation of relational and temporal structures in flow-based data that flat-vector approaches miss.
+
+**What was done, and what was found.** Graph neural networks (GNNs) have emerged as a promising paradigm for network intrusion detection, yet their adoption remains fragmented across diverse application domains and methodological approaches. This paper surveys fourteen peer-reviewed studies identified through a rapid literature search of major scholarly indexes, employing query strings that target GNN-based intrusion detection, anomaly detection, and industrial Internet-of-Things contexts. The retained works span three principal categories: (1) GNN architectures tailored to flow-based or graph-reconstructed data, (2) hybrid explainability and risk-aware extensions, and (3) adversarial robustness and privacy-preserving adaptations for IIoT and SDN environments. Across these categories, recurring open challenges include limited labeled data, class imbalance, dynamic graph evolution, and the need for interpretable risk estimates. The synthesis underscores that while GNNs can capture structural dependencies beyond flat feature vectors, practical deployment demands integrated solutions that address data scarcity, real-time constraints, and adversarial resilience.
+
+**Why it matters.** The evidence reviewed shows that representing network traffic as graphs and applying Graph Neural Network (GNN) learning can capture relational and temporal dependencies that flat feature vectors miss, which improves detection of sophisticated, previously unseen attacks. For instance, E-GraphSAGE shows that adding edge features to a GNN architecture boosts intrusion detection performance in IoT environments , and TE-G-SAGE adds explainability mechanisms that give security analysts interpretable anomaly alerts.
+
+**Limitations and open questions.** Limitations of This Review The systematic literature survey presented herein is constrained by the reliance on freely accessible application programming interfaces, which precluded the inclusion of proprietary or subscription-based databases; consequently, certain peer-reviewed works that are not indexed in the selected free APIs may have been omitted. Moreover, the search strategy was confined to abstract-level metadata, thereby limiting the depth of analysis to the information explicitly stated in abstracts and potentially overlooking nuanced methodological details that are only disclosed in the full texts.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{graphneuralnetworksfornetworkintrusiondetectionasystematicreviewandopen,
+  author = {Gupta, Aarush},
+  title = {Graph Neural Networks for Network Intrusion Detection: A Systematic Review and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/paper.pdf}
+}
+```
+
+</details>
 <details>
 <summary><strong>2026 · Adversarial Attacks on Deep Learning Malware Classifiers: A Systematic Review and Future Directions</strong></summary>
 
@@ -1019,4 +1056,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 29 Dec 2026 09:06 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 30 Dec 2026 02:44 PM (Asia/Kolkata).

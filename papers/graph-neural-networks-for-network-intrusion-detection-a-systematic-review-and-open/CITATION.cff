@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Graph Neural Networks for Network Intrusion Detection: A Systematic Review and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  Graph neural networks (GNNs) have emerged as a promising paradigm for network intrusion detection, yet their adoption remains fragmented across diverse application domains and methodological approaches. This paper surveys fourteen peer-reviewed studies identified through a rapid literature search of major scholarly indexes, employing query strings that target GNN-based intrusion detection, anomaly detection, and industrial Internet-of-Things contexts. The retained works span three principal categories: (1) GNN architectures tailored to flow-based or graph-reconstructed data, (2) hybrid explainability and risk-aware extensions, and (3) adversarial robustness and privacy-preserving adaptations for IIoT and SDN environments. Across these categories, recurring open challenges include limited labeled data, class imbalance, dynamic graph evolution, and the need for interpretable risk estimates. The synthesis underscores that while GNNs can capture structural dependencies beyond flat feature vectors, practical deployment demands integrated solutions that address data scarcity, real-time constraints, and adversarial resilience. The takeaway is that a unified taxonomy and benchmark framework are essential to accelerate the maturation of GNN-driven intrusion detection systems.
+keywords:
+  - graph neural networks
+  - network intrusion detection
+  - survey
+  - NIDS
+  - IoT
+  - anomaly detection
+  - industrial IoT
+  - transformer
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-17
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open
+url: https://github.com/aarushg/research-papers/tree/main/papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open
