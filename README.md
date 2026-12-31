@@ -17,7 +17,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
-| 2026 | Data Poisoning Attacks on Retrieval-Augmented Generation: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/paper.pdf) | — | [code](papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/) |
+| 2026 | Data Poisoning Attacks on Retrieval-Augmented Generation: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.25817880](https://doi.org/10.5281/zenodo.25817880) | [code](papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/) |
 | 2026 | Graph Neural Networks for Network Intrusion Detection: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/paper.pdf) | — | [code](papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/) |
 | 2026 | Adversarial Attacks on Deep Learning Malware Classifiers: A Systematic Review and Future Directions | Preprint (independent research) | [PDF](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/paper.pdf) | — | [code](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/) |
 | 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
@@ -53,7 +53,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 <details>
 <summary><strong>2026 · Data Poisoning Attacks on Retrieval-Augmented Generation: A Systematic Review and Open Challenges</strong></summary>
 
-**Preprint (independent research)**
+**Preprint (independent research)** · DOI: [10.5281/zenodo.25817880](https://doi.org/10.5281/zenodo.25817880)
 
 This paper presents a rapid literature review of data poisoning attacks on retrieval-augmented generation systems, a critical security concern as these systems increasingly underpin knowledge-intensive applications. The analysis identifies three principal attack categories: instance-level poisoning, category-oriented poisoning, and coordinated multi-stage attacks that preserve fluency while manipulating retrieval corpora. Across these categories, the literature reveals persistent gaps: limited evaluation benchmarks, insufficient defenses against multi-adversary scenarios, and a lack of standardized metrics for measuring poisoning impact. The review underscores the urgency of developing robust, interoperable security frameworks and highlights the need for comprehensive threat modeling and defense evaluation to safeguard retrieval-augmented generation deployments.
 
@@ -81,7 +81,8 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   title = {Data Poisoning Attacks on Retrieval-Augmented Generation: A Systematic Review and Open Challenges},
   year = {2026},
   howpublished = {Preprint (independent research)},
-  url = {papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/paper.pdf}
+  doi = {10.5281/zenodo.25817880},
+  url = {https://doi.org/10.5281/zenodo.25817880}
 }
 ```
 

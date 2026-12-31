@@ -23,3 +23,6 @@ version: 1.0.0
 date-released: 2026-12-19
 repository-code: https://github.com/aarushg/research-papers/tree/main/papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open
 url: https://github.com/aarushg/research-papers/tree/main/papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25817880"
