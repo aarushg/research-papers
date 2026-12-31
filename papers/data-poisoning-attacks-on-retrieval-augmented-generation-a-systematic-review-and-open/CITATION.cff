@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Data Poisoning Attacks on Retrieval-Augmented Generation: A Systematic Review and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper presents a rapid literature review of data poisoning attacks on retrieval-augmented generation systems, a critical security concern as these systems increasingly underpin knowledge-intensive applications. The analysis identifies three principal attack categories: instance-level poisoning, category-oriented poisoning, and coordinated multi-stage attacks that preserve fluency while manipulating retrieval corpora. Across these categories, the literature reveals persistent gaps: limited evaluation benchmarks, insufficient defenses against multi-adversary scenarios, and a lack of standardized metrics for measuring poisoning impact. The review underscores the urgency of developing robust, interoperable security frameworks and highlights the need for comprehensive threat modeling and defense evaluation to safeguard retrieval-augmented generation deployments.
+keywords:
+  - data poisoning
+  - retrieval-augmented generation
+  - rag
+  - adversarial attacks
+  - knowledge corpus
+  - benchmark
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-19
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open
+url: https://github.com/aarushg/research-papers/tree/main/papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open

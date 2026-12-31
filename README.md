@@ -17,6 +17,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
+| 2026 | Data Poisoning Attacks on Retrieval-Augmented Generation: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/paper.pdf) | — | [code](papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/) |
 | 2026 | Graph Neural Networks for Network Intrusion Detection: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/paper.pdf) | — | [code](papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/) |
 | 2026 | Adversarial Attacks on Deep Learning Malware Classifiers: A Systematic Review and Future Directions | Preprint (independent research) | [PDF](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/paper.pdf) | — | [code](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/) |
 | 2026 | Explainability Methods for Machine Learning Intrusion Detection Systems: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/paper.pdf) | [10.5281/zenodo.25302881](https://doi.org/10.5281/zenodo.25302881) | [code](papers/explainability-methods-for-machine-learning-intrusion-detection-systems-a-systematic/) |
@@ -49,6 +50,42 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 
 ### Abstracts and BibTeX
+<details>
+<summary><strong>2026 · Data Poisoning Attacks on Retrieval-Augmented Generation: A Systematic Review and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This paper presents a rapid literature review of data poisoning attacks on retrieval-augmented generation systems, a critical security concern as these systems increasingly underpin knowledge-intensive applications. The analysis identifies three principal attack categories: instance-level poisoning, category-oriented poisoning, and coordinated multi-stage attacks that preserve fluency while manipulating retrieval corpora. Across these categories, the literature reveals persistent gaps: limited evaluation benchmarks, insufficient defenses against multi-adversary scenarios, and a lack of standardized metrics for measuring poisoning impact. The review underscores the urgency of developing robust, interoperable security frameworks and highlights the need for comprehensive threat modeling and defense evaluation to safeguard retrieval-augmented generation deployments.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This paper has systematically examined the current landscape of data poisoning attacks against retrieval-augmented generation systems, synthesizing findings from ten rigorously vetted works that span diverse attack modalities, evaluation frameworks, and defensive proposals.
+
+**What was done, and what was found.** This paper presents a rapid literature review of data poisoning attacks on retrieval-augmented generation systems, a critical security concern as these systems increasingly underpin knowledge-intensive applications. The analysis identifies three principal attack categories: instance-level poisoning, category-oriented poisoning, and coordinated multi-stage attacks that preserve fluency while manipulating retrieval corpora. Across these categories, the literature reveals persistent gaps: limited evaluation benchmarks, insufficient defenses against multi-adversary scenarios, and a lack of standardized metrics for measuring poisoning impact. The review underscores the urgency of developing robust, interoperable security frameworks and highlights the need for comprehensive threat modeling and defense evaluation to safeguard retrieval-augmented generation deployments. The review was conducted through a rapid, non-exhaustive search of four freely accessible scholarly indexes: arXiv, Crossref, OpenAlex, and Semantic Scholar.
+
+**Why it matters.** Evidence shows that data poisoning attacks can subvert retrieval-augmented generation (RAG) systems by altering the external knowledge corpus, leading to incorrect or biased outputs. Multiple studies build adversarial documents or metadata to steer recommendation or generation results . Practitioners should treat the integrity of the retrieval database as a first-class security concern. They should implement provenance checks, detect anomalies in inserted documents, and audit metadata transformations regularly. The literature also shows that even edits that preserve semantics can bypass conventional perplexity-based filters.
+
+**Limitations and open questions.** Limitations of This Review The systematic review presented herein is constrained by the inherent limitations of the search strategy employed. First, the literature search was confined to freely accessible APIs (arXiv, Crossref, OpenAlex, Semantic Scholar), thereby excluding potentially relevant studies indexed exclusively in subscription-based databases or proprietary repositories; this restriction may introduce a publication bias toward works that are openly available.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{datapoisoningattacksonretrievalaugmentedgenerationasystematicreviewandopen,
+  author = {Gupta, Aarush},
+  title = {Data Poisoning Attacks on Retrieval-Augmented Generation: A Systematic Review and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/paper.pdf}
+}
+```
+
+</details>
 <details>
 <summary><strong>2026 · Graph Neural Networks for Network Intrusion Detection: A Systematic Review and Open Challenges</strong></summary>
 
@@ -1056,4 +1093,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 30 Dec 2026 02:44 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 31 Dec 2026 06:23 AM (Asia/Kolkata).
