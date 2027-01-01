@@ -1,0 +1,240 @@
+[
+ {
+  "key": "babasaheb2025harnessing",
+  "title": "Towards Harnessing the Power of LLMs for ABAC Policy Mining",
+  "authors": [
+   "More Aayush Babasaheb",
+   "Shamik Sural"
+  ],
+  "year": 2025,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2511.18098",
+  "arxiv": "2511.18098",
+  "url": "https://doi.org/10.48550/arxiv.2511.18098",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "babasaheb2025harnessingb",
+  "title": "Towards Harnessing the Power of LLMs for ABAC Policy Mining",
+  "authors": [
+   "More Aayush Babasaheb",
+   "Shamik Sural"
+  ],
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2511.18098",
+  "url": "https://arxiv.org/abs/2511.18098",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "bai2026fedabac",
+  "title": "FedABAC: Federated Policy Mining and Enforcement for Distributed Attribute-Based Access Control",
+  "authors": [
+   "Sudhir  Kumar Bai",
+   "Advik Sinha",
+   "Barsha Mitra"
+  ],
+  "year": 2026,
+  "venue": "",
+  "doi": "10.2139/ssrn.7284900",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.7284900",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sonune2026laps",
+  "title": "LAPS: LLM-based ABAC Policy Synthesis from Unstructured Text",
+  "authors": [
+   "Pratik Sonune",
+   "Ritwik Rai",
+   "Shamik Sural"
+  ],
+  "year": 2026,
+  "venue": "ACM International Workshop on Security and Privacy Analytics (IWSPA)",
+  "doi": "10.1145/3806007.3810960",
+  "arxiv": null,
+  "url": "https://doi.org/10.1145/3806007.3810960",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sanders2019mining",
+  "title": "Mining least privilege attribute based access control policies",
+  "authors": [
+   "Matthew W Sanders",
+   "Chuan Yue"
+  ],
+  "year": 2019,
+  "venue": "Annual Computer Security Applications Conference",
+  "doi": "10.1145/3359789.3359805",
+  "arxiv": null,
+  "url": "https://doi.org/10.1145/3359789.3359805",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "mahajan2026supervised",
+  "title": "Supervised Learning Based Approach for Mining ABAC Rules from Existing RBAC Enabled Systems",
+  "authors": [
+   "Granthali Sandesh Mahajan",
+   "Jayed Altaf Shaikh",
+   "Naeem Julfikar Shaikh",
+   "Shweta Suresh Kidile"
+  ],
+  "year": 2026,
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "doi": "10.55041/ijsrem68362",
+  "arxiv": null,
+  "url": "https://doi.org/10.55041/ijsrem68362",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "morisset2019framework",
+  "title": "A framework for the extended evaluation of ABAC policies",
+  "authors": [
+   "Charles Morisset",
+   "Tim A. C. Willemse",
+   "Nicola Zannone"
+  ],
+  "year": 2019,
+  "venue": "Cybersecurity",
+  "doi": "10.1186/s42400-019-0024-0",
+  "arxiv": null,
+  "url": "https://doi.org/10.1186/s42400-019-0024-0",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "sun2020policy",
+  "title": "Policy-Engineering Optimization with Visual Representation and Separation-of-Duty Constraints in Attribute-Based Access Control",
+  "authors": [
+   "Wei Sun",
+   "Hui Su",
+   "Huacheng Xie"
+  ],
+  "year": 2020,
+  "venue": "Future Internet",
+  "doi": "10.3390/fi12100164",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/fi12100164",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "osinnii2026attribute",
+  "title": "Attribute-Based Access Control Modelling for Infrastructure as Code with Datalog-Based Formal Verification",
+  "authors": [
+   "Maksym Osinnii"
+  ],
+  "year": 2026,
+  "venue": "Theoretical and Applied Cybersecurity",
+  "doi": "10.20535/tacs.2664-29132026.3.378969",
+  "arxiv": null,
+  "url": "https://doi.org/10.20535/tacs.2664-29132026.3.378969",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "chakraborty2019feasibility",
+  "title": "On the Feasibility of Attribute-Based Access Control Policy Mining",
+  "authors": [
+   "Shuvra Chakraborty",
+   "Ravi Sandhu",
+   "Ram Krishnan"
+  ],
+  "year": 2019,
+  "venue": "IEEE International Conference on Information Reuse and Integration (IRI)",
+  "doi": "10.1109/iri.2019.00047",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/iri.2019.00047",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "batra2025semantically",
+  "title": "Semantically Correct Policy Mining and Enforcement for Attribute Based Access Control",
+  "authors": [
+   "Gunjan Batra",
+   "Samir Talegaon",
+   "Vijayalakshmi Atluri",
+   "Jaideep Vaidya",
+   "Shamik Sural"
+  ],
+  "year": 2025,
+  "venue": "ACM Transactions on Internet Technology",
+  "doi": "10.1145/3736764",
+  "arxiv": null,
+  "url": "https://doi.org/10.1145/3736764",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "bui2025handling",
+  "title": "An Approach for Handling Missing Attribute Values in Attribute-Based Access Control Policy Mining",
+  "authors": [
+   "Thang Bui",
+   "Elliot Shabram",
+   "Anthony Matricia"
+  ],
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2505.01873",
+  "url": "https://arxiv.org/abs/2505.01873",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "bui2025abac",
+  "title": "ABAC Lab: An Interactive Platform for Attribute-based Access Control Policy Analysis, Tools, and Datasets",
+  "authors": [
+   "Thang Bui",
+   "Anthony Matricia",
+   "Emily Contreras",
+   "Ryan Mauvais",
+   "Luis Medina",
+   "Israel Serrano"
+  ],
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "doi": null,
+  "arxiv": "2505.08209",
+  "url": "https://arxiv.org/abs/2505.08209",
+  "verified_by": "arxiv-id"
+ },
+ {
+  "key": "perezharo2024abac",
+  "title": "ABAC Policy Mining through Affiliation Networks and Biclique Analysis",
+  "authors": [
+   "Abner Perez-Haro",
+   "Arturo Diaz-Perez"
+  ],
+  "year": 2024,
+  "venue": "Information",
+  "doi": "10.3390/info15010045",
+  "arxiv": null,
+  "url": "https://doi.org/10.3390/info15010045",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "iyer2018mining",
+  "title": "Mining Positive and Negative Attribute-Based Access Control Policy Rules",
+  "authors": [
+   "Padmavathi Iyer",
+   "Amirreza Masoumzadeh"
+  ],
+  "year": 2018,
+  "venue": "Proceedings of the 23nd ACM on Symposium on Access Control Models and Technologies",
+  "doi": "10.1145/3205977.3205988",
+  "arxiv": null,
+  "url": "https://doi.org/10.1145/3205977.3205988",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "xu2015mining",
+  "title": "Mining Attribute-Based Access Control Policies",
+  "authors": [
+   "Zhongyuan Xu",
+   "Scott D. Stoller"
+  ],
+  "year": 2015,
+  "venue": "IEEE Transactions on Dependable and Secure Computing",
+  "doi": "10.1109/tdsc.2014.2369048",
+  "arxiv": "1306.2401",
+  "url": "https://doi.org/10.1109/tdsc.2014.2369048",
+  "verified_by": "crossref-doi"
+ }
+]

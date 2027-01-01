@@ -17,6 +17,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
+| 2026 | Access Control Policy Mining and Verification in ABAC: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/access-control-policy-mining-and-verification-in-abac-a-systematic-review-and-open/paper.pdf) | — | [code](papers/access-control-policy-mining-and-verification-in-abac-a-systematic-review-and-open/) |
 | 2026 | Data Poisoning Attacks on Retrieval-Augmented Generation: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.25817880](https://doi.org/10.5281/zenodo.25817880) | [code](papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/) |
 | 2026 | Graph Neural Networks for Network Intrusion Detection: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/paper.pdf) | — | [code](papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/) |
 | 2026 | Adversarial Attacks on Deep Learning Malware Classifiers: A Systematic Review and Future Directions | Preprint (independent research) | [PDF](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/paper.pdf) | — | [code](papers/adversarial-attacks-on-deep-learning-malware-classifiers-a-systematic-review-and-future/) |
@@ -50,6 +51,42 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 
 ### Abstracts and BibTeX
+<details>
+<summary><strong>2026 · Access Control Policy Mining and Verification in ABAC: A Systematic Review and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This study reviews 16 papers on mining and verifying Attribute-Based Access Control (ABAC) policies, which are essential for fine-grained, context-aware security in distributed systems. We searched arXiv, Crossref, OpenAlex, and Semantic Scholar, then filtered for relevance. The papers fall into three main groups: 1) automated synthesis with machine learning and large language models, 2) formal verification and evaluation frameworks that ensure policy correctness, and 3) practical deployment issues such as missing attributes and federated policy management. Across these groups, key challenges include scaling to large attribute spaces, handling incomplete or adversarial data, and integrating with infrastructure-as-code pipelines. Although algorithmic progress exists, a single scalable and verifiable framework for ABAC policy mining is still lacking, pointing to directions for future work.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This paper systematically examines the current state of research on attribute-based access control policy mining and verification.
+
+**What was done, and what was found.** This study reviews 16 papers on mining and verifying Attribute-Based Access Control (ABAC) policies, which are essential for fine-grained, context-aware security in distributed systems. We searched arXiv, Crossref, OpenAlex, and Semantic Scholar, then filtered for relevance. The papers fall into three main groups: 1) automated synthesis with machine learning and large language models, 2) formal verification and evaluation frameworks that ensure policy correctness, and 3) practical deployment issues such as missing attributes and federated policy management. Across these groups, key challenges include scaling to large attribute spaces, handling incomplete or adversarial data, and integrating with infrastructure-as-code pipelines. Although algorithmic progress exists, a single scalable and verifiable framework for ABAC policy mining is still lacking, pointing to directions for future work. These queries were executed against four freely accessible scholarly indexes—arXiv, Crossref, OpenAlex, and Semantic Scholar—ensuring broad coverage of both preprint and peer-reviewed material.
+
+**Why it matters.** The systematic review of Attribute-Based Access Control (ABAC) policy mining and verification demonstrates that contemporary techniques can substantially reduce the manual effort required to transition from legacy models such as Role-Based Access Control (RBAC) or Access Control Lists (ACLs) to ABAC, yet the evidence also highlights persistent gaps that practitioners must address.
+
+**Limitations and open questions.** The systematic review presented herein is constrained by several methodological limitations that warrant explicit acknowledgment. First, the search strategy was confined to freely accessible APIs (arXiv, Crossref, OpenAlex, and Semantic Scholar), thereby excluding proprietary databases and conference proceedings that may contain relevant studies; consequently, the evidence base may be incomplete. Second, the screening process relied exclusively on abstract text, which, while efficient, risks overlooking nuanced methodological details or contextual factors that are only evident in the full articles.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{accesscontrolpolicyminingandverificationinabacasystematicreviewandopen,
+  author = {Gupta, Aarush},
+  title = {Access Control Policy Mining and Verification in ABAC: A Systematic Review and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/access-control-policy-mining-and-verification-in-abac-a-systematic-review-and-open/paper.pdf}
+}
+```
+
+</details>
 <details>
 <summary><strong>2026 · Data Poisoning Attacks on Retrieval-Augmented Generation: A Systematic Review and Open Challenges</strong></summary>
 
@@ -1094,4 +1131,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 31 Dec 2026 06:23 AM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 01 Jan 2027 08:59 PM (Asia/Kolkata).
