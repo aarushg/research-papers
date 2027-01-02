@@ -1,0 +1,275 @@
+[
+ {
+  "key": "sannapureddy2025cloud",
+  "title": "Cloud-Native Enterprise Integration: Architectures, Challenges, and Best Practices",
+  "authors": [
+   "Ramadevi Sannapureddy"
+  ],
+  "year": 2025,
+  "venue": "Journal of Computer Science and Technology Studies",
+  "doi": "10.32996/jcsts.2025.7.5.22",
+  "arxiv": null,
+  "url": "https://doi.org/10.32996/jcsts.2025.7.5.22",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "gunda2025vulnerability",
+  "title": "Vulnerability Management Frameworks for Cloud-Native Applications: From Threat Modeling to Continuous Security Assessment",
+  "authors": [
+   "Srinivasa Rao Gunda"
+  ],
+  "year": 2025,
+  "venue": "European Modern Studies Journal",
+  "doi": "10.59573/emsj.9(4).2025.83",
+  "arxiv": null,
+  "url": "https://doi.org/10.59573/emsj.9(4).2025.83",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "nikam2026spring",
+  "title": "Spring Boot in the Era of Cloud-Native Development: Architecture, Performance, and Security",
+  "authors": [
+   "Arati Ravindra Nikam"
+  ],
+  "year": 2026,
+  "venue": "International Journal of Emerging Research in Computer Science",
+  "doi": "10.59828/ijercs.v2i2.15",
+  "arxiv": null,
+  "url": "https://doi.org/10.59828/ijercs.v2i2.15",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "aravindakshan2026proactive",
+  "title": "Proactive Defense of Cloud Architectures Against AI-Enabled Advanced Persistent Threats Threat Modeling and Architecture-Level Hardening",
+  "authors": [
+   "Vipindas Aravindakshan"
+  ],
+  "year": 2026,
+  "venue": "International Conference on Integrated Intelligence and Cognitive Engineering (ICIICE)",
+  "doi": "10.1109/iciice69672.2026.11565378",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/iciice69672.2026.11565378",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "burramukku2021cloud",
+  "title": "Cloud-Native Network Monitoring: Tools, Architectures, And Best Practices",
+  "authors": [
+   "Narendra Reddy Burramukku"
+  ],
+  "year": 2021,
+  "venue": "International Journal of Scientific Research and Engineering Trends",
+  "doi": "10.5281/zenodo.18456819",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.18456819",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "alquhayz2024machine",
+  "title": "Machine Learning-Based Adaptive Threat Intelligence for Distributed Cloud-Native Enterprise Architectures",
+  "authors": [
+   "Hani Alquhayz"
+  ],
+  "year": 2024,
+  "venue": "International Journal of Humanities and Information Technology",
+  "doi": null,
+  "arxiv": null,
+  "url": "https://ijhit.info/index.php/ijhit/article/view/500",
+  "verified_by": "url-200+title"
+ },
+ {
+  "key": "nassif2021machine",
+  "title": "Machine Learning for Cloud Security: A Systematic Review",
+  "authors": [
+   "Ali Bou Nassif",
+   "Manar Abu Talib",
+   "Qassim Nasir",
+   "Halah Albadani",
+   "Fatima Mohamad Dakalbab"
+  ],
+  "year": 2021,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2021.3054129",
+  "arxiv": null,
+  "url": "https://doi.org/10.1109/access.2021.3054129",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "akinade2024cloud",
+  "title": "Cloud Security Challenges and Solutions: A Review of Current Best Practices",
+  "authors": [
+   "Afees Olanrewaju Akinade",
+   "Peter Adeyemo Adepoju",
+   "Adebimpe Bolatito Ige",
+   "Adeoye Idowu Afolabi"
+  ],
+  "year": 2024,
+  "venue": "International Journal of Multidisciplinary Research and Growth Evaluation",
+  "doi": "10.54660/.ijmrge.2025.6.1.26-35",
+  "arxiv": null,
+  "url": "https://doi.org/10.54660/.ijmrge.2025.6.1.26-35",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "nadipalli2025zero",
+  "title": "Zero Trust Security Implementation Using DevSecOps in Cloud-Native Applications",
+  "authors": [
+   "Rajesh Nadipalli"
+  ],
+  "year": 2025,
+  "venue": "International Journal of Computing and Engineering",
+  "doi": "10.47941/ijce.3195",
+  "arxiv": null,
+  "url": "https://doi.org/10.47941/ijce.3195",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "oladosu2022next",
+  "title": "Next-generation network security: conceptualizing a Unified, AI-Powered Security Architecture for Cloud-Native and On-Premise Environments",
+  "authors": [
+   "Sunday Adeola Oladosu",
+   "Adebimpe Bolatito Ige",
+   "Christian Chukwuemeka Ike",
+   "Peter Adeyemo Adepoju",
+   "Olukunle Oladipupo Amoo",
+   "Adeoye Idowu Afolabi"
+  ],
+  "year": 2022,
+  "venue": "International Journal of Science and Technology Research Archive",
+  "doi": "10.53771/ijstra.2022.3.2.0143",
+  "arxiv": null,
+  "url": "https://doi.org/10.53771/ijstra.2022.3.2.0143",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "patel2026cloud",
+  "title": "Cloud-Native AI Security Architecture for the U.S. Electric Grid",
+  "authors": [
+   "Sandip Patel"
+  ],
+  "year": 2026,
+  "venue": "International Journal of Global Innovations and Solutions (IJGIS)",
+  "doi": "10.63412/26p8n109",
+  "arxiv": null,
+  "url": "https://doi.org/10.63412/26p8n109",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "dommari2025implementing",
+  "title": "Implementing Zero Trust Architecture in Cloud-Native Environments: Challenges and Best Practices",
+  "authors": [
+   "Sandeep Dommari",
+   "Shakeb Khan"
+  ],
+  "year": 2025,
+  "venue": "",
+  "doi": "10.2139/ssrn.5259339",
+  "arxiv": null,
+  "url": "https://doi.org/10.2139/ssrn.5259339",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ramakrishna2026real",
+  "title": "Real-Time Payments Security: Threat Landscape, Regulatory Pressures and Cloud-Native AI/ML Defense Architectures",
+  "authors": [
+   "Raghunandan G Ramakrishna"
+  ],
+  "year": 2026,
+  "venue": "International Journal of Frontiers in Engineering and Technology Research",
+  "doi": "10.53294/ijfetr.2026.10.2.0013",
+  "arxiv": null,
+  "url": "https://doi.org/10.53294/ijfetr.2026.10.2.0013",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ganore2024federated",
+  "title": "Federated Learning in Cloud-Native Architectures: A Secure Approach to Decentralized AI",
+  "authors": [
+   "Pramod Ganore"
+  ],
+  "year": 2024,
+  "venue": "International Journal of Computing and Engineering",
+  "doi": "10.47941/ijce.2762",
+  "arxiv": null,
+  "url": "https://doi.org/10.47941/ijce.2762",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "gangina2024enhanced",
+  "title": "AI-Enhanced DevSecOps: Automating Security Compliance in Cloud-Native Pipelines",
+  "authors": [
+   "Phanindra Gangina"
+  ],
+  "year": 2024,
+  "venue": "International journal of future innovative science and technology",
+  "doi": "10.15662/ijfist.2024.0704004",
+  "arxiv": null,
+  "url": "https://doi.org/10.15662/ijfist.2024.0704004",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "kumar2026secure",
+  "title": "Secure Cloud Native Architecture for AI Enabled Health Data Management and Interoperability",
+  "authors": [
+   "Abhinav Kumar"
+  ],
+  "year": 2026,
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "doi": "10.22214/ijraset.2026.80325",
+  "arxiv": null,
+  "url": "https://doi.org/10.22214/ijraset.2026.80325",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "patel2024zero",
+  "title": "Zero Trust and DevSecOps in Cloud-Native Environments with Security Frameworks and Best Practices",
+  "authors": [
+   "Dhruv Patel"
+  ],
+  "year": 2024,
+  "venue": "International Journal of Advanced Research in Science Communication and Technology",
+  "doi": "10.48175/ijarsct-11900d",
+  "arxiv": null,
+  "url": "https://doi.org/10.48175/ijarsct-11900d",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "anon2025augmented",
+  "title": "AI-Augmented Cyber Resilience Frameworks for Predictive Threat Modeling Across Software-Defined Network Layers and Cloud-Native Infrastructures",
+  "authors": [],
+  "year": 2025,
+  "venue": "International Journal of Computer Applications Technology and Research",
+  "doi": "10.7753/ijcatr1407.1005",
+  "arxiv": null,
+  "url": "https://doi.org/10.7753/ijcatr1407.1005",
+  "verified_by": "crossref-doi"
+ },
+ {
+  "key": "ramdass2024innovative",
+  "title": "Innovative Approaches to Threat Modeling in Cloud and Hybrid Architectures",
+  "authors": [
+   "Karthikeyan Ramdass",
+   "S P Singh"
+  ],
+  "year": 2024,
+  "venue": "International Journal of Research in all Subjects in Multi Languages",
+  "doi": "10.5281/zenodo.25073265",
+  "arxiv": null,
+  "url": "https://doi.org/10.5281/zenodo.25073265",
+  "verified_by": "doi.org-handle"
+ },
+ {
+  "key": "kanani2022threat",
+  "title": "Threat Modeling for APIs in microservices architectures: A practical framework",
+  "authors": [
+   "Ishva Jitendrakumar Kanani",
+   "Rashi Nimesh Kumar Dhenia"
+  ],
+  "year": 2022,
+  "venue": "World Journal of Advanced Research and Reviews",
+  "doi": "10.30574/wjarr.2022.14.3.0458",
+  "arxiv": null,
+  "url": "https://doi.org/10.30574/wjarr.2022.14.3.0458",
+  "verified_by": "crossref-doi"
+ }
+]

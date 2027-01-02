@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Threat Modeling Methodologies for Cloud-Native Architectures: A Systematic Literature Review and Open Challenges"
+type: report
+authors:   # sole author unless a professor has agreed to co-author; never add invitees here automatically
+  - family-names: Gupta
+    given-names: Aarush
+    email: aarushg2@alumni.cmu.edu
+    website: https://aarushg.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD (free at orcid.org/register)
+abstract: >-
+  This paper investigates threat modeling methodologies tailored to cloud-native architectures, a domain where microservices, containers, serverless functions, and hybrid deployments intensify security complexity and expand the attack surface. A rapid literature review was conducted using targeted search queries across arXiv, Crossref, OpenAlex, and Semantic Scholar, yielding twenty relevant works after verification and relevance filtering; the selected studies span architectural patterns, vulnerability management frameworks, AI-driven threat intelligence, and DevSecOps integrations. The review categorizes methodologies into (i) architecture-centric models that incorporate service meshes and API gateways, (ii) dynamic, runtime-aware approaches leveraging machine learning for adaptive threat detection, and (iii) process-oriented frameworks that embed Zero Trust principles within continuous integration and deployment pipelines. Key open challenges identified include the need for standardized threat taxonomy across heterogeneous cloud services, scalability of threat models to rapidly evolving container orchestration environments, and integration of proactive AI-based analytics with existing security operations. The takeaway is that while significant progress has been made in adapting traditional threat modeling to cloud-native contexts, a unified, extensible framework that reconciles architectural, operational, and AI-driven perspectives remains an essential research priority.
+keywords:
+  - cloud-native
+  - threat modeling
+  - architecture
+  - vulnerability management
+  - container
+  - serverless
+  - survey
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-22
+repository-code: https://github.com/aarushg/research-papers/tree/main/papers/threat-modeling-methodologies-for-cloud-native-architectures-a-systematic-literature
+url: https://github.com/aarushg/research-papers/tree/main/papers/threat-modeling-methodologies-for-cloud-native-architectures-a-systematic-literature

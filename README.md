@@ -17,6 +17,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
+| 2026 | Threat Modeling Methodologies for Cloud-Native Architectures: A Systematic Literature Review and Open Challenges | Preprint (independent research) | [PDF](papers/threat-modeling-methodologies-for-cloud-native-architectures-a-systematic-literature/paper.pdf) | — | [code](papers/threat-modeling-methodologies-for-cloud-native-architectures-a-systematic-literature/) |
 | 2026 | Access Control Policy Mining and Verification in ABAC: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/access-control-policy-mining-and-verification-in-abac-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.25870290](https://doi.org/10.5281/zenodo.25870290) | [code](papers/access-control-policy-mining-and-verification-in-abac-a-systematic-review-and-open/) |
 | 2026 | Data Poisoning Attacks on Retrieval-Augmented Generation: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.25817880](https://doi.org/10.5281/zenodo.25817880) | [code](papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/) |
 | 2026 | Graph Neural Networks for Network Intrusion Detection: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/paper.pdf) | — | [code](papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/) |
@@ -51,6 +52,42 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 
 ### Abstracts and BibTeX
+<details>
+<summary><strong>2026 · Threat Modeling Methodologies for Cloud-Native Architectures: A Systematic Literature Review and Open Challenges</strong></summary>
+
+**Preprint (independent research)**
+
+This paper investigates threat modeling methodologies tailored to cloud-native architectures, a domain where microservices, containers, serverless functions, and hybrid deployments intensify security complexity and expand the attack surface. A rapid literature review was conducted using targeted search queries across arXiv, Crossref, OpenAlex, and Semantic Scholar, yielding twenty relevant works after verification and relevance filtering; the selected studies span architectural patterns, vulnerability management frameworks, AI-driven threat intelligence, and DevSecOps integrations. The review categorizes methodologies into (i) architecture-centric models that incorporate service meshes and API gateways, (ii) dynamic, runtime-aware approaches leveraging machine learning for adaptive threat detection, and (iii) process-oriented frameworks that embed Zero Trust principles within continuous integration and deployment pipelines. Key open challenges identified include the need for standardized threat taxonomy across heterogeneous cloud services, scalability of threat models to rapidly evolving container orchestration environments, and integration of proactive AI-based analytics with existing security operations. The takeaway is that while significant progress has been made in adapting traditional threat modeling to cloud-native contexts, a unified, extensible framework that reconciles architectural, operational, and AI-driven perspectives remains an essential research priority.
+
+## Discussion points
+
+Use these when you talk about the paper, or to learn it yourself. Everything below is taken from the paper, including its own limitations. The draft was written with a locally hosted language model from paper abstracts, not full texts.
+
+**The key argument.** This paper has synthesized the current state of threat-modeling methodologies applicable to cloud-native architectures, drawing upon twenty peer-reviewed works identified through a systematic search of arXiv, Crossref, OpenAlex, and Semantic Scholar.
+
+**What was done, and what was found.** This paper investigates threat modeling methodologies tailored to cloud-native architectures, a domain where microservices, containers, serverless functions, and hybrid deployments intensify security complexity and expand the attack surface. A rapid literature review was conducted using targeted search queries across arXiv, Crossref, OpenAlex, and Semantic Scholar, yielding twenty relevant works after verification and relevance filtering; the selected studies span architectural patterns, vulnerability management frameworks, AI-driven threat intelligence, and DevSecOps integrations. The review categorizes methodologies into (i) architecture-centric models that incorporate service meshes and API gateways, (ii) dynamic, runtime-aware approaches leveraging machine learning for adaptive threat detection, and (iii) process-oriented frameworks that embed Zero Trust principles within continuous integration and deployment pipelines.
+
+**Why it matters.** The systematic review of twenty peer-reviewed works demonstrates that threat modeling for cloud-native architectures is increasingly framed as a proactive, continuous activity that must be embedded within DevSecOps pipelines and Zero Trust security frameworks; however, the evidence does not yet converge on a single, universally adopted methodology.
+
+**Limitations and open questions.** The present systematic literature review, while comprehensive in scope, is limited by several methodological constraints that future researchers should consider. First, the search strategy was limited to freely accessible APIs (arXiv, Crossref, OpenAlex, Semantic Scholar), excluding proprietary databases and subscription-based repositories that may hold relevant studies; this restriction may introduce a publication bias toward open-access literature. Second, the review used only abstract-level information for initial screening, preventing a full-text assessment of methodological rigor, contextual nuances, and detailed results, which could affect the accuracy of the synthesized findings.
+
+**Questions you may get, and short answers.**
+
+- *Did you run a new experiment or collect new data?* The paper is a literature review; unless the text says otherwise, no new experiment is reported.
+- *Did the author read the full cited papers?* The paper states that the drafting model saw abstracts, not full texts. Read the original works before relying on a specific claim.
+- *Is this a complete systematic review?* Check the method section: many of these reviews are rapid and non-exhaustive, and search only free public indexes.
+
+```bibtex
+@misc{threatmodelingmethodologiesforcloudnativearchitecturesasystematicliterature,
+  author = {Gupta, Aarush},
+  title = {Threat Modeling Methodologies for Cloud-Native Architectures: A Systematic Literature Review and Open Challenges},
+  year = {2026},
+  howpublished = {Preprint (independent research)},
+  url = {papers/threat-modeling-methodologies-for-cloud-native-architectures-a-systematic-literature/paper.pdf}
+}
+```
+
+</details>
 <details>
 <summary><strong>2026 · Access Control Policy Mining and Verification in ABAC: A Systematic Review and Open Challenges</strong></summary>
 
@@ -1132,4 +1169,4 @@ For a paper with a Zenodo DOI:
 Replace `KEY`, `TITLE`, `YEAR` and `DOI` with the values in that paper's section below.
 
 ---
-This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 01 Jan 2027 08:59 PM (Asia/Kolkata).
+This page is generated by the research-papers pipeline (`rp_readme.py`) from `catalog/static.json` and each paper's `CITATION.cff`. It is rebuilt whenever a new paper is published to this repository. Last generated: 02 Jan 2027 01:11 PM (Asia/Kolkata).
