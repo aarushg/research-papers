@@ -17,7 +17,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 
 | Year | Title | Venue / status | PDF | DOI | Code |
 | ---: | --- | --- | --- | --- | --- |
-| 2026 | Threat Modeling Methodologies for Cloud-Native Architectures: A Systematic Literature Review and Open Challenges | Preprint (independent research) | [PDF](papers/threat-modeling-methodologies-for-cloud-native-architectures-a-systematic-literature/paper.pdf) | — | [code](papers/threat-modeling-methodologies-for-cloud-native-architectures-a-systematic-literature/) |
+| 2026 | Threat Modeling Methodologies for Cloud-Native Architectures: A Systematic Literature Review and Open Challenges | Preprint (independent research) | [PDF](papers/threat-modeling-methodologies-for-cloud-native-architectures-a-systematic-literature/paper.pdf) | [10.5281/zenodo.25892034](https://doi.org/10.5281/zenodo.25892034) | [code](papers/threat-modeling-methodologies-for-cloud-native-architectures-a-systematic-literature/) |
 | 2026 | Access Control Policy Mining and Verification in ABAC: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/access-control-policy-mining-and-verification-in-abac-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.25870290](https://doi.org/10.5281/zenodo.25870290) | [code](papers/access-control-policy-mining-and-verification-in-abac-a-systematic-review-and-open/) |
 | 2026 | Data Poisoning Attacks on Retrieval-Augmented Generation: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/paper.pdf) | [10.5281/zenodo.25817880](https://doi.org/10.5281/zenodo.25817880) | [code](papers/data-poisoning-attacks-on-retrieval-augmented-generation-a-systematic-review-and-open/) |
 | 2026 | Graph Neural Networks for Network Intrusion Detection: A Systematic Review and Open Challenges | Preprint (independent research) | [PDF](papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/paper.pdf) | — | [code](papers/graph-neural-networks-for-network-intrusion-detection-a-systematic-review-and-open/) |
@@ -55,7 +55,7 @@ Only works verified as Aarush Gupta's (this GitHub account, aarushg.com, or a CM
 <details>
 <summary><strong>2026 · Threat Modeling Methodologies for Cloud-Native Architectures: A Systematic Literature Review and Open Challenges</strong></summary>
 
-**Preprint (independent research)**
+**Preprint (independent research)** · DOI: [10.5281/zenodo.25892034](https://doi.org/10.5281/zenodo.25892034)
 
 This paper investigates threat modeling methodologies tailored to cloud-native architectures, a domain where microservices, containers, serverless functions, and hybrid deployments intensify security complexity and expand the attack surface. A rapid literature review was conducted using targeted search queries across arXiv, Crossref, OpenAlex, and Semantic Scholar, yielding twenty relevant works after verification and relevance filtering; the selected studies span architectural patterns, vulnerability management frameworks, AI-driven threat intelligence, and DevSecOps integrations. The review categorizes methodologies into (i) architecture-centric models that incorporate service meshes and API gateways, (ii) dynamic, runtime-aware approaches leveraging machine learning for adaptive threat detection, and (iii) process-oriented frameworks that embed Zero Trust principles within continuous integration and deployment pipelines. Key open challenges identified include the need for standardized threat taxonomy across heterogeneous cloud services, scalability of threat models to rapidly evolving container orchestration environments, and integration of proactive AI-based analytics with existing security operations. The takeaway is that while significant progress has been made in adapting traditional threat modeling to cloud-native contexts, a unified, extensible framework that reconciles architectural, operational, and AI-driven perspectives remains an essential research priority.
 
@@ -83,7 +83,8 @@ Use these when you talk about the paper, or to learn it yourself. Everything bel
   title = {Threat Modeling Methodologies for Cloud-Native Architectures: A Systematic Literature Review and Open Challenges},
   year = {2026},
   howpublished = {Preprint (independent research)},
-  url = {papers/threat-modeling-methodologies-for-cloud-native-architectures-a-systematic-literature/paper.pdf}
+  doi = {10.5281/zenodo.25892034},
+  url = {https://doi.org/10.5281/zenodo.25892034}
 }
 ```
 
